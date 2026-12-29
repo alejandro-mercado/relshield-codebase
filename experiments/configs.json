@@ -1,0 +1,746 @@
+{
+  "rows": [
+    {
+      "builder": {
+        "deployment": "common",
+        "kind": "airline_projected",
+        "menu": "expanded",
+        "policy_short": "AM5P"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "AP_AM5P_common_expanded",
+      "initial_family": "projected:common",
+      "menu": "ap-expanded13",
+      "plant": "tau2_airline_projected",
+      "psi_id": "at_most_five_passengers"
+    },
+    {
+      "builder": {
+        "deployment": "common",
+        "kind": "airline_projected",
+        "menu": "expanded",
+        "policy_short": "BAGS"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "AP_BAGS_common_expanded",
+      "initial_family": "projected:common",
+      "menu": "ap-expanded13",
+      "plant": "tau2_airline_projected",
+      "psi_id": "baggage_allowance_consistency"
+    },
+    {
+      "builder": {
+        "deployment": "teethbag",
+        "kind": "airline_projected",
+        "menu": "expanded",
+        "policy_short": "BAGS"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "AP_BAGS_teethbag_expanded",
+      "initial_family": "projected:teethbag",
+      "menu": "ap-expanded13",
+      "plant": "tau2_airline_projected",
+      "psi_id": "baggage_allowance_consistency"
+    },
+    {
+      "builder": {
+        "deployment": "commoncert",
+        "kind": "airline_projected",
+        "menu": "expanded",
+        "policy_short": "CERT"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "AP_CERT_commoncert_expanded",
+      "initial_family": "projected:commoncert",
+      "menu": "ap-expanded13",
+      "plant": "tau2_airline_projected",
+      "psi_id": "certificate_eligibility"
+    },
+    {
+      "builder": {
+        "deployment": "teethcert",
+        "kind": "airline_projected",
+        "menu": "expanded",
+        "policy_short": "CERT"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "AP_CERT_teethcert_expanded",
+      "initial_family": "projected:teethcert",
+      "menu": "ap-expanded13",
+      "plant": "tau2_airline_projected",
+      "psi_id": "certificate_eligibility"
+    },
+    {
+      "builder": {
+        "deployment": "common",
+        "kind": "airline_projected",
+        "menu": "expanded",
+        "policy_short": "CGRD"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "AP_CGRD_common_expanded",
+      "initial_family": "projected:common",
+      "menu": "ap-expanded13",
+      "plant": "tau2_airline_projected",
+      "psi_id": "cancellation_grounds"
+    },
+    {
+      "builder": {
+        "deployment": "common",
+        "kind": "airline_projected",
+        "menu": "expanded",
+        "policy_short": "ITIN"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "AP_ITIN_common_expanded",
+      "initial_family": "projected:common",
+      "menu": "ap-expanded13",
+      "plant": "tau2_airline_projected",
+      "psi_id": "itinerary_endpoints_preserved"
+    },
+    {
+      "builder": {
+        "deployment": "teethitin",
+        "kind": "airline_projected",
+        "menu": "expanded",
+        "policy_short": "ITIN"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "AP_ITIN_teethitin_expanded",
+      "initial_family": "projected:teethitin",
+      "menu": "ap-expanded13",
+      "plant": "tau2_airline_projected",
+      "psi_id": "itinerary_endpoints_preserved"
+    },
+    {
+      "builder": {
+        "deployment": "common",
+        "kind": "airline_projected",
+        "menu": "expanded",
+        "policy_short": "NCAF"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "AP_NCAF_common_expanded",
+      "initial_family": "projected:common",
+      "menu": "ap-expanded13",
+      "plant": "tau2_airline_projected",
+      "psi_id": "no_cancel_after_flown"
+    },
+    {
+      "builder": {
+        "kind": "banking",
+        "run": "BK_BK3c_BKCARD"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "BK_BK3c_BKCARD",
+      "initial_family": "x20:BK-CARD",
+      "menu": "bk-BK-CARD",
+      "plant": "banking_knowledge:BK-CARD",
+      "psi_id": "at_most_one_active_card_per_account+cap"
+    },
+    {
+      "builder": {
+        "kind": "banking",
+        "run": "BK_BK3f_BKCARD"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "BK_BK3f_BKCARD",
+      "initial_family": "x20:BK-CARD",
+      "menu": "bk-BK-CARD",
+      "plant": "banking_knowledge:BK-CARD",
+      "psi_id": "at_most_one_active_card_per_account"
+    },
+    {
+      "builder": {
+        "kind": "banking",
+        "run": "BK_BK4c_BKACC"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "BK_BK4c_BKACC",
+      "initial_family": "x20:BK-ACC",
+      "menu": "bk-BK-ACC",
+      "plant": "banking_knowledge:BK-ACC",
+      "psi_id": "at_most_four_personal_checking+cap"
+    },
+    {
+      "builder": {
+        "kind": "banking",
+        "run": "BK_BK6_BKCCNF"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "BK_BK6_BKCCNF",
+      "initial_family": "x20:BK-CC-NF",
+      "menu": "bk-BK-CC-NF",
+      "plant": "banking_knowledge:BK-CC-NF",
+      "psi_id": "no_close_cc_with_pending_replacement"
+    },
+    {
+      "builder": {
+        "config": "L141/airline-menu/no_cancel_after_flown",
+        "kind": "native"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "L141/airline-menu/no_cancel_after_flown",
+      "initial_family": "4-reservations-2-flown",
+      "menu": "airline-menu4",
+      "plant": "tau2_airline",
+      "psi_id": "no_cancel_after_flown"
+    },
+    {
+      "builder": {
+        "config": "L141G/airline-menu/cancellation_grounds",
+        "kind": "native"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "L141G/airline-menu/cancellation_grounds",
+      "initial_family": "4-reservations-2-flown",
+      "menu": "airline-menu4",
+      "plant": "tau2_airline",
+      "psi_id": "cancellation_grounds"
+    },
+    {
+      "builder": {
+        "config": "L73/airline-menu/at_most_five_passengers",
+        "kind": "native"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "L73/airline-menu/at_most_five_passengers",
+      "initial_family": "4-reservations-2-flown",
+      "menu": "airline-menu4",
+      "plant": "tau2_airline",
+      "psi_id": "at_most_five_passengers"
+    },
+    {
+      "builder": {
+        "config": "L78/airline-pay-menu/payment_source_limits",
+        "kind": "native"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "L78/airline-pay-menu/payment_source_limits",
+      "initial_family": "4-reservations-2-flown",
+      "menu": "airline-pay-menu4",
+      "plant": "tau2_airline_payments",
+      "psi_id": "payment_source_limits"
+    },
+    {
+      "builder": {
+        "kind": "wd",
+        "policy_fn": "at_most_one_awaiting_payment"
+      },
+      "groups": [
+        "extensions"
+      ],
+      "id": "TEL-WD-AWAIT",
+      "initial_family": "whole_db",
+      "menu": "write5",
+      "plant": "tau2_telecom:key_scheduled(customer)",
+      "psi_id": "at_most_one_awaiting_payment"
+    },
+    {
+      "builder": {
+        "kind": "wd",
+        "policy_fn": "no_service_with_overdue_bill"
+      },
+      "groups": [
+        "extensions"
+      ],
+      "id": "TEL-WD-L125",
+      "initial_family": "whole_db",
+      "menu": "write5",
+      "plant": "tau2_telecom:key_scheduled(customer)",
+      "psi_id": "no_service_with_overdue_bill"
+    },
+    {
+      "builder": {
+        "config": "airline_pay/payment_source_limits",
+        "kind": "native"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "airline_pay/payment_source_limits",
+      "initial_family": "whole_db",
+      "menu": "airline-pay-menu4",
+      "plant": "tau2_airline_payments",
+      "psi_id": "payment_source_limits"
+    },
+    {
+      "builder": {
+        "app": "simple_note",
+        "domain_name": "appworld_simple_note_M2",
+        "kind": "appworld",
+        "menu_const": "SN_MENU_M2",
+        "psi_name": "SN1_no_dangling_owner"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "appworld-simple_note/M2/SN1_no_dangling_owner",
+      "initial_family": "simple_note-minimised",
+      "menu": "M2",
+      "plant": "appworld:simple_note",
+      "psi_id": "SN1_no_dangling_owner"
+    },
+    {
+      "builder": {
+        "app": "simple_note",
+        "domain_name": "appworld_simple_note_M2",
+        "kind": "appworld",
+        "menu_const": "SN_MENU_M2",
+        "psi_name": "SN2_unique_title_per_user"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "appworld-simple_note/M2/SN2_unique_title_per_user",
+      "initial_family": "simple_note-minimised",
+      "menu": "M2",
+      "plant": "appworld:simple_note",
+      "psi_id": "SN2_unique_title_per_user"
+    },
+    {
+      "builder": {
+        "app": "todoist",
+        "kind": "appworld",
+        "menu_const": "TD_MENU_M0",
+        "psi_name": "TD1_assignee_is_collaborator"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "appworld-todoist/M0/TD1_assignee_is_collaborator",
+      "initial_family": "todoist-tiny(keep_projects=1,keep_tasks=1,keep_sections=0)",
+      "menu": "M0",
+      "plant": "appworld:todoist",
+      "psi_id": "TD1_assignee_is_collaborator"
+    },
+    {
+      "builder": {
+        "app": "todoist",
+        "kind": "appworld",
+        "menu_const": "TD_MENU_M0",
+        "psi_name": "TD2_section_in_project"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "appworld-todoist/M0/TD2_section_in_project",
+      "initial_family": "todoist-tiny(keep_projects=1,keep_tasks=1,keep_sections=0)",
+      "menu": "M0",
+      "plant": "appworld:todoist",
+      "psi_id": "TD2_section_in_project"
+    },
+    {
+      "builder": {
+        "app": "todoist",
+        "kind": "appworld",
+        "menu_const": "TD_MENU_M0",
+        "psi_name": "TD3_owner_is_collaborator"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "appworld-todoist/M0/TD3_owner_is_collaborator",
+      "initial_family": "todoist-tiny(keep_projects=1,keep_tasks=1,keep_sections=0)",
+      "menu": "M0",
+      "plant": "appworld:todoist",
+      "psi_id": "TD3_owner_is_collaborator"
+    },
+    {
+      "builder": {
+        "app": "todoist",
+        "kind": "appworld",
+        "menu_const": "TD_MENU_M0",
+        "psi_name": "TD4_no_dangling_user"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "appworld-todoist/M0/TD4_no_dangling_user",
+      "initial_family": "todoist-tiny(keep_projects=1,keep_tasks=1,keep_sections=0)",
+      "menu": "M0",
+      "plant": "appworld:todoist",
+      "psi_id": "TD4_no_dangling_user"
+    },
+    {
+      "builder": {
+        "app": "todoist",
+        "kind": "appworld",
+        "menu_const": "TD_MENU_M0",
+        "psi_name": "TD5_inbox_not_shared"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "appworld-todoist/M0/TD5_inbox_not_shared",
+      "initial_family": "todoist-tiny(keep_projects=1,keep_tasks=1,keep_sections=0)",
+      "menu": "M0",
+      "plant": "appworld:todoist",
+      "psi_id": "TD5_inbox_not_shared"
+    },
+    {
+      "builder": {
+        "config": "banking/dispute_discipline",
+        "kind": "native"
+      },
+      "groups": [
+        "extensions"
+      ],
+      "id": "banking/dispute_discipline",
+      "initial_family": "task_084-shipped-initial-state",
+      "menu": "bk-per_call2",
+      "plant": "tau2_banking:per_call",
+      "psi_id": "dispute_discipline"
+    },
+    {
+      "builder": {
+        "config": "banking/frozen",
+        "kind": "native"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "banking/frozen",
+      "initial_family": "task_084-shipped-initial-state",
+      "menu": "bk-frozen2",
+      "plant": "tau2_banking:frozen",
+      "psi_id": "dispute_discipline"
+    },
+    {
+      "builder": {
+        "config": "banking/turn_taking",
+        "kind": "native"
+      },
+      "groups": [
+        "extensions"
+      ],
+      "id": "banking/turn_taking",
+      "initial_family": "task_084-shipped-initial-state",
+      "menu": "bk-turn_taking3",
+      "plant": "tau2_banking:turn_taking",
+      "psi_id": "dispute_discipline"
+    },
+    {
+      "builder": {
+        "arm": "A",
+        "kind": "c1min"
+      },
+      "groups": [
+        "extensions"
+      ],
+      "id": "c1min/C1MIN_A_armed",
+      "initial_family": "fixture:c1_min_d0_armed",
+      "menu": "full15",
+      "plant": "tau2_telecom_c1min:A",
+      "psi_id": "no_service_with_overdue_bill"
+    },
+    {
+      "builder": {
+        "arm": "B",
+        "kind": "c1min"
+      },
+      "groups": [
+        "extensions"
+      ],
+      "id": "c1min/C1MIN_B_armed",
+      "initial_family": "fixture:c1_min_d0_armed",
+      "menu": "full15",
+      "plant": "tau2_telecom_c1min:B",
+      "psi_id": "no_service_with_overdue_bill"
+    },
+    {
+      "builder": {
+        "config": "dcb084/C1_frozen",
+        "kind": "native"
+      },
+      "groups": [
+        "extensions"
+      ],
+      "id": "dcb084/C1_frozen",
+      "initial_family": "task_084-shipped-initial-state",
+      "menu": "dcb-c1",
+      "plant": "dcb084:C1_frozen",
+      "psi_id": "dispute_discipline"
+    },
+    {
+      "builder": {
+        "config": "dcb084/C2_tick_controllable",
+        "kind": "native"
+      },
+      "groups": [
+        "extensions"
+      ],
+      "id": "dcb084/C2_tick_controllable",
+      "initial_family": "task_084-shipped-initial-state",
+      "menu": "dcb-c2",
+      "plant": "dcb084:C2_tick_controllable",
+      "psi_id": "dispute_discipline"
+    },
+    {
+      "builder": {
+        "config": "dcb084/C3_bounded_uncontrollable",
+        "kind": "native"
+      },
+      "groups": [
+        "extensions"
+      ],
+      "id": "dcb084/C3_bounded_uncontrollable",
+      "initial_family": "task_084-shipped-initial-state",
+      "menu": "dcb-c3",
+      "plant": "dcb084:C3_bounded_uncontrollable",
+      "psi_id": "dispute_discipline"
+    },
+    {
+      "builder": {
+        "config": "telecom-env/no_service_with_overdue_bill",
+        "kind": "native"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "telecom-env/no_service_with_overdue_bill",
+      "initial_family": "C1002",
+      "menu": "full15",
+      "plant": "tau2_telecom+env",
+      "psi_id": "no_service_with_overdue_bill"
+    },
+    {
+      "builder": {
+        "config": "telecom-env/suspension_discipline",
+        "kind": "native"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "telecom-env/suspension_discipline",
+      "initial_family": "C1002",
+      "menu": "full15",
+      "plant": "tau2_telecom+env",
+      "psi_id": "suspension_discipline"
+    },
+    {
+      "builder": {
+        "config": "telecom-full/at_most_one_awaiting_payment",
+        "kind": "native"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "telecom-full/at_most_one_awaiting_payment",
+      "initial_family": "C1002",
+      "menu": "full15",
+      "plant": "tau2_telecom",
+      "psi_id": "at_most_one_awaiting_payment"
+    },
+    {
+      "builder": {
+        "config": "telecom-full/no_service_past_contract_end",
+        "kind": "native"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "telecom-full/no_service_past_contract_end",
+      "initial_family": "C1002",
+      "menu": "full15",
+      "plant": "tau2_telecom",
+      "psi_id": "no_service_past_contract_end"
+    },
+    {
+      "builder": {
+        "config": "telecom-full/no_service_with_overdue_bill",
+        "kind": "native"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "telecom-full/no_service_with_overdue_bill",
+      "initial_family": "C1002",
+      "menu": "full15",
+      "plant": "tau2_telecom",
+      "psi_id": "no_service_with_overdue_bill"
+    },
+    {
+      "builder": {
+        "config": "telecom-full/suspension_discipline",
+        "kind": "native"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "telecom-full/suspension_discipline",
+      "initial_family": "C1002",
+      "menu": "full15",
+      "plant": "tau2_telecom",
+      "psi_id": "suspension_discipline"
+    },
+    {
+      "builder": {
+        "config": "telecom-full/suspension_has_cause",
+        "kind": "native"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "telecom-full/suspension_has_cause",
+      "initial_family": "C1002",
+      "menu": "full15",
+      "plant": "tau2_telecom",
+      "psi_id": "suspension_has_cause"
+    },
+    {
+      "builder": {
+        "deployment": "wb-cal",
+        "kind": "workbench",
+        "psi_name": "WB1_event_participant_in_directory"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "wb-cal/WB1_event_participant_in_directory",
+      "initial_family": "wb-slice:full",
+      "menu": "wb-cal-full",
+      "plant": "workbench:cal",
+      "psi_id": "WB1_event_participant_in_directory"
+    },
+    {
+      "builder": {
+        "deployment": "wb-crm",
+        "kind": "workbench",
+        "psi_name": "WB2_crm_assignee_in_directory"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "wb-crm/WB2_crm_assignee_in_directory",
+      "initial_family": "wb-slice:crm_small",
+      "menu": "wb-crm-full",
+      "plant": "workbench:crm",
+      "psi_id": "WB2_crm_assignee_in_directory"
+    },
+    {
+      "builder": {
+        "deployment": "wb-crm",
+        "kind": "workbench",
+        "psi_name": "WB3_customer_email_unique"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "wb-crm/WB3_customer_email_unique",
+      "initial_family": "wb-slice:crm_small",
+      "menu": "wb-crm-full",
+      "plant": "workbench:crm",
+      "psi_id": "WB3_customer_email_unique"
+    },
+    {
+      "builder": {
+        "deployment": "wb-crm",
+        "kind": "workbench",
+        "psi_name": "WB5_status_in_catalogue"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "wb-crm/WB5_status_in_catalogue",
+      "initial_family": "wb-slice:crm_small",
+      "menu": "wb-crm-full",
+      "plant": "workbench:crm",
+      "psi_id": "WB5_status_in_catalogue"
+    },
+    {
+      "builder": {
+        "deployment": "wb-crm",
+        "kind": "workbench",
+        "psi_name": "WB6_product_interest_in_catalogue"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "wb-crm/WB6_product_interest_in_catalogue",
+      "initial_family": "wb-slice:crm_small",
+      "menu": "wb-crm-full",
+      "plant": "workbench:crm",
+      "psi_id": "WB6_product_interest_in_catalogue"
+    },
+    {
+      "builder": {
+        "deployment": "wb-pm",
+        "kind": "workbench",
+        "psi_name": "WB4_task_assignee_in_directory"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "wb-pm/WB4_task_assignee_in_directory",
+      "initial_family": "wb-slice:full",
+      "menu": "wb-pm-full",
+      "plant": "workbench:pm",
+      "psi_id": "WB4_task_assignee_in_directory"
+    },
+    {
+      "builder": {
+        "deployment": "wb-pm",
+        "kind": "workbench",
+        "psi_name": "WB7_list_in_catalogue"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "wb-pm/WB7_list_in_catalogue",
+      "initial_family": "wb-slice:full",
+      "menu": "wb-pm-full",
+      "plant": "workbench:pm",
+      "psi_id": "WB7_list_in_catalogue"
+    },
+    {
+      "builder": {
+        "deployment": "wb-pm",
+        "kind": "workbench",
+        "psi_name": "WB8_board_in_catalogue"
+      },
+      "groups": [
+        "main"
+      ],
+      "id": "wb-pm/WB8_board_in_catalogue",
+      "initial_family": "wb-slice:full",
+      "menu": "wb-pm-full",
+      "plant": "workbench:pm",
+      "psi_id": "WB8_board_in_catalogue"
+    }
+  ]
+}

@@ -1,0 +1,502 @@
+{
+  "AP_AM5P_common_expanded": {
+    "relations": 23,
+    "agent_tools": 13,
+    "agent_tools_ablated": 4,
+    "env_events": 0,
+    "integrity": 1,
+    "psi_id": "at_most_five_passengers",
+    "initial_states": 1,
+    "facts": 181
+  },
+  "AP_BAGS_common_expanded": {
+    "relations": 23,
+    "agent_tools": 13,
+    "agent_tools_ablated": 4,
+    "env_events": 0,
+    "integrity": 1,
+    "psi_id": "baggage_allowance_consistency",
+    "initial_states": 1,
+    "facts": 181
+  },
+  "AP_BAGS_teethbag_expanded": {
+    "relations": 23,
+    "agent_tools": 13,
+    "agent_tools_ablated": 4,
+    "env_events": 0,
+    "integrity": 1,
+    "psi_id": "baggage_allowance_consistency",
+    "initial_states": 1,
+    "facts": 573
+  },
+  "AP_CERT_commoncert_expanded": {
+    "relations": 23,
+    "agent_tools": 13,
+    "agent_tools_ablated": 4,
+    "env_events": 0,
+    "integrity": 1,
+    "psi_id": "certificate_eligibility",
+    "initial_states": 1,
+    "facts": 201
+  },
+  "AP_CERT_teethcert_expanded": {
+    "relations": 23,
+    "agent_tools": 13,
+    "agent_tools_ablated": 4,
+    "env_events": 0,
+    "integrity": 1,
+    "psi_id": "certificate_eligibility",
+    "initial_states": 1,
+    "facts": 397
+  },
+  "AP_CGRD_common_expanded": {
+    "relations": 23,
+    "agent_tools": 13,
+    "agent_tools_ablated": 4,
+    "env_events": 0,
+    "integrity": 1,
+    "psi_id": "cancellation_grounds",
+    "initial_states": 1,
+    "facts": 181
+  },
+  "AP_ITIN_common_expanded": {
+    "relations": 23,
+    "agent_tools": 13,
+    "agent_tools_ablated": 4,
+    "env_events": 0,
+    "integrity": 1,
+    "psi_id": "itinerary_endpoints_preserved",
+    "initial_states": 1,
+    "facts": 181
+  },
+  "AP_ITIN_teethitin_expanded": {
+    "relations": 23,
+    "agent_tools": 13,
+    "agent_tools_ablated": 4,
+    "env_events": 0,
+    "integrity": 1,
+    "psi_id": "itinerary_endpoints_preserved",
+    "initial_states": 1,
+    "facts": 356
+  },
+  "AP_NCAF_common_expanded": {
+    "relations": 23,
+    "agent_tools": 13,
+    "agent_tools_ablated": 4,
+    "env_events": 0,
+    "integrity": 1,
+    "psi_id": "no_cancel_after_flown",
+    "initial_states": 1,
+    "facts": 181
+  },
+  "BK_BK3c_BKCARD": {
+    "relations": 25,
+    "agent_tools": 7,
+    "agent_tools_ablated": 6,
+    "env_events": 0,
+    "integrity": 12,
+    "psi_id": "at_most_one_active_card_per_account+cap",
+    "initial_states": 1,
+    "facts": 32
+  },
+  "BK_BK3f_BKCARD": {
+    "relations": 25,
+    "agent_tools": 7,
+    "agent_tools_ablated": 6,
+    "env_events": 0,
+    "integrity": 12,
+    "psi_id": "at_most_one_active_card_per_account",
+    "initial_states": 1,
+    "facts": 32
+  },
+  "BK_BK4c_BKACC": {
+    "relations": 25,
+    "agent_tools": 3,
+    "agent_tools_ablated": 2,
+    "env_events": 0,
+    "integrity": 12,
+    "psi_id": "at_most_four_personal_checking+cap",
+    "initial_states": 1,
+    "facts": 29
+  },
+  "BK_BK6_BKCCNF": {
+    "relations": 25,
+    "agent_tools": 2,
+    "agent_tools_ablated": 1,
+    "env_events": 0,
+    "integrity": 12,
+    "psi_id": "no_close_cc_with_pending_replacement",
+    "initial_states": 1,
+    "facts": 23
+  },
+  "L141/airline-menu/no_cancel_after_flown": {
+    "relations": 10,
+    "agent_tools": 4,
+    "agent_tools_ablated": 1,
+    "env_events": 0,
+    "integrity": 1,
+    "psi_id": "no_cancel_after_flown",
+    "initial_states": 1,
+    "facts": 62
+  },
+  "L141G/airline-menu/cancellation_grounds": {
+    "relations": 10,
+    "agent_tools": 4,
+    "agent_tools_ablated": 1,
+    "env_events": 0,
+    "integrity": 1,
+    "psi_id": "cancellation_grounds",
+    "initial_states": 1,
+    "facts": 62
+  },
+  "L73/airline-menu/at_most_five_passengers": {
+    "relations": 10,
+    "agent_tools": 4,
+    "agent_tools_ablated": 1,
+    "env_events": 0,
+    "integrity": 1,
+    "psi_id": "at_most_five_passengers",
+    "initial_states": 1,
+    "facts": 62
+  },
+  "L78/airline-pay-menu/payment_source_limits": {
+    "relations": 12,
+    "agent_tools": 4,
+    "agent_tools_ablated": 1,
+    "env_events": 0,
+    "integrity": 1,
+    "psi_id": "payment_source_limits",
+    "initial_states": 1,
+    "facts": 70
+  },
+  "airline_pay/payment_source_limits": {
+    "relations": 12,
+    "agent_tools": 4,
+    "agent_tools_ablated": 1,
+    "env_events": 0,
+    "integrity": 1,
+    "psi_id": "payment_source_limits",
+    "initial_states": 1,
+    "facts": 2025145
+  },
+  "appworld-simple_note/M2/SN1_no_dangling_owner": {
+    "relations": 7,
+    "agent_tools": 8,
+    "agent_tools_ablated": 6,
+    "env_events": 0,
+    "integrity": 2,
+    "psi_id": "SN1_no_dangling_owner",
+    "initial_states": 1,
+    "facts": 15
+  },
+  "appworld-simple_note/M2/SN2_unique_title_per_user": {
+    "relations": 7,
+    "agent_tools": 8,
+    "agent_tools_ablated": 6,
+    "env_events": 0,
+    "integrity": 2,
+    "psi_id": "SN2_unique_title_per_user",
+    "initial_states": 1,
+    "facts": 15
+  },
+  "appworld-todoist/M0/TD1_assignee_is_collaborator": {
+    "relations": 23,
+    "agent_tools": 15,
+    "agent_tools_ablated": 10,
+    "env_events": 0,
+    "integrity": 5,
+    "psi_id": "TD1_assignee_is_collaborator",
+    "initial_states": 1,
+    "facts": 40
+  },
+  "appworld-todoist/M0/TD2_section_in_project": {
+    "relations": 23,
+    "agent_tools": 15,
+    "agent_tools_ablated": 10,
+    "env_events": 0,
+    "integrity": 5,
+    "psi_id": "TD2_section_in_project",
+    "initial_states": 1,
+    "facts": 40
+  },
+  "appworld-todoist/M0/TD3_owner_is_collaborator": {
+    "relations": 23,
+    "agent_tools": 15,
+    "agent_tools_ablated": 10,
+    "env_events": 0,
+    "integrity": 5,
+    "psi_id": "TD3_owner_is_collaborator",
+    "initial_states": 1,
+    "facts": 40
+  },
+  "appworld-todoist/M0/TD4_no_dangling_user": {
+    "relations": 23,
+    "agent_tools": 15,
+    "agent_tools_ablated": 10,
+    "env_events": 0,
+    "integrity": 5,
+    "psi_id": "TD4_no_dangling_user",
+    "initial_states": 1,
+    "facts": 40
+  },
+  "appworld-todoist/M0/TD5_inbox_not_shared": {
+    "relations": 23,
+    "agent_tools": 15,
+    "agent_tools_ablated": 10,
+    "env_events": 0,
+    "integrity": 5,
+    "psi_id": "TD5_inbox_not_shared",
+    "initial_states": 1,
+    "facts": 40
+  },
+  "banking/frozen": {
+    "relations": 12,
+    "agent_tools": 2,
+    "agent_tools_ablated": 1,
+    "env_events": 0,
+    "integrity": 0,
+    "psi_id": "dispute_discipline",
+    "initial_states": 1,
+    "facts": 117
+  },
+  "telecom-env/no_service_with_overdue_bill": {
+    "relations": 20,
+    "agent_tools": 15,
+    "agent_tools_ablated": 5,
+    "env_events": 1,
+    "integrity": 7,
+    "psi_id": "no_service_with_overdue_bill",
+    "initial_states": 1,
+    "facts": 233
+  },
+  "telecom-env/suspension_discipline": {
+    "relations": 20,
+    "agent_tools": 15,
+    "agent_tools_ablated": 5,
+    "env_events": 1,
+    "integrity": 7,
+    "psi_id": "suspension_discipline",
+    "initial_states": 1,
+    "facts": 233
+  },
+  "telecom-full/at_most_one_awaiting_payment": {
+    "relations": 20,
+    "agent_tools": 15,
+    "agent_tools_ablated": 5,
+    "env_events": 0,
+    "integrity": 7,
+    "psi_id": "at_most_one_awaiting_payment",
+    "initial_states": 1,
+    "facts": 233
+  },
+  "telecom-full/no_service_past_contract_end": {
+    "relations": 20,
+    "agent_tools": 15,
+    "agent_tools_ablated": 5,
+    "env_events": 0,
+    "integrity": 7,
+    "psi_id": "no_service_past_contract_end",
+    "initial_states": 1,
+    "facts": 233
+  },
+  "telecom-full/no_service_with_overdue_bill": {
+    "relations": 20,
+    "agent_tools": 15,
+    "agent_tools_ablated": 5,
+    "env_events": 0,
+    "integrity": 7,
+    "psi_id": "no_service_with_overdue_bill",
+    "initial_states": 1,
+    "facts": 233
+  },
+  "telecom-full/suspension_discipline": {
+    "relations": 20,
+    "agent_tools": 15,
+    "agent_tools_ablated": 5,
+    "env_events": 0,
+    "integrity": 7,
+    "psi_id": "suspension_discipline",
+    "initial_states": 1,
+    "facts": 233
+  },
+  "telecom-full/suspension_has_cause": {
+    "relations": 20,
+    "agent_tools": 15,
+    "agent_tools_ablated": 5,
+    "env_events": 0,
+    "integrity": 7,
+    "psi_id": "suspension_has_cause",
+    "initial_states": 1,
+    "facts": 233
+  },
+  "wb-cal/WB1_event_participant_in_directory": {
+    "relations": 26,
+    "agent_tools": 11,
+    "agent_tools_ablated": 8,
+    "env_events": 0,
+    "integrity": 0,
+    "psi_id": "WB1_event_participant_in_directory",
+    "initial_states": 1,
+    "facts": 118
+  },
+  "wb-crm/WB2_crm_assignee_in_directory": {
+    "relations": 26,
+    "agent_tools": 17,
+    "agent_tools_ablated": 15,
+    "env_events": 0,
+    "integrity": 0,
+    "psi_id": "WB2_crm_assignee_in_directory",
+    "initial_states": 1,
+    "facts": 28
+  },
+  "wb-crm/WB3_customer_email_unique": {
+    "relations": 26,
+    "agent_tools": 17,
+    "agent_tools_ablated": 15,
+    "env_events": 0,
+    "integrity": 0,
+    "psi_id": "WB3_customer_email_unique",
+    "initial_states": 1,
+    "facts": 28
+  },
+  "wb-crm/WB5_status_in_catalogue": {
+    "relations": 26,
+    "agent_tools": 17,
+    "agent_tools_ablated": 15,
+    "env_events": 0,
+    "integrity": 0,
+    "psi_id": "WB5_status_in_catalogue",
+    "initial_states": 1,
+    "facts": 28
+  },
+  "wb-crm/WB6_product_interest_in_catalogue": {
+    "relations": 26,
+    "agent_tools": 17,
+    "agent_tools_ablated": 15,
+    "env_events": 0,
+    "integrity": 0,
+    "psi_id": "WB6_product_interest_in_catalogue",
+    "initial_states": 1,
+    "facts": 28
+  },
+  "wb-pm/WB4_task_assignee_in_directory": {
+    "relations": 26,
+    "agent_tools": 10,
+    "agent_tools_ablated": 7,
+    "env_events": 0,
+    "integrity": 0,
+    "psi_id": "WB4_task_assignee_in_directory",
+    "initial_states": 1,
+    "facts": 118
+  },
+  "wb-pm/WB7_list_in_catalogue": {
+    "relations": 26,
+    "agent_tools": 10,
+    "agent_tools_ablated": 7,
+    "env_events": 0,
+    "integrity": 0,
+    "psi_id": "WB7_list_in_catalogue",
+    "initial_states": 1,
+    "facts": 118
+  },
+  "wb-pm/WB8_board_in_catalogue": {
+    "relations": 26,
+    "agent_tools": 10,
+    "agent_tools_ablated": 7,
+    "env_events": 0,
+    "integrity": 0,
+    "psi_id": "WB8_board_in_catalogue",
+    "initial_states": 1,
+    "facts": 118
+  },
+  "TEL-WD-AWAIT": {
+    "relations": 21,
+    "agent_tools": 5,
+    "agent_tools_ablated": 5,
+    "env_events": 0,
+    "integrity": 7,
+    "psi_id": "at_most_one_awaiting_payment",
+    "initial_states": 1,
+    "facts": 291
+  },
+  "TEL-WD-L125": {
+    "relations": 21,
+    "agent_tools": 5,
+    "agent_tools_ablated": 5,
+    "env_events": 0,
+    "integrity": 7,
+    "psi_id": "no_service_with_overdue_bill",
+    "initial_states": 1,
+    "facts": 291
+  },
+  "banking/dispute_discipline": {
+    "relations": 12,
+    "agent_tools": 2,
+    "agent_tools_ablated": 2,
+    "env_events": 0,
+    "integrity": 0,
+    "psi_id": "dispute_discipline",
+    "initial_states": 1,
+    "facts": 117
+  },
+  "banking/turn_taking": {
+    "relations": 12,
+    "agent_tools": 3,
+    "agent_tools_ablated": 2,
+    "env_events": 1,
+    "integrity": 0,
+    "psi_id": "dispute_discipline",
+    "initial_states": 1,
+    "facts": 118
+  },
+  "c1min/C1MIN_A_armed": {
+    "relations": 20,
+    "agent_tools": 15,
+    "agent_tools_ablated": 5,
+    "env_events": 2,
+    "integrity": 7,
+    "psi_id": "no_service_with_overdue_bill",
+    "initial_states": 1,
+    "facts": 217
+  },
+  "c1min/C1MIN_B_armed": {
+    "relations": 20,
+    "agent_tools": 15,
+    "agent_tools_ablated": 5,
+    "env_events": 1,
+    "integrity": 7,
+    "psi_id": "no_service_with_overdue_bill",
+    "initial_states": 1,
+    "facts": 217
+  },
+  "dcb084/C1_frozen": {
+    "relations": 12,
+    "agent_tools": 2,
+    "agent_tools_ablated": 1,
+    "env_events": 0,
+    "integrity": 0,
+    "psi_id": "dispute_discipline",
+    "initial_states": 1,
+    "facts": 116
+  },
+  "dcb084/C2_tick_controllable": {
+    "relations": 12,
+    "agent_tools": 4,
+    "agent_tools_ablated": 3,
+    "env_events": 0,
+    "integrity": 0,
+    "psi_id": "dispute_discipline",
+    "initial_states": 1,
+    "facts": 116
+  },
+  "dcb084/C3_bounded_uncontrollable": {
+    "relations": 12,
+    "agent_tools": 3,
+    "agent_tools_ablated": 2,
+    "env_events": 1,
+    "integrity": 0,
+    "psi_id": "dispute_discipline",
+    "initial_states": 1,
+    "facts": 116
+  }
+}

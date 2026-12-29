@@ -1,0 +1,25 @@
+\begin{table}[t]
+\caption{\texttt{RelShield} synthesis results. The upper block is the main census on the benchmark environments with percentages taken over it. The last row reports the controlled extensions separately.}
+\centering\small
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}l rr @{\hspace{8pt}} rrr @{\hspace{8pt}} rrr@{}}
+\toprule
+ & & & \multicolumn{3}{c}{\texttt{RelShield}} & \multicolumn{3}{c}{Shield class} \\
+\cmidrule(lr){4-6}\cmidrule(l){7-9}
+Benchmark & Env. & Inst. & Symbolic & Finite & NC &
+$\Sstar{=}\Gc$ & $\Sstar{=}\Sone$ & $\Sstar{\subsetneq}\Sone$ \\
+\midrule
+$\tau^2$-bench Telecom & @@suite_0_1@@ & @@suite_0_2@@  & @@suite_0_3@@  & @@suite_0_4@@ & @@suite_0_5@@ & @@suite_0_6@@  & @@suite_0_7@@ & @@suite_0_8@@ \\
+$\tau^2$-bench Airline & @@suite_1_1@@ & @@suite_1_2@@ & @@suite_1_3@@ & @@suite_1_4@@ & @@suite_1_5@@ & @@suite_1_6@@  & @@suite_1_7@@ & @@suite_1_8@@ \\
+$\tau^2$-bench Banking & @@suite_2_1@@ & @@suite_2_2@@  & @@suite_2_3@@  & @@suite_2_4@@ & @@suite_2_5@@ & @@suite_2_6@@  & @@suite_2_7@@ & @@suite_2_8@@ \\
+AppWorld               & @@suite_3_1@@ & @@suite_3_2@@  & @@suite_3_3@@  & @@suite_3_4@@ & @@suite_3_5@@ & @@suite_3_6@@  & @@suite_3_7@@ & @@suite_3_8@@ \\
+WorkBench              & @@suite_4_1@@ & @@suite_4_2@@  & @@suite_4_3@@  & @@suite_4_4@@ & @@suite_4_5@@ & @@suite_4_6@@  & @@suite_4_7@@ & @@suite_4_8@@ \\
+\midrule
+Total & @@suite_5_1@@ & @@suite_5_2@@ & @@suite_5_3@@ & @@suite_5_4@@ & @@suite_5_5@@ & @@suite_5_6@@ & @@suite_5_7@@ & @@suite_5_8@@ \\
+Share & & & @@suite_6_3@@\% & @@suite_6_4@@\% & @@suite_6_5@@\% & @@suite_6_6@@\% & @@suite_6_7@@\% & @@suite_6_8@@\% \\
+\midrule
+Controlled extensions & @@suite_7_1@@ & @@suite_7_2@@ & @@suite_7_3@@ & @@suite_7_4@@ & @@suite_7_5@@ & @@suite_7_6@@ & @@suite_7_7@@ & @@suite_7_8@@ \\
+\bottomrule
+\end{tabular}
+\label{tab:suite}
+\end{table}

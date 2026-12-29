@@ -1,0 +1,331 @@
+{
+  "AP_BAGS_common_expanded": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "1e90df57dd9c6e74"
+  },
+  "AP_BAGS_teethbag_expanded": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "f059357b9d42f1a9"
+  },
+  "AP_CERT_commoncert_expanded": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "3d1e118c2ff342ad"
+  },
+  "AP_CERT_teethcert_expanded": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "17d8acf2de961552"
+  },
+  "AP_CGRD_common_expanded": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "8cdfebc2e7fcd6e1"
+  },
+  "AP_ITIN_common_expanded": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "1d227d040f3b4988"
+  },
+  "AP_ITIN_teethitin_expanded": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "1403b82d6f8dc581"
+  },
+  "AP_NCAF_common_expanded": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "4ae4fcbb5ca273db"
+  },
+  "BK_BK3c_BKCARD": {
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "input_fingerprint": "3b9a2bbb8c2647e2"
+  },
+  "BK_BK4c_BKACC": {
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "input_fingerprint": "f1d6234fed57d50a"
+  },
+  "BK_BK6_BKCCNF": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "9ebbc233f04ce2bd"
+  },
+  "L141/airline-menu/no_cancel_after_flown": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "356d5fbe72fdfa18"
+  },
+  "L141G/airline-menu/cancellation_grounds": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "51ef6c40e6a93f48"
+  },
+  "L73/airline-menu/at_most_five_passengers": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "a8222ee4559e9a73"
+  },
+  "L78/airline-pay-menu/payment_source_limits": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "04c69f4066eb3575"
+  },
+  "appworld-simple_note/M2/SN1_no_dangling_owner": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "63a8d1f8e6a52f40"
+  },
+  "appworld-simple_note/M2/SN2_unique_title_per_user": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "a100646e7d63c030"
+  },
+  "banking/dispute_discipline": {
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "input_fingerprint": "74a7bff992310a0f"
+  },
+  "banking/frozen": {
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "input_fingerprint": "48ed96e09b65b135"
+  },
+  "banking/turn_taking": {
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "input_fingerprint": "1990e4242d64c37a"
+  },
+  "c1min/C1MIN_A_armed": {
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "input_fingerprint": "67d28152031defa3"
+  },
+  "c1min/C1MIN_B_armed": {
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "input_fingerprint": "1f5c2bc06bc28065"
+  },
+  "dcb084/C1_frozen": {
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "input_fingerprint": "15d08c7b52b5361b"
+  },
+  "dcb084/C2_tick_controllable": {
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "input_fingerprint": "9946272b44e97c5a"
+  },
+  "dcb084/C3_bounded_uncontrollable": {
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "input_fingerprint": "b9c864a04edca00d"
+  },
+  "telecom-env/no_service_with_overdue_bill": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "7e5c4e0f94174953"
+  },
+  "telecom-env/suspension_discipline": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "1a74ee0aa6e83e9c"
+  },
+  "telecom-full/at_most_one_awaiting_payment": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "b46c73e3cdbf8fa5"
+  },
+  "telecom-full/no_service_past_contract_end": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "e9678a7790cc830c"
+  },
+  "telecom-full/no_service_with_overdue_bill": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "2349a0e8290121e1"
+  },
+  "telecom-full/suspension_discipline": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "b8e1b0021bd04b80"
+  },
+  "telecom-full/suspension_has_cause": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "68502b2f005836a8"
+  },
+  "wb-cal/WB1_event_participant_in_directory": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "07330bfb9ecc9821"
+  },
+  "wb-crm/WB2_crm_assignee_in_directory": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "b166c80464c2bd26"
+  },
+  "wb-crm/WB5_status_in_catalogue": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "34729490531c0609"
+  },
+  "wb-crm/WB6_product_interest_in_catalogue": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "3e7d9207a47cca0d"
+  },
+  "wb-pm/WB4_task_assignee_in_directory": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "b5328208867b2eed"
+  },
+  "wb-pm/WB7_list_in_catalogue": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "647ef89691183e63"
+  },
+  "wb-pm/WB8_board_in_catalogue": {
+    "synthesis_route": "GLOBAL_SYMBOLIC",
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "cc150c402c02e0bc"
+  },
+  "AP_AM5P_common_expanded": {
+    "certificate_mechanism": "NORMALIZED_IDENTITY",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "84cbd21d42292797",
+    "synthesis_route": "GLOBAL_SYMBOLIC"
+  },
+  "airline_pay/payment_source_limits": {
+    "certificate_mechanism": "NORMALIZED_IDENTITY",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "5162bbb10096f294",
+    "synthesis_route": "GLOBAL_SYMBOLIC"
+  },
+  "appworld-todoist/M0/TD1_assignee_is_collaborator": {
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "65433635ede3629f",
+    "synthesis_route": "GLOBAL_SYMBOLIC"
+  },
+  "appworld-todoist/M0/TD2_section_in_project": {
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "2d1902200da906d7",
+    "synthesis_route": "GLOBAL_SYMBOLIC"
+  },
+  "appworld-todoist/M0/TD3_owner_is_collaborator": {
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "b498d2d224ed10e7",
+    "synthesis_route": "GLOBAL_SYMBOLIC"
+  },
+  "appworld-todoist/M0/TD4_no_dangling_user": {
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "b377fbb6d0c97222",
+    "synthesis_route": "GLOBAL_SYMBOLIC"
+  },
+  "appworld-todoist/M0/TD5_inbox_not_shared": {
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "d42f3a9d49e2c90a",
+    "synthesis_route": "GLOBAL_SYMBOLIC"
+  },
+  "wb-crm/WB3_customer_email_unique": {
+    "certificate_mechanism": "GLOBAL_SMT",
+    "certificate_scope": "GLOBAL",
+    "exact_interface_certified": true,
+    "input_fingerprint": "dbbdb9d6f73fa43c",
+    "synthesis_route": "GLOBAL_SYMBOLIC"
+  }
+}

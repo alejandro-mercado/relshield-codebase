@@ -1,0 +1,19 @@
+{\footnotesize
+\begin{longtable}{@{}L{4.0cm}L{4.3cm}L{1.6cm}L{2.6cm}@{}}
+\caption{Controlled extensions: synthesis outcome and synthesized shield class.}\label{tab:extensions}\\
+\toprule Environment & Requirement & Outcome & Shield class \\ \midrule \endfirsthead
+\toprule Environment & Requirement & Outcome & Shield class \\ \midrule \endhead
+\multicolumn{4}{@{}l}{\emph{Telecom}} \\
+C1001 + overdue + payment events & no active line with an overdue bill & @@extensions_0_outcome@@ & @@extensions_0_class@@ \\
+C1001 + overdue event & no active line with an overdue bill & @@extensions_1_outcome@@ & @@extensions_1_class@@ \\
+whole DB, key-scheduled & no active line with an overdue bill & @@extensions_2_outcome@@ & @@extensions_2_class@@ \\
+ & one bill awaiting payment & @@extensions_3_outcome@@ & @@extensions_3_class@@ \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Banking}} \\
+dispute arm C1, frozen & dispute cap and 60-day window & @@extensions_4_outcome@@ & @@extensions_4_class@@ \\
+dispute arm C2, agent ticks & dispute cap and 60-day window & @@extensions_5_outcome@@ & @@extensions_5_class@@ \\
+dispute arm C3, bounded env. & dispute cap and 60-day window & @@extensions_6_outcome@@ & @@extensions_6_class@@ \\
+dispute, day per call & dispute cap and 60-day window & @@extensions_7_outcome@@ & @@extensions_7_class@@ \\
+dispute, turn-taking day & dispute cap and 60-day window & @@extensions_8_outcome@@ & @@extensions_8_class@@ \\
+\bottomrule
+\end{longtable}}

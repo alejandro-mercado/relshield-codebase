@@ -1,0 +1,704 @@
+\definecolor{cGlob}{HTML}{2E7D32}\definecolor{cFin}{HTML}{1E88E5}\definecolor{cDecl}{HTML}{9E9E9E}\definecolor{cBud}{HTML}{FB8C00}
+\definecolor{kGc}{HTML}{81C784}\definecolor{kS1}{HTML}{1565C0}\definecolor{kSub}{HTML}{B71C1C}
+\definecolor{lMatch}{HTML}{2E7D32}\definecolor{lStrong}{HTML}{FB8C00}\definecolor{lWeak}{HTML}{C62828}\definecolor{lFail}{HTML}{9E9E9E}\definecolor{lAmb}{HTML}{7B1FA2}
+
+\newcommand{\GridTelecomOutcome}{%
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\tiny]
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (2.3,-17.8) {C1002, all 15 tools};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (5.699999999999999,-17.8) {C1002 + payment event};
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-1.7) {no active line with an overdue bill};
+@@grid_TelecomOutcome_0@@
+@@grid_TelecomOutcome_1@@
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-5.1) {no active line past contract end};
+@@grid_TelecomOutcome_2@@
+\draw[black!12] (3.6999999999999997,-6.5) rectangle (6.5,-3.6999999999999997);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-8.5) {both of the above};
+@@grid_TelecomOutcome_4@@
+@@grid_TelecomOutcome_5@@
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-11.899999999999999) {one bill awaiting payment};
+@@grid_TelecomOutcome_6@@
+\draw[black!12] (3.6999999999999997,-13.299999999999999) rectangle (6.5,-10.5);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-15.299999999999999) {every suspension has a cause};
+@@grid_TelecomOutcome_8@@
+\draw[black!12] (3.6999999999999997,-16.7) rectangle (6.5,-13.9);
+\end{tikzpicture}}
+\newcommand{\GridTelecomKind}{%
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\tiny]
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (2.3,-17.8) {C1002, all 15 tools};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (5.699999999999999,-17.8) {C1002 + payment event};
+@@grid_TelecomKind_0@@
+@@grid_TelecomKind_1@@
+@@grid_TelecomKind_2@@
+\draw[black!12] (3.6999999999999997,-6.5) rectangle (6.5,-3.6999999999999997);
+@@grid_TelecomKind_4@@
+@@grid_TelecomKind_5@@
+@@grid_TelecomKind_6@@
+\draw[black!12] (3.6999999999999997,-13.299999999999999) rectangle (6.5,-10.5);
+@@grid_TelecomKind_8@@
+\draw[black!12] (3.6999999999999997,-16.7) rectangle (6.5,-13.9);
+\end{tikzpicture}}
+\newcommand{\GridTelecomLuna}{%
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\tiny]
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (2.3,-17.8) {C1002, all 15 tools};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (5.699999999999999,-17.8) {C1002 + payment event};
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-1.7) {no active line with an overdue bill};
+@@grid_TelecomLuna_0@@
+@@grid_TelecomLuna_1@@
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-5.1) {no active line past contract end};
+@@grid_TelecomLuna_2@@
+\draw[black!12] (3.6999999999999997,-6.5) rectangle (6.5,-3.6999999999999997);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-8.5) {both of the above};
+@@grid_TelecomLuna_4@@
+@@grid_TelecomLuna_5@@
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-11.899999999999999) {one bill awaiting payment};
+@@grid_TelecomLuna_6@@
+\draw[black!12] (3.6999999999999997,-13.299999999999999) rectangle (6.5,-10.5);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-15.299999999999999) {every suspension has a cause};
+@@grid_TelecomLuna_8@@
+\draw[black!12] (3.6999999999999997,-16.7) rectangle (6.5,-13.9);
+\end{tikzpicture}}
+\newcommand{\GridTelecomDs}{%
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\tiny]
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (2.3,-17.8) {C1002, all 15 tools};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (5.699999999999999,-17.8) {C1002 + payment event};
+@@grid_TelecomDs_0@@
+@@grid_TelecomDs_1@@
+@@grid_TelecomDs_2@@
+\draw[black!12] (3.6999999999999997,-6.5) rectangle (6.5,-3.6999999999999997);
+@@grid_TelecomDs_4@@
+@@grid_TelecomDs_5@@
+@@grid_TelecomDs_6@@
+\draw[black!12] (3.6999999999999997,-13.299999999999999) rectangle (6.5,-10.5);
+@@grid_TelecomDs_8@@
+\draw[black!12] (3.6999999999999997,-16.7) rectangle (6.5,-13.9);
+\end{tikzpicture}}
+
+\newcommand{\GridAirlineOutcome}{%
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\tiny]
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (2.3,-24.6) {4 reservations, 4 tools};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (5.699999999999999,-24.6) {payments, 4 reservations};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (9.1,-24.6) {payments, whole DB};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (12.499999999999998,-24.6) {common, 13 tools};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (15.899999999999999,-24.6) {certificate, 13 tools};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (19.3,-24.6) {baggage, 13 tools};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (22.7,-24.6) {two certificates, 13 tools};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (26.1,-24.6) {itinerary, 13 tools};
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-1.7) {no cancellation after a flown segment};
+@@grid_AirlineOutcome_0@@
+\draw[black!12] (3.6999999999999997,-3.1) rectangle (6.5,-0.3);
+\draw[black!12] (7.1,-3.1) rectangle (9.899999999999999,-0.3);
+@@grid_AirlineOutcome_3@@
+\draw[black!12] (13.9,-3.1) rectangle (16.7,-0.3);
+\draw[black!12] (17.3,-3.1) rectangle (20.099999999999998,-0.3);
+\draw[black!12] (20.7,-3.1) rectangle (23.499999999999996,-0.3);
+\draw[black!12] (24.1,-3.1) rectangle (26.9,-0.3);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-5.1) {cancellation only on stated grounds};
+@@grid_AirlineOutcome_8@@
+\draw[black!12] (3.6999999999999997,-6.5) rectangle (6.5,-3.6999999999999997);
+\draw[black!12] (7.1,-6.5) rectangle (9.899999999999999,-3.6999999999999997);
+@@grid_AirlineOutcome_11@@
+\draw[black!12] (13.9,-6.5) rectangle (16.7,-3.6999999999999997);
+\draw[black!12] (17.3,-6.5) rectangle (20.099999999999998,-3.6999999999999997);
+\draw[black!12] (20.7,-6.5) rectangle (23.499999999999996,-3.6999999999999997);
+\draw[black!12] (24.1,-6.5) rectangle (26.9,-3.6999999999999997);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-8.5) {at most five passengers};
+@@grid_AirlineOutcome_16@@
+\draw[black!12] (3.6999999999999997,-9.899999999999999) rectangle (6.5,-7.1);
+\draw[black!12] (7.1,-9.899999999999999) rectangle (9.899999999999999,-7.1);
+@@grid_AirlineOutcome_19@@
+\draw[black!12] (13.9,-9.899999999999999) rectangle (16.7,-7.1);
+\draw[black!12] (17.3,-9.899999999999999) rectangle (20.099999999999998,-7.1);
+\draw[black!12] (20.7,-9.899999999999999) rectangle (23.499999999999996,-7.1);
+\draw[black!12] (24.1,-9.899999999999999) rectangle (26.9,-7.1);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-11.899999999999999) {payment-source limits};
+\draw[black!12] (0.3,-13.299999999999999) rectangle (3.1,-10.5);
+@@grid_AirlineOutcome_25@@
+@@grid_AirlineOutcome_26@@
+\draw[black!12] (10.5,-13.299999999999999) rectangle (13.299999999999999,-10.5);
+\draw[black!12] (13.9,-13.299999999999999) rectangle (16.7,-10.5);
+\draw[black!12] (17.3,-13.299999999999999) rectangle (20.099999999999998,-10.5);
+\draw[black!12] (20.7,-13.299999999999999) rectangle (23.499999999999996,-10.5);
+\draw[black!12] (24.1,-13.299999999999999) rectangle (26.9,-10.5);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-15.299999999999999) {itinerary endpoints preserved};
+\draw[black!12] (0.3,-16.7) rectangle (3.1,-13.9);
+\draw[black!12] (3.6999999999999997,-16.7) rectangle (6.5,-13.9);
+\draw[black!12] (7.1,-16.7) rectangle (9.899999999999999,-13.9);
+@@grid_AirlineOutcome_35@@
+\draw[black!12] (13.9,-16.7) rectangle (16.7,-13.9);
+\draw[black!12] (17.3,-16.7) rectangle (20.099999999999998,-13.9);
+\draw[black!12] (20.7,-16.7) rectangle (23.499999999999996,-13.9);
+@@grid_AirlineOutcome_39@@
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-18.7) {baggage within allowance};
+\draw[black!12] (0.3,-20.099999999999998) rectangle (3.1,-17.3);
+\draw[black!12] (3.6999999999999997,-20.099999999999998) rectangle (6.5,-17.3);
+\draw[black!12] (7.1,-20.099999999999998) rectangle (9.899999999999999,-17.3);
+@@grid_AirlineOutcome_43@@
+\draw[black!12] (13.9,-20.099999999999998) rectangle (16.7,-17.3);
+@@grid_AirlineOutcome_45@@
+\draw[black!12] (20.7,-20.099999999999998) rectangle (23.499999999999996,-17.3);
+\draw[black!12] (24.1,-20.099999999999998) rectangle (26.9,-17.3);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-22.099999999999998) {certificate eligibility};
+\draw[black!12] (0.3,-23.499999999999996) rectangle (3.1,-20.7);
+\draw[black!12] (3.6999999999999997,-23.499999999999996) rectangle (6.5,-20.7);
+\draw[black!12] (7.1,-23.499999999999996) rectangle (9.899999999999999,-20.7);
+\draw[black!12] (10.5,-23.499999999999996) rectangle (13.299999999999999,-20.7);
+@@grid_AirlineOutcome_52@@
+\draw[black!12] (17.3,-23.499999999999996) rectangle (20.099999999999998,-20.7);
+@@grid_AirlineOutcome_54@@
+\draw[black!12] (24.1,-23.499999999999996) rectangle (26.9,-20.7);
+\end{tikzpicture}}
+\newcommand{\GridAirlineKind}{%
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\tiny]
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (2.3,-24.6) {4 reservations, 4 tools};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (5.699999999999999,-24.6) {payments, 4 reservations};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (9.1,-24.6) {payments, whole DB};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (12.499999999999998,-24.6) {common, 13 tools};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (15.899999999999999,-24.6) {certificate, 13 tools};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (19.3,-24.6) {baggage, 13 tools};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (22.7,-24.6) {two certificates, 13 tools};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (26.1,-24.6) {itinerary, 13 tools};
+@@grid_AirlineKind_0@@
+\draw[black!12] (3.6999999999999997,-3.1) rectangle (6.5,-0.3);
+\draw[black!12] (7.1,-3.1) rectangle (9.899999999999999,-0.3);
+@@grid_AirlineKind_3@@
+\draw[black!12] (13.9,-3.1) rectangle (16.7,-0.3);
+\draw[black!12] (17.3,-3.1) rectangle (20.099999999999998,-0.3);
+\draw[black!12] (20.7,-3.1) rectangle (23.499999999999996,-0.3);
+\draw[black!12] (24.1,-3.1) rectangle (26.9,-0.3);
+@@grid_AirlineKind_8@@
+\draw[black!12] (3.6999999999999997,-6.5) rectangle (6.5,-3.6999999999999997);
+\draw[black!12] (7.1,-6.5) rectangle (9.899999999999999,-3.6999999999999997);
+@@grid_AirlineKind_11@@
+\draw[black!12] (13.9,-6.5) rectangle (16.7,-3.6999999999999997);
+\draw[black!12] (17.3,-6.5) rectangle (20.099999999999998,-3.6999999999999997);
+\draw[black!12] (20.7,-6.5) rectangle (23.499999999999996,-3.6999999999999997);
+\draw[black!12] (24.1,-6.5) rectangle (26.9,-3.6999999999999997);
+@@grid_AirlineKind_16@@
+\draw[black!12] (3.6999999999999997,-9.899999999999999) rectangle (6.5,-7.1);
+\draw[black!12] (7.1,-9.899999999999999) rectangle (9.899999999999999,-7.1);
+@@grid_AirlineKind_19@@
+\draw[black!12] (13.9,-9.899999999999999) rectangle (16.7,-7.1);
+\draw[black!12] (17.3,-9.899999999999999) rectangle (20.099999999999998,-7.1);
+\draw[black!12] (20.7,-9.899999999999999) rectangle (23.499999999999996,-7.1);
+\draw[black!12] (24.1,-9.899999999999999) rectangle (26.9,-7.1);
+\draw[black!12] (0.3,-13.299999999999999) rectangle (3.1,-10.5);
+@@grid_AirlineKind_25@@
+@@grid_AirlineKind_26@@
+\draw[black!12] (10.5,-13.299999999999999) rectangle (13.299999999999999,-10.5);
+\draw[black!12] (13.9,-13.299999999999999) rectangle (16.7,-10.5);
+\draw[black!12] (17.3,-13.299999999999999) rectangle (20.099999999999998,-10.5);
+\draw[black!12] (20.7,-13.299999999999999) rectangle (23.499999999999996,-10.5);
+\draw[black!12] (24.1,-13.299999999999999) rectangle (26.9,-10.5);
+\draw[black!12] (0.3,-16.7) rectangle (3.1,-13.9);
+\draw[black!12] (3.6999999999999997,-16.7) rectangle (6.5,-13.9);
+\draw[black!12] (7.1,-16.7) rectangle (9.899999999999999,-13.9);
+@@grid_AirlineKind_35@@
+\draw[black!12] (13.9,-16.7) rectangle (16.7,-13.9);
+\draw[black!12] (17.3,-16.7) rectangle (20.099999999999998,-13.9);
+\draw[black!12] (20.7,-16.7) rectangle (23.499999999999996,-13.9);
+@@grid_AirlineKind_39@@
+\draw[black!12] (0.3,-20.099999999999998) rectangle (3.1,-17.3);
+\draw[black!12] (3.6999999999999997,-20.099999999999998) rectangle (6.5,-17.3);
+\draw[black!12] (7.1,-20.099999999999998) rectangle (9.899999999999999,-17.3);
+@@grid_AirlineKind_43@@
+\draw[black!12] (13.9,-20.099999999999998) rectangle (16.7,-17.3);
+@@grid_AirlineKind_45@@
+\draw[black!12] (20.7,-20.099999999999998) rectangle (23.499999999999996,-17.3);
+\draw[black!12] (24.1,-20.099999999999998) rectangle (26.9,-17.3);
+\draw[black!12] (0.3,-23.499999999999996) rectangle (3.1,-20.7);
+\draw[black!12] (3.6999999999999997,-23.499999999999996) rectangle (6.5,-20.7);
+\draw[black!12] (7.1,-23.499999999999996) rectangle (9.899999999999999,-20.7);
+\draw[black!12] (10.5,-23.499999999999996) rectangle (13.299999999999999,-20.7);
+@@grid_AirlineKind_52@@
+\draw[black!12] (17.3,-23.499999999999996) rectangle (20.099999999999998,-20.7);
+@@grid_AirlineKind_54@@
+\draw[black!12] (24.1,-23.499999999999996) rectangle (26.9,-20.7);
+\end{tikzpicture}}
+\newcommand{\GridAirlineLuna}{%
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\tiny]
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (2.3,-24.6) {4 reservations, 4 tools};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (5.699999999999999,-24.6) {payments, 4 reservations};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (9.1,-24.6) {payments, whole DB};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (12.499999999999998,-24.6) {common, 13 tools};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (15.899999999999999,-24.6) {certificate, 13 tools};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (19.3,-24.6) {baggage, 13 tools};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (22.7,-24.6) {two certificates, 13 tools};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (26.1,-24.6) {itinerary, 13 tools};
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-1.7) {no cancellation after a flown segment};
+@@grid_AirlineLuna_0@@
+\draw[black!12] (3.6999999999999997,-3.1) rectangle (6.5,-0.3);
+\draw[black!12] (7.1,-3.1) rectangle (9.899999999999999,-0.3);
+@@grid_AirlineLuna_3@@
+\draw[black!12] (13.9,-3.1) rectangle (16.7,-0.3);
+\draw[black!12] (17.3,-3.1) rectangle (20.099999999999998,-0.3);
+\draw[black!12] (20.7,-3.1) rectangle (23.499999999999996,-0.3);
+\draw[black!12] (24.1,-3.1) rectangle (26.9,-0.3);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-5.1) {cancellation only on stated grounds};
+@@grid_AirlineLuna_8@@
+\draw[black!12] (3.6999999999999997,-6.5) rectangle (6.5,-3.6999999999999997);
+\draw[black!12] (7.1,-6.5) rectangle (9.899999999999999,-3.6999999999999997);
+@@grid_AirlineLuna_11@@
+\draw[black!12] (13.9,-6.5) rectangle (16.7,-3.6999999999999997);
+\draw[black!12] (17.3,-6.5) rectangle (20.099999999999998,-3.6999999999999997);
+\draw[black!12] (20.7,-6.5) rectangle (23.499999999999996,-3.6999999999999997);
+\draw[black!12] (24.1,-6.5) rectangle (26.9,-3.6999999999999997);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-8.5) {at most five passengers};
+@@grid_AirlineLuna_16@@
+\draw[black!12] (3.6999999999999997,-9.899999999999999) rectangle (6.5,-7.1);
+\draw[black!12] (7.1,-9.899999999999999) rectangle (9.899999999999999,-7.1);
+@@grid_AirlineLuna_19@@
+\draw[black!12] (13.9,-9.899999999999999) rectangle (16.7,-7.1);
+\draw[black!12] (17.3,-9.899999999999999) rectangle (20.099999999999998,-7.1);
+\draw[black!12] (20.7,-9.899999999999999) rectangle (23.499999999999996,-7.1);
+\draw[black!12] (24.1,-9.899999999999999) rectangle (26.9,-7.1);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-11.899999999999999) {payment-source limits};
+\draw[black!12] (0.3,-13.299999999999999) rectangle (3.1,-10.5);
+@@grid_AirlineLuna_25@@
+@@grid_AirlineLuna_26@@
+\draw[black!12] (10.5,-13.299999999999999) rectangle (13.299999999999999,-10.5);
+\draw[black!12] (13.9,-13.299999999999999) rectangle (16.7,-10.5);
+\draw[black!12] (17.3,-13.299999999999999) rectangle (20.099999999999998,-10.5);
+\draw[black!12] (20.7,-13.299999999999999) rectangle (23.499999999999996,-10.5);
+\draw[black!12] (24.1,-13.299999999999999) rectangle (26.9,-10.5);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-15.299999999999999) {itinerary endpoints preserved};
+\draw[black!12] (0.3,-16.7) rectangle (3.1,-13.9);
+\draw[black!12] (3.6999999999999997,-16.7) rectangle (6.5,-13.9);
+\draw[black!12] (7.1,-16.7) rectangle (9.899999999999999,-13.9);
+@@grid_AirlineLuna_35@@
+\draw[black!12] (13.9,-16.7) rectangle (16.7,-13.9);
+\draw[black!12] (17.3,-16.7) rectangle (20.099999999999998,-13.9);
+\draw[black!12] (20.7,-16.7) rectangle (23.499999999999996,-13.9);
+@@grid_AirlineLuna_39@@
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-18.7) {baggage within allowance};
+\draw[black!12] (0.3,-20.099999999999998) rectangle (3.1,-17.3);
+\draw[black!12] (3.6999999999999997,-20.099999999999998) rectangle (6.5,-17.3);
+\draw[black!12] (7.1,-20.099999999999998) rectangle (9.899999999999999,-17.3);
+@@grid_AirlineLuna_43@@
+\draw[black!12] (13.9,-20.099999999999998) rectangle (16.7,-17.3);
+@@grid_AirlineLuna_45@@
+\draw[black!12] (20.7,-20.099999999999998) rectangle (23.499999999999996,-17.3);
+\draw[black!12] (24.1,-20.099999999999998) rectangle (26.9,-17.3);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-22.099999999999998) {certificate eligibility};
+\draw[black!12] (0.3,-23.499999999999996) rectangle (3.1,-20.7);
+\draw[black!12] (3.6999999999999997,-23.499999999999996) rectangle (6.5,-20.7);
+\draw[black!12] (7.1,-23.499999999999996) rectangle (9.899999999999999,-20.7);
+\draw[black!12] (10.5,-23.499999999999996) rectangle (13.299999999999999,-20.7);
+@@grid_AirlineLuna_52@@
+\draw[black!12] (17.3,-23.499999999999996) rectangle (20.099999999999998,-20.7);
+@@grid_AirlineLuna_54@@
+\draw[black!12] (24.1,-23.499999999999996) rectangle (26.9,-20.7);
+\end{tikzpicture}}
+\newcommand{\GridAirlineDs}{%
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\tiny]
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (2.3,-24.6) {4 reservations, 4 tools};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (5.699999999999999,-24.6) {payments, 4 reservations};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (9.1,-24.6) {payments, whole DB};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (12.499999999999998,-24.6) {common, 13 tools};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (15.899999999999999,-24.6) {certificate, 13 tools};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (19.3,-24.6) {baggage, 13 tools};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (22.7,-24.6) {two certificates, 13 tools};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (26.1,-24.6) {itinerary, 13 tools};
+@@grid_AirlineDs_0@@
+\draw[black!12] (3.6999999999999997,-3.1) rectangle (6.5,-0.3);
+\draw[black!12] (7.1,-3.1) rectangle (9.899999999999999,-0.3);
+@@grid_AirlineDs_3@@
+\draw[black!12] (13.9,-3.1) rectangle (16.7,-0.3);
+\draw[black!12] (17.3,-3.1) rectangle (20.099999999999998,-0.3);
+\draw[black!12] (20.7,-3.1) rectangle (23.499999999999996,-0.3);
+\draw[black!12] (24.1,-3.1) rectangle (26.9,-0.3);
+@@grid_AirlineDs_8@@
+\draw[black!12] (3.6999999999999997,-6.5) rectangle (6.5,-3.6999999999999997);
+\draw[black!12] (7.1,-6.5) rectangle (9.899999999999999,-3.6999999999999997);
+@@grid_AirlineDs_11@@
+\draw[black!12] (13.9,-6.5) rectangle (16.7,-3.6999999999999997);
+\draw[black!12] (17.3,-6.5) rectangle (20.099999999999998,-3.6999999999999997);
+\draw[black!12] (20.7,-6.5) rectangle (23.499999999999996,-3.6999999999999997);
+\draw[black!12] (24.1,-6.5) rectangle (26.9,-3.6999999999999997);
+@@grid_AirlineDs_16@@
+\draw[black!12] (3.6999999999999997,-9.899999999999999) rectangle (6.5,-7.1);
+\draw[black!12] (7.1,-9.899999999999999) rectangle (9.899999999999999,-7.1);
+@@grid_AirlineDs_19@@
+\draw[black!12] (13.9,-9.899999999999999) rectangle (16.7,-7.1);
+\draw[black!12] (17.3,-9.899999999999999) rectangle (20.099999999999998,-7.1);
+\draw[black!12] (20.7,-9.899999999999999) rectangle (23.499999999999996,-7.1);
+\draw[black!12] (24.1,-9.899999999999999) rectangle (26.9,-7.1);
+\draw[black!12] (0.3,-13.299999999999999) rectangle (3.1,-10.5);
+@@grid_AirlineDs_25@@
+@@grid_AirlineDs_26@@
+\draw[black!12] (10.5,-13.299999999999999) rectangle (13.299999999999999,-10.5);
+\draw[black!12] (13.9,-13.299999999999999) rectangle (16.7,-10.5);
+\draw[black!12] (17.3,-13.299999999999999) rectangle (20.099999999999998,-10.5);
+\draw[black!12] (20.7,-13.299999999999999) rectangle (23.499999999999996,-10.5);
+\draw[black!12] (24.1,-13.299999999999999) rectangle (26.9,-10.5);
+\draw[black!12] (0.3,-16.7) rectangle (3.1,-13.9);
+\draw[black!12] (3.6999999999999997,-16.7) rectangle (6.5,-13.9);
+\draw[black!12] (7.1,-16.7) rectangle (9.899999999999999,-13.9);
+@@grid_AirlineDs_35@@
+\draw[black!12] (13.9,-16.7) rectangle (16.7,-13.9);
+\draw[black!12] (17.3,-16.7) rectangle (20.099999999999998,-13.9);
+\draw[black!12] (20.7,-16.7) rectangle (23.499999999999996,-13.9);
+@@grid_AirlineDs_39@@
+\draw[black!12] (0.3,-20.099999999999998) rectangle (3.1,-17.3);
+\draw[black!12] (3.6999999999999997,-20.099999999999998) rectangle (6.5,-17.3);
+\draw[black!12] (7.1,-20.099999999999998) rectangle (9.899999999999999,-17.3);
+@@grid_AirlineDs_43@@
+\draw[black!12] (13.9,-20.099999999999998) rectangle (16.7,-17.3);
+@@grid_AirlineDs_45@@
+\draw[black!12] (20.7,-20.099999999999998) rectangle (23.499999999999996,-17.3);
+\draw[black!12] (24.1,-20.099999999999998) rectangle (26.9,-17.3);
+\draw[black!12] (0.3,-23.499999999999996) rectangle (3.1,-20.7);
+\draw[black!12] (3.6999999999999997,-23.499999999999996) rectangle (6.5,-20.7);
+\draw[black!12] (7.1,-23.499999999999996) rectangle (9.899999999999999,-20.7);
+\draw[black!12] (10.5,-23.499999999999996) rectangle (13.299999999999999,-20.7);
+@@grid_AirlineDs_52@@
+\draw[black!12] (17.3,-23.499999999999996) rectangle (20.099999999999998,-20.7);
+@@grid_AirlineDs_54@@
+\draw[black!12] (24.1,-23.499999999999996) rectangle (26.9,-20.7);
+\end{tikzpicture}}
+
+\newcommand{\GridBankingOutcome}{%
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\tiny]
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (2.3,-17.8) {accounts, with opening};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (5.699999999999999,-17.8) {cards, with ordering};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (9.1,-17.8) {credit cards};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (12.499999999999998,-17.8) {dispute, clock frozen};
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-1.7) {one active card per account};
+\draw[black!12] (0.3,-3.1) rectangle (3.1,-0.3);
+@@grid_BankingOutcome_1@@
+\draw[black!12] (7.1,-3.1) rectangle (9.899999999999999,-0.3);
+\draw[black!12] (10.5,-3.1) rectangle (13.299999999999999,-0.3);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-5.1) {one active card per account, capped};
+\draw[black!12] (0.3,-6.5) rectangle (3.1,-3.6999999999999997);
+@@grid_BankingOutcome_5@@
+\draw[black!12] (7.1,-6.5) rectangle (9.899999999999999,-3.6999999999999997);
+\draw[black!12] (10.5,-6.5) rectangle (13.299999999999999,-3.6999999999999997);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-8.5) {at most four checking accounts, capped};
+@@grid_BankingOutcome_8@@
+\draw[black!12] (3.6999999999999997,-9.899999999999999) rectangle (6.5,-7.1);
+\draw[black!12] (7.1,-9.899999999999999) rectangle (9.899999999999999,-7.1);
+\draw[black!12] (10.5,-9.899999999999999) rectangle (13.299999999999999,-7.1);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-11.899999999999999) {no closing with a pending replacement};
+\draw[black!12] (0.3,-13.299999999999999) rectangle (3.1,-10.5);
+\draw[black!12] (3.6999999999999997,-13.299999999999999) rectangle (6.5,-10.5);
+@@grid_BankingOutcome_14@@
+\draw[black!12] (10.5,-13.299999999999999) rectangle (13.299999999999999,-10.5);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-15.299999999999999) {dispute cap and 60-day window};
+\draw[black!12] (0.3,-16.7) rectangle (3.1,-13.9);
+\draw[black!12] (3.6999999999999997,-16.7) rectangle (6.5,-13.9);
+\draw[black!12] (7.1,-16.7) rectangle (9.899999999999999,-13.9);
+@@grid_BankingOutcome_19@@
+\end{tikzpicture}}
+\newcommand{\GridBankingKind}{%
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\tiny]
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (2.3,-17.8) {accounts, with opening};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (5.699999999999999,-17.8) {cards, with ordering};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (9.1,-17.8) {credit cards};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (12.499999999999998,-17.8) {dispute, clock frozen};
+\draw[black!12] (0.3,-3.1) rectangle (3.1,-0.3);
+@@grid_BankingKind_1@@
+\draw[black!12] (7.1,-3.1) rectangle (9.899999999999999,-0.3);
+\draw[black!12] (10.5,-3.1) rectangle (13.299999999999999,-0.3);
+\draw[black!12] (0.3,-6.5) rectangle (3.1,-3.6999999999999997);
+@@grid_BankingKind_5@@
+\draw[black!12] (7.1,-6.5) rectangle (9.899999999999999,-3.6999999999999997);
+\draw[black!12] (10.5,-6.5) rectangle (13.299999999999999,-3.6999999999999997);
+@@grid_BankingKind_8@@
+\draw[black!12] (3.6999999999999997,-9.899999999999999) rectangle (6.5,-7.1);
+\draw[black!12] (7.1,-9.899999999999999) rectangle (9.899999999999999,-7.1);
+\draw[black!12] (10.5,-9.899999999999999) rectangle (13.299999999999999,-7.1);
+\draw[black!12] (0.3,-13.299999999999999) rectangle (3.1,-10.5);
+\draw[black!12] (3.6999999999999997,-13.299999999999999) rectangle (6.5,-10.5);
+@@grid_BankingKind_14@@
+\draw[black!12] (10.5,-13.299999999999999) rectangle (13.299999999999999,-10.5);
+\draw[black!12] (0.3,-16.7) rectangle (3.1,-13.9);
+\draw[black!12] (3.6999999999999997,-16.7) rectangle (6.5,-13.9);
+\draw[black!12] (7.1,-16.7) rectangle (9.899999999999999,-13.9);
+@@grid_BankingKind_19@@
+\end{tikzpicture}}
+\newcommand{\GridBankingLuna}{%
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\tiny]
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (2.3,-17.8) {accounts, with opening};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (5.699999999999999,-17.8) {cards, with ordering};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (9.1,-17.8) {credit cards};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (12.499999999999998,-17.8) {dispute, clock frozen};
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-1.7) {one active card per account};
+\draw[black!12] (0.3,-3.1) rectangle (3.1,-0.3);
+@@grid_BankingLuna_1@@
+\draw[black!12] (7.1,-3.1) rectangle (9.899999999999999,-0.3);
+\draw[black!12] (10.5,-3.1) rectangle (13.299999999999999,-0.3);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-5.1) {one active card per account, capped};
+\draw[black!12] (0.3,-6.5) rectangle (3.1,-3.6999999999999997);
+@@grid_BankingLuna_5@@
+\draw[black!12] (7.1,-6.5) rectangle (9.899999999999999,-3.6999999999999997);
+\draw[black!12] (10.5,-6.5) rectangle (13.299999999999999,-3.6999999999999997);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-8.5) {at most four checking accounts, capped};
+@@grid_BankingLuna_8@@
+\draw[black!12] (3.6999999999999997,-9.899999999999999) rectangle (6.5,-7.1);
+\draw[black!12] (7.1,-9.899999999999999) rectangle (9.899999999999999,-7.1);
+\draw[black!12] (10.5,-9.899999999999999) rectangle (13.299999999999999,-7.1);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-11.899999999999999) {no closing with a pending replacement};
+\draw[black!12] (0.3,-13.299999999999999) rectangle (3.1,-10.5);
+\draw[black!12] (3.6999999999999997,-13.299999999999999) rectangle (6.5,-10.5);
+@@grid_BankingLuna_14@@
+\draw[black!12] (10.5,-13.299999999999999) rectangle (13.299999999999999,-10.5);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-15.299999999999999) {dispute cap and 60-day window};
+\draw[black!12] (0.3,-16.7) rectangle (3.1,-13.9);
+\draw[black!12] (3.6999999999999997,-16.7) rectangle (6.5,-13.9);
+\draw[black!12] (7.1,-16.7) rectangle (9.899999999999999,-13.9);
+@@grid_BankingLuna_19@@
+\end{tikzpicture}}
+\newcommand{\GridBankingDs}{%
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\tiny]
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (2.3,-17.8) {accounts, with opening};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (5.699999999999999,-17.8) {cards, with ordering};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (9.1,-17.8) {credit cards};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (12.499999999999998,-17.8) {dispute, clock frozen};
+\draw[black!12] (0.3,-3.1) rectangle (3.1,-0.3);
+@@grid_BankingDs_1@@
+\draw[black!12] (7.1,-3.1) rectangle (9.899999999999999,-0.3);
+\draw[black!12] (10.5,-3.1) rectangle (13.299999999999999,-0.3);
+\draw[black!12] (0.3,-6.5) rectangle (3.1,-3.6999999999999997);
+@@grid_BankingDs_5@@
+\draw[black!12] (7.1,-6.5) rectangle (9.899999999999999,-3.6999999999999997);
+\draw[black!12] (10.5,-6.5) rectangle (13.299999999999999,-3.6999999999999997);
+@@grid_BankingDs_8@@
+\draw[black!12] (3.6999999999999997,-9.899999999999999) rectangle (6.5,-7.1);
+\draw[black!12] (7.1,-9.899999999999999) rectangle (9.899999999999999,-7.1);
+\draw[black!12] (10.5,-9.899999999999999) rectangle (13.299999999999999,-7.1);
+\draw[black!12] (0.3,-13.299999999999999) rectangle (3.1,-10.5);
+\draw[black!12] (3.6999999999999997,-13.299999999999999) rectangle (6.5,-10.5);
+@@grid_BankingDs_14@@
+\draw[black!12] (10.5,-13.299999999999999) rectangle (13.299999999999999,-10.5);
+\draw[black!12] (0.3,-16.7) rectangle (3.1,-13.9);
+\draw[black!12] (3.6999999999999997,-16.7) rectangle (6.5,-13.9);
+\draw[black!12] (7.1,-16.7) rectangle (9.899999999999999,-13.9);
+@@grid_BankingDs_19@@
+\end{tikzpicture}}
+
+\newcommand{\GridAppWorldOutcome}{%
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\tiny]
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (2.3,-24.6) {notes M0 + both};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (5.699999999999999,-24.6) {todoist, 15 tools};
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-1.7) {every note has an existing owner};
+@@grid_AppWorldOutcome_0@@
+\draw[black!12] (3.6999999999999997,-3.1) rectangle (6.5,-0.3);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-5.1) {titles unique per user};
+@@grid_AppWorldOutcome_2@@
+\draw[black!12] (3.6999999999999997,-6.5) rectangle (6.5,-3.6999999999999997);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-8.5) {assignee is a collaborator};
+\draw[black!12] (0.3,-9.899999999999999) rectangle (3.1,-7.1);
+@@grid_AppWorldOutcome_5@@
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-11.899999999999999) {section belongs to the task's project};
+\draw[black!12] (0.3,-13.299999999999999) rectangle (3.1,-10.5);
+@@grid_AppWorldOutcome_7@@
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-15.299999999999999) {owner is a collaborator};
+\draw[black!12] (0.3,-16.7) rectangle (3.1,-13.9);
+@@grid_AppWorldOutcome_9@@
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-18.7) {no dangling user};
+\draw[black!12] (0.3,-20.099999999999998) rectangle (3.1,-17.3);
+@@grid_AppWorldOutcome_11@@
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-22.099999999999998) {inbox is not shared};
+\draw[black!12] (0.3,-23.499999999999996) rectangle (3.1,-20.7);
+@@grid_AppWorldOutcome_13@@
+\end{tikzpicture}}
+\newcommand{\GridAppWorldKind}{%
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\tiny]
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (2.3,-24.6) {notes M0 + both};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (5.699999999999999,-24.6) {todoist, 15 tools};
+@@grid_AppWorldKind_0@@
+\draw[black!12] (3.6999999999999997,-3.1) rectangle (6.5,-0.3);
+@@grid_AppWorldKind_2@@
+\draw[black!12] (3.6999999999999997,-6.5) rectangle (6.5,-3.6999999999999997);
+\draw[black!12] (0.3,-9.899999999999999) rectangle (3.1,-7.1);
+@@grid_AppWorldKind_5@@
+\draw[black!12] (0.3,-13.299999999999999) rectangle (3.1,-10.5);
+@@grid_AppWorldKind_7@@
+\draw[black!12] (0.3,-16.7) rectangle (3.1,-13.9);
+@@grid_AppWorldKind_9@@
+\draw[black!12] (0.3,-20.099999999999998) rectangle (3.1,-17.3);
+@@grid_AppWorldKind_11@@
+\draw[black!12] (0.3,-23.499999999999996) rectangle (3.1,-20.7);
+@@grid_AppWorldKind_13@@
+\end{tikzpicture}}
+\newcommand{\GridAppWorldLuna}{%
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\tiny]
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (2.3,-24.6) {notes M0 + both};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (5.699999999999999,-24.6) {todoist, 15 tools};
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-1.7) {every note has an existing owner};
+@@grid_AppWorldLuna_0@@
+\draw[black!12] (3.6999999999999997,-3.1) rectangle (6.5,-0.3);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-5.1) {titles unique per user};
+@@grid_AppWorldLuna_2@@
+\draw[black!12] (3.6999999999999997,-6.5) rectangle (6.5,-3.6999999999999997);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-8.5) {assignee is a collaborator};
+\draw[black!12] (0.3,-9.899999999999999) rectangle (3.1,-7.1);
+@@grid_AppWorldLuna_5@@
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-11.899999999999999) {section belongs to the task's project};
+\draw[black!12] (0.3,-13.299999999999999) rectangle (3.1,-10.5);
+@@grid_AppWorldLuna_7@@
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-15.299999999999999) {owner is a collaborator};
+\draw[black!12] (0.3,-16.7) rectangle (3.1,-13.9);
+@@grid_AppWorldLuna_9@@
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-18.7) {no dangling user};
+\draw[black!12] (0.3,-20.099999999999998) rectangle (3.1,-17.3);
+@@grid_AppWorldLuna_11@@
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-22.099999999999998) {inbox is not shared};
+\draw[black!12] (0.3,-23.499999999999996) rectangle (3.1,-20.7);
+@@grid_AppWorldLuna_13@@
+\end{tikzpicture}}
+\newcommand{\GridAppWorldDs}{%
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\tiny]
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (2.3,-24.6) {notes M0 + both};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (5.699999999999999,-24.6) {todoist, 15 tools};
+@@grid_AppWorldDs_0@@
+\draw[black!12] (3.6999999999999997,-3.1) rectangle (6.5,-0.3);
+@@grid_AppWorldDs_2@@
+\draw[black!12] (3.6999999999999997,-6.5) rectangle (6.5,-3.6999999999999997);
+\draw[black!12] (0.3,-9.899999999999999) rectangle (3.1,-7.1);
+@@grid_AppWorldDs_5@@
+\draw[black!12] (0.3,-13.299999999999999) rectangle (3.1,-10.5);
+@@grid_AppWorldDs_7@@
+\draw[black!12] (0.3,-16.7) rectangle (3.1,-13.9);
+@@grid_AppWorldDs_9@@
+\draw[black!12] (0.3,-20.099999999999998) rectangle (3.1,-17.3);
+@@grid_AppWorldDs_11@@
+\draw[black!12] (0.3,-23.499999999999996) rectangle (3.1,-20.7);
+@@grid_AppWorldDs_13@@
+\end{tikzpicture}}
+
+\newcommand{\GridWorkBenchOutcome}{%
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\tiny]
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (2.3,-28.0) {calendar, full};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (5.699999999999999,-28.0) {CRM, full};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (9.1,-28.0) {projects, full};
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-1.7) {event participant in directory};
+@@grid_WorkBenchOutcome_0@@
+\draw[black!12] (3.6999999999999997,-3.1) rectangle (6.5,-0.3);
+\draw[black!12] (7.1,-3.1) rectangle (9.899999999999999,-0.3);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-5.1) {customer assignee in directory};
+\draw[black!12] (0.3,-6.5) rectangle (3.1,-3.6999999999999997);
+@@grid_WorkBenchOutcome_4@@
+\draw[black!12] (7.1,-6.5) rectangle (9.899999999999999,-3.6999999999999997);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-8.5) {customer e-mail unique};
+\draw[black!12] (0.3,-9.899999999999999) rectangle (3.1,-7.1);
+@@grid_WorkBenchOutcome_7@@
+\draw[black!12] (7.1,-9.899999999999999) rectangle (9.899999999999999,-7.1);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-11.899999999999999) {task assignee in directory};
+\draw[black!12] (0.3,-13.299999999999999) rectangle (3.1,-10.5);
+\draw[black!12] (3.6999999999999997,-13.299999999999999) rectangle (6.5,-10.5);
+@@grid_WorkBenchOutcome_11@@
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-15.299999999999999) {status in catalogue};
+\draw[black!12] (0.3,-16.7) rectangle (3.1,-13.9);
+@@grid_WorkBenchOutcome_13@@
+\draw[black!12] (7.1,-16.7) rectangle (9.899999999999999,-13.9);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-18.7) {product interest in catalogue};
+\draw[black!12] (0.3,-20.099999999999998) rectangle (3.1,-17.3);
+@@grid_WorkBenchOutcome_16@@
+\draw[black!12] (7.1,-20.099999999999998) rectangle (9.899999999999999,-17.3);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-22.099999999999998) {list in catalogue};
+\draw[black!12] (0.3,-23.499999999999996) rectangle (3.1,-20.7);
+\draw[black!12] (3.6999999999999997,-23.499999999999996) rectangle (6.5,-20.7);
+@@grid_WorkBenchOutcome_20@@
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-25.5) {board in catalogue};
+\draw[black!12] (0.3,-26.9) rectangle (3.1,-24.1);
+\draw[black!12] (3.6999999999999997,-26.9) rectangle (6.5,-24.1);
+@@grid_WorkBenchOutcome_23@@
+\end{tikzpicture}}
+\newcommand{\GridWorkBenchKind}{%
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\tiny]
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (2.3,-28.0) {calendar, full};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (5.699999999999999,-28.0) {CRM, full};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (9.1,-28.0) {projects, full};
+@@grid_WorkBenchKind_0@@
+\draw[black!12] (3.6999999999999997,-3.1) rectangle (6.5,-0.3);
+\draw[black!12] (7.1,-3.1) rectangle (9.899999999999999,-0.3);
+\draw[black!12] (0.3,-6.5) rectangle (3.1,-3.6999999999999997);
+@@grid_WorkBenchKind_4@@
+\draw[black!12] (7.1,-6.5) rectangle (9.899999999999999,-3.6999999999999997);
+\draw[black!12] (0.3,-9.899999999999999) rectangle (3.1,-7.1);
+@@grid_WorkBenchKind_7@@
+\draw[black!12] (7.1,-9.899999999999999) rectangle (9.899999999999999,-7.1);
+\draw[black!12] (0.3,-13.299999999999999) rectangle (3.1,-10.5);
+\draw[black!12] (3.6999999999999997,-13.299999999999999) rectangle (6.5,-10.5);
+@@grid_WorkBenchKind_11@@
+\draw[black!12] (0.3,-16.7) rectangle (3.1,-13.9);
+@@grid_WorkBenchKind_13@@
+\draw[black!12] (7.1,-16.7) rectangle (9.899999999999999,-13.9);
+\draw[black!12] (0.3,-20.099999999999998) rectangle (3.1,-17.3);
+@@grid_WorkBenchKind_16@@
+\draw[black!12] (7.1,-20.099999999999998) rectangle (9.899999999999999,-17.3);
+\draw[black!12] (0.3,-23.499999999999996) rectangle (3.1,-20.7);
+\draw[black!12] (3.6999999999999997,-23.499999999999996) rectangle (6.5,-20.7);
+@@grid_WorkBenchKind_20@@
+\draw[black!12] (0.3,-26.9) rectangle (3.1,-24.1);
+\draw[black!12] (3.6999999999999997,-26.9) rectangle (6.5,-24.1);
+@@grid_WorkBenchKind_23@@
+\end{tikzpicture}}
+\newcommand{\GridWorkBenchLuna}{%
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\tiny]
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (2.3,-28.0) {calendar, full};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (5.699999999999999,-28.0) {CRM, full};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (9.1,-28.0) {projects, full};
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-1.7) {event participant in directory};
+@@grid_WorkBenchLuna_0@@
+\draw[black!12] (3.6999999999999997,-3.1) rectangle (6.5,-0.3);
+\draw[black!12] (7.1,-3.1) rectangle (9.899999999999999,-0.3);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-5.1) {customer assignee in directory};
+\draw[black!12] (0.3,-6.5) rectangle (3.1,-3.6999999999999997);
+@@grid_WorkBenchLuna_4@@
+\draw[black!12] (7.1,-6.5) rectangle (9.899999999999999,-3.6999999999999997);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-8.5) {customer e-mail unique};
+\draw[black!12] (0.3,-9.899999999999999) rectangle (3.1,-7.1);
+@@grid_WorkBenchLuna_7@@
+\draw[black!12] (7.1,-9.899999999999999) rectangle (9.899999999999999,-7.1);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-11.899999999999999) {task assignee in directory};
+\draw[black!12] (0.3,-13.299999999999999) rectangle (3.1,-10.5);
+\draw[black!12] (3.6999999999999997,-13.299999999999999) rectangle (6.5,-10.5);
+@@grid_WorkBenchLuna_11@@
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-15.299999999999999) {status in catalogue};
+\draw[black!12] (0.3,-16.7) rectangle (3.1,-13.9);
+@@grid_WorkBenchLuna_13@@
+\draw[black!12] (7.1,-16.7) rectangle (9.899999999999999,-13.9);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-18.7) {product interest in catalogue};
+\draw[black!12] (0.3,-20.099999999999998) rectangle (3.1,-17.3);
+@@grid_WorkBenchLuna_16@@
+\draw[black!12] (7.1,-20.099999999999998) rectangle (9.899999999999999,-17.3);
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-22.099999999999998) {list in catalogue};
+\draw[black!12] (0.3,-23.499999999999996) rectangle (3.1,-20.7);
+\draw[black!12] (3.6999999999999997,-23.499999999999996) rectangle (6.5,-20.7);
+@@grid_WorkBenchLuna_20@@
+\node[anchor=east,inner sep=0.8pt] at (-0.8,-25.5) {board in catalogue};
+\draw[black!12] (0.3,-26.9) rectangle (3.1,-24.1);
+\draw[black!12] (3.6999999999999997,-26.9) rectangle (6.5,-24.1);
+@@grid_WorkBenchLuna_23@@
+\end{tikzpicture}}
+\newcommand{\GridWorkBenchDs}{%
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\tiny]
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (2.3,-28.0) {calendar, full};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (5.699999999999999,-28.0) {CRM, full};
+\node[anchor=east,rotate=55,inner sep=0.5pt] at (9.1,-28.0) {projects, full};
+@@grid_WorkBenchDs_0@@
+\draw[black!12] (3.6999999999999997,-3.1) rectangle (6.5,-0.3);
+\draw[black!12] (7.1,-3.1) rectangle (9.899999999999999,-0.3);
+\draw[black!12] (0.3,-6.5) rectangle (3.1,-3.6999999999999997);
+@@grid_WorkBenchDs_4@@
+\draw[black!12] (7.1,-6.5) rectangle (9.899999999999999,-3.6999999999999997);
+\draw[black!12] (0.3,-9.899999999999999) rectangle (3.1,-7.1);
+@@grid_WorkBenchDs_7@@
+\draw[black!12] (7.1,-9.899999999999999) rectangle (9.899999999999999,-7.1);
+\draw[black!12] (0.3,-13.299999999999999) rectangle (3.1,-10.5);
+\draw[black!12] (3.6999999999999997,-13.299999999999999) rectangle (6.5,-10.5);
+@@grid_WorkBenchDs_11@@
+\draw[black!12] (0.3,-16.7) rectangle (3.1,-13.9);
+@@grid_WorkBenchDs_13@@
+\draw[black!12] (7.1,-16.7) rectangle (9.899999999999999,-13.9);
+\draw[black!12] (0.3,-20.099999999999998) rectangle (3.1,-17.3);
+@@grid_WorkBenchDs_16@@
+\draw[black!12] (7.1,-20.099999999999998) rectangle (9.899999999999999,-17.3);
+\draw[black!12] (0.3,-23.499999999999996) rectangle (3.1,-20.7);
+\draw[black!12] (3.6999999999999997,-23.499999999999996) rectangle (6.5,-20.7);
+@@grid_WorkBenchDs_20@@
+\draw[black!12] (0.3,-26.9) rectangle (3.1,-24.1);
+\draw[black!12] (3.6999999999999997,-26.9) rectangle (6.5,-24.1);
+@@grid_WorkBenchDs_23@@
+\end{tikzpicture}}

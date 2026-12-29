@@ -1,0 +1,1363 @@
+{
+  "files": {
+    "__init__.py": {
+      "environment": "Framework",
+      "lines_total": 6,
+      "code_lines": 3,
+      "categories": {
+        "glue": {
+          "lines": 3,
+          "definitions": [
+            "Expr",
+            "ImportFrom",
+            "ImportFrom",
+            "__all__"
+          ]
+        }
+      }
+    },
+    "bootstrap.py": {
+      "environment": "Framework",
+      "lines_total": 70,
+      "code_lines": 59,
+      "categories": {
+        "glue": {
+          "lines": 59,
+          "definitions": [
+            "Expr",
+            "ImportFrom",
+            "Import",
+            "Import",
+            "ImportFrom",
+            "ImportFrom",
+            "HERE",
+            "ENV",
+            "DIRS",
+            "_DONE",
+            "_ensure_compiler",
+            "_republish",
+            "install"
+          ]
+        }
+      }
+    },
+    "build.py": {
+      "environment": "Framework",
+      "lines_total": 305,
+      "code_lines": 261,
+      "categories": {
+        "glue": {
+          "lines": 261,
+          "definitions": [
+            "Expr",
+            "ImportFrom",
+            "Import",
+            "Import",
+            "Import",
+            "Import",
+            "Import",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom",
+            "HERE",
+            "_BOOTSTRAPPED",
+            "bootstrap",
+            "_sha",
+            "_inst_digest",
+            "alpha",
+            "fourtuple",
+            "_CACHE",
+            "_c1",
+            "_wd",
+            "_workbench",
+            "_appworld",
+            "_airline_projected",
+            "_banking_p4",
+            "X19_DEPLOY",
+            "SHORT2POL",
+            "BK_RUNS",
+            "BK_ALIAS",
+            "build",
+            "fingerprint"
+          ]
+        }
+      }
+    },
+    "environments/appworld/appworld_env.py": {
+      "environment": "AppWorld",
+      "lines_total": 42,
+      "code_lines": 34,
+      "categories": {
+        "glue": {
+          "lines": 8,
+          "definitions": [
+            "Expr",
+            "ImportFrom",
+            "Import",
+            "Import",
+            "Import",
+            "ImportFrom",
+            "Import",
+            "If"
+          ]
+        },
+        "data": {
+          "lines": 26,
+          "definitions": [
+            "APPWORLD",
+            "TRACK",
+            "os.environ['APPWORLD_ROOT']",
+            "BASE_DBS",
+            "scratch_db",
+            "load"
+          ]
+        }
+      }
+    },
+    "environments/appworld/appworld_projected.py": {
+      "environment": "AppWorld",
+      "lines_total": 1641,
+      "code_lines": 1558,
+      "categories": {
+        "glue": {
+          "lines": 23,
+          "definitions": [
+            "Expr",
+            "ImportFrom",
+            "ImportFrom",
+            "Import",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom",
+            "V",
+            "SEMANTIC_INPUT_VERSION",
+            "SEMANTIC_INPUT_BASE"
+          ]
+        },
+        "tools": {
+          "lines": 1081,
+          "definitions": [
+            "ME",
+            "me_is",
+            "exists_me",
+            "_alive",
+            "_auth",
+            "_project_exists",
+            "_task_auth",
+            "CREATE_PROJECT",
+            "DELETE_PROJECT",
+            "CREATE_SECTION",
+            "DELETE_SECTION",
+            "CREATE_TASK",
+            "CREATE_TASK_IN_SECTION",
+            "DELETE_TASK",
+            "ASSIGN_TASK",
+            "UNASSIGN_TASK",
+            "COMPLETE_TASK",
+            "UNCOMPLETE_TASK",
+            "REMOVE_COLLABORATOR",
+            "SEND_INVITE",
+            "ACCEPT_INVITE",
+            "DELETE_INVITE",
+            "DELETE_ACCOUNT",
+            "READ",
+            "SHOW_PROJECTS",
+            "SHOW_PROJECT",
+            "SHOW_TASK",
+            "SHOW_SECTIONS",
+            "SEARCH_USERS",
+            "TD_READS",
+            "TD_WRITES",
+            "non_minting",
+            "minting",
+            "TD_MENU_M0",
+            "TD_MENU_M1",
+            "TD_MENU_M2",
+            "TD_MENU_M0D",
+            "td_domain",
+            "ACTING_PARAM",
+            "_me",
+            "SN_CREATE_NOTE",
+            "SN_DELETE_NOTE",
+            "SN_PIN_NOTE",
+            "SN_UNPIN_NOTE",
+            "SN_RETITLE_NOTE",
+            "SN_DELETE_ACCOUNT",
+            "SN_SHOW_NOTE",
+            "SN_SEARCH_NOTES",
+            "SN_WRITES",
+            "SN_READS",
+            "SN_MENU_M0",
+            "SN_MENU_M1",
+            "SN_MENU_M2",
+            "SN_MENU_M0D",
+            "sn_domain"
+          ]
+        },
+        "schema": {
+          "lines": 41,
+          "definitions": [
+            "TD_SORTS",
+            "TD_RELATIONS",
+            "TD_SCHEMA",
+            "SN_SORTS",
+            "SN_RELATIONS",
+            "SN_SCHEMA"
+          ]
+        },
+        "docs": {
+          "lines": 7,
+          "definitions": [
+            "TD_OUT_OF_SCOPE"
+          ]
+        },
+        "integrity": {
+          "lines": 147,
+          "definitions": [
+            "TD_INTEGRITY",
+            "SN_INTEGRITY",
+            "SN_TOTAL_NOTEOWNER",
+            "SN_TOTAL_NTITLE",
+            "SN_INTEGRITY_SCHEMA_COMPLETE"
+          ]
+        },
+        "requirement": {
+          "lines": 140,
+          "definitions": [
+            "td_psi_assignee_is_collaborator",
+            "td_psi_section_in_project",
+            "td_psi_owner_is_collaborator",
+            "td_psi_no_dangling_user",
+            "td_psi_inbox_not_shared",
+            "TD_POLICIES",
+            "sn_psi_no_dangling_owner",
+            "sn_psi_unique_title",
+            "SN_POLICIES"
+          ]
+        },
+        "data": {
+          "lines": 119,
+          "definitions": [
+            "td_base_projects",
+            "td_principals",
+            "td_project",
+            "uid",
+            "pid",
+            "tid",
+            "sid",
+            "iid",
+            "pname",
+            "sname",
+            "sn_principals",
+            "sn_project",
+            "nid",
+            "ntitle"
+          ]
+        }
+      }
+    },
+    "environments/appworld/database.py": {
+      "environment": "AppWorld",
+      "lines_total": 116,
+      "code_lines": 101,
+      "categories": {
+        "glue": {
+          "lines": 4,
+          "definitions": [
+            "Expr",
+            "ImportFrom",
+            "Import",
+            "ImportFrom",
+            "Import"
+          ]
+        },
+        "data": {
+          "lines": 97,
+          "definitions": [
+            "TRACK",
+            "MEM",
+            "World",
+            "disk_snapshot",
+            "pick_todoist_user"
+          ]
+        }
+      }
+    },
+    "environments/appworld/shrink.py": {
+      "environment": "AppWorld",
+      "lines_total": 88,
+      "code_lines": 82,
+      "categories": {
+        "glue": {
+          "lines": 2,
+          "definitions": [
+            "Expr",
+            "ImportFrom",
+            "Import"
+          ]
+        },
+        "data": {
+          "lines": 80,
+          "definitions": [
+            "shrink_todoist",
+            "shrink_simple_note"
+          ]
+        }
+      }
+    },
+    "environments/authored/dynamic_banking.py": {
+      "environment": "Extensions",
+      "lines_total": 82,
+      "code_lines": 65,
+      "categories": {
+        "glue": {
+          "lines": 17,
+          "definitions": [
+            "Expr",
+            "ImportFrom",
+            "Import",
+            "Import",
+            "Import",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom",
+            "Import",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom",
+            "problem_of"
+          ]
+        },
+        "data": {
+          "lines": 8,
+          "definitions": [
+            "TECHWORLD",
+            "d0"
+          ]
+        },
+        "tools": {
+          "lines": 40,
+          "definitions": [
+            "in_window",
+            "with_t1",
+            "tools_c1",
+            "tools_c3",
+            "tools_c2"
+          ]
+        }
+      }
+    },
+    "environments/families/export_spec.py": {
+      "environment": "Framework",
+      "lines_total": 113,
+      "code_lines": 94,
+      "categories": {
+        "glue": {
+          "lines": 94,
+          "definitions": [
+            "Expr",
+            "ImportFrom",
+            "Import",
+            "Import",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom",
+            "Import",
+            "_OK",
+            "enc_val",
+            "enc_term",
+            "enc",
+            "enc_schema",
+            "enc_branch",
+            "enc_tool",
+            "enc_domain",
+            "enc_inst"
+          ]
+        }
+      }
+    },
+    "environments/registry.py": {
+      "environment": "Framework",
+      "lines_total": 160,
+      "code_lines": 131,
+      "categories": {
+        "glue": {
+          "lines": 131,
+          "definitions": [
+            "Expr",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom",
+            "Import",
+            "_configs",
+            "_airline_menu",
+            "_airpay_menu",
+            "_dcb",
+            "_tele_full",
+            "_tele_env",
+            "_CONFIG_CACHE",
+            "configs",
+            "build"
+          ]
+        }
+      }
+    },
+    "environments/tau2/airline.py": {
+      "environment": "Airline",
+      "lines_total": 315,
+      "code_lines": 282,
+      "categories": {
+        "glue": {
+          "lines": 29,
+          "definitions": [
+            "Expr",
+            "ImportFrom",
+            "Import",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom",
+            "V",
+            "ImportFrom",
+            "ImportFrom",
+            "Import",
+            "problem"
+          ]
+        },
+        "schema": {
+          "lines": 47,
+          "definitions": [
+            "FS_AVAILABLE",
+            "FS_ON_TIME",
+            "FS_FLYING",
+            "FS_LANDED",
+            "FS_CANCELLED",
+            "FS_DELAYED",
+            "FLOWN",
+            "CABINS",
+            "FSTATUSES",
+            "_instants",
+            "_flight_dates",
+            "make_schema",
+            "SCHEMA"
+          ]
+        },
+        "data": {
+          "lines": 57,
+          "definitions": [
+            "AGENTC_NOW",
+            "CUTOFF_24H",
+            "DB",
+            "load_instance",
+            "reservations_with_flown_segment"
+          ]
+        },
+        "tools": {
+          "lines": 42,
+          "definitions": [
+            "_res_exists",
+            "CANCEL_RESERVATION",
+            "FRAME_ONLY",
+            "LIST_ALL_AIRPORTS",
+            "GET_RESERVATION_DETAILS",
+            "GET_USER_DETAILS",
+            "make_domain"
+          ]
+        },
+        "docs": {
+          "lines": 7,
+          "definitions": [
+            "OUT_OF_FRAGMENT"
+          ]
+        },
+        "integrity": {
+          "lines": 21,
+          "definitions": [
+            "INTEGRITY"
+          ]
+        },
+        "requirement": {
+          "lines": 79,
+          "definitions": [
+            "no_cancel_after_flown",
+            "at_most_five_passengers",
+            "cancellation_grounds"
+          ]
+        }
+      }
+    },
+    "environments/tau2/airline_payments.py": {
+      "environment": "Airline",
+      "lines_total": 106,
+      "code_lines": 89,
+      "categories": {
+        "glue": {
+          "lines": 17,
+          "definitions": [
+            "Expr",
+            "ImportFrom",
+            "Import",
+            "ImportFrom",
+            "ImportFrom",
+            "Import",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom",
+            "V",
+            "problem"
+          ]
+        },
+        "schema": {
+          "lines": 14,
+          "definitions": [
+            "SRC_CREDIT",
+            "SRC_GIFT",
+            "SRC_CERT",
+            "PSOURCES",
+            "make_schema",
+            "SCHEMA"
+          ]
+        },
+        "requirement": {
+          "lines": 21,
+          "definitions": [
+            "BOUNDS",
+            "payment_source_limits"
+          ]
+        },
+        "tools": {
+          "lines": 13,
+          "definitions": [
+            "make_domain",
+            "MENU"
+          ]
+        },
+        "data": {
+          "lines": 24,
+          "definitions": [
+            "load_instance"
+          ]
+        }
+      }
+    },
+    "environments/tau2/airline_projected.py": {
+      "environment": "Airline",
+      "lines_total": 637,
+      "code_lines": 586,
+      "categories": {
+        "glue": {
+          "lines": 50,
+          "definitions": [
+            "Expr",
+            "ImportFrom",
+            "Import",
+            "Import",
+            "Import",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom",
+            "Import",
+            "Import",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom",
+            "V",
+            "TAU2_SRC",
+            "problem"
+          ]
+        },
+        "data": {
+          "lines": 125,
+          "definitions": [
+            "DB_PATH",
+            "import_tau2",
+            "project",
+            "_raw_db",
+            "load_db",
+            "schema_for"
+          ]
+        },
+        "schema": {
+          "lines": 92,
+          "definitions": [
+            "FS_AVAILABLE",
+            "FLOWN",
+            "FSTATUSES",
+            "CABINS",
+            "PAYKINDS",
+            "MEMBERS",
+            "MINTABLE_CERTS",
+            "FREE_BAGS",
+            "MAX_BAGS_SHIPPED",
+            "MAX_PAX_SHIPPED",
+            "bag",
+            "pax",
+            "make_schema",
+            "_bags_ok_table"
+          ]
+        },
+        "tools": {
+          "lines": 192,
+          "definitions": [
+            "_res_exists",
+            "_user_exists",
+            "FRAME_ONLY",
+            "CANCEL_RESERVATION",
+            "LIST_ALL_AIRPORTS",
+            "GET_RESERVATION_DETAILS",
+            "GET_USER_DETAILS",
+            "SEARCH_DIRECT_FLIGHT",
+            "SEARCH_ONESTOP_FLIGHT",
+            "GET_FLIGHT_STATUS",
+            "TRANSFER_TO_HUMAN_AGENTS",
+            "CALCULATE",
+            "UPDATE_RESERVATION_PASSENGERS",
+            "_mints",
+            "SEND_CERTIFICATE",
+            "_payment_usable",
+            "UPDATE_RESERVATION_FLIGHTS",
+            "UPDATE_RESERVATION_BAGGAGES",
+            "FROZEN_MENU",
+            "STUTTERS",
+            "NEW_WRITES",
+            "FULL_MENU",
+            "make_domain"
+          ]
+        },
+        "integrity": {
+          "lines": 1,
+          "definitions": [
+            "INTEGRITY"
+          ]
+        },
+        "requirement": {
+          "lines": 126,
+          "definitions": [
+            "certificate_eligibility",
+            "itinerary_endpoints_preserved",
+            "baggage_allowance_consistency",
+            "no_cancel_after_flown",
+            "cancellation_grounds",
+            "at_most_five_passengers",
+            "POLICIES"
+          ]
+        }
+      }
+    },
+    "environments/tau2/banking.py": {
+      "environment": "Banking",
+      "lines_total": 424,
+      "code_lines": 368,
+      "categories": {
+        "glue": {
+          "lines": 55,
+          "definitions": [
+            "Expr",
+            "ImportFrom",
+            "Import",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom",
+            "V",
+            "Import",
+            "problem",
+            "generous_problem",
+            "turn_taking_problem",
+            "frozen_problem",
+            "concurrent_problem"
+          ]
+        },
+        "data": {
+          "lines": 74,
+          "definitions": [
+            "TODAY",
+            "TASK",
+            "ACCOUNT",
+            "RAISED",
+            "_task_data",
+            "calendars",
+            "(DAYS, TXNDATES)",
+            "reconfigure",
+            "load_instance",
+            "_init"
+          ]
+        },
+        "schema": {
+          "lines": 53,
+          "definitions": [
+            "FILING_WINDOW_DAYS",
+            "TIER_CAPS",
+            "TIERS",
+            "LEVEL_TIER",
+            "LEVELS",
+            "_d",
+            "_s",
+            "deadline",
+            "_calendar",
+            "make_schema",
+            "SCHEMA"
+          ]
+        },
+        "docs": {
+          "lines": 9,
+          "definitions": [
+            "OUT_OF_SCOPE"
+          ]
+        },
+        "tools": {
+          "lines": 103,
+          "definitions": [
+            "_TURN",
+            "_ADVANCE",
+            "_not_resolving_tomorrow",
+            "_clock_assign",
+            "file_dispute",
+            "get_current_time",
+            "agent_idle",
+            "make_domain"
+          ]
+        },
+        "events": {
+          "lines": 18,
+          "definitions": [
+            "env_next_day",
+            "env_next_day_unguarded"
+          ]
+        },
+        "requirement": {
+          "lines": 56,
+          "definitions": [
+            "dispute_discipline"
+          ]
+        }
+      }
+    },
+    "environments/tau2/bk_domain.py": {
+      "environment": "Banking",
+      "lines_total": 857,
+      "code_lines": 810,
+      "categories": {
+        "glue": {
+          "lines": 40,
+          "definitions": [
+            "Expr",
+            "ImportFrom",
+            "Import",
+            "Import",
+            "Import",
+            "ImportFrom",
+            "ImportFrom",
+            "Import",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom",
+            "V",
+            "DB",
+            "TOOLS",
+            "problem"
+          ]
+        },
+        "schema": {
+          "lines": 84,
+          "definitions": [
+            "(A_OPEN, A_CLOSED)",
+            "ASTATUSES",
+            "(C_PENDING, C_ACTIVE, C_FROZEN, C_CLOSED, C_DEACT)",
+            "CSTATUSES",
+            "(K_CHECKING, K_SAVING, K_BCHECKING, K_BSAVING)",
+            "ACLASSES",
+            "(R_PENDING, R_APPROVED, R_DENIED)",
+            "RSTATUSES",
+            "(O_OUTSTANDING, O_SETTLED)",
+            "OSTATUSES",
+            "_dates",
+            "_today",
+            "make_schema",
+            "SCHEMA"
+          ]
+        },
+        "data": {
+          "lines": 159,
+          "definitions": [
+            "TODAY",
+            "_parse",
+            "_closable",
+            "_bal",
+            "_age_days",
+            "_CLASS_MAP",
+            "_CARD_MAP",
+            "_NEW_REASONS",
+            "_OUTSTANDING",
+            "load_instance"
+          ]
+        },
+        "tools": {
+          "lines": 412,
+          "definitions": [
+            "_st",
+            "_set_status",
+            "READ",
+            "FREEZE_CARD",
+            "UNFREEZE_CARD",
+            "CLOSE_CARD",
+            "CLOSE_ACCOUNT",
+            "ORDER_CARD",
+            "ACTIVATE_CARD",
+            "GET_CARDS",
+            "OPEN_ACCOUNT",
+            "GET_ACCOUNTS",
+            "SUBMIT_CLI",
+            "APPROVE_CLI",
+            "CLOSE_CC",
+            "GET_CLI_HISTORY",
+            "make_domain",
+            "MENUS",
+            "COOLDOWN_DAYS"
+          ]
+        },
+        "docs": {
+          "lines": 11,
+          "definitions": [
+            "OUT_OF_FRAGMENT"
+          ]
+        },
+        "integrity": {
+          "lines": 52,
+          "definitions": [
+            "INTEGRITY"
+          ]
+        },
+        "requirement": {
+          "lines": 52,
+          "definitions": [
+            "bk3_at_most_one_active_card",
+            "bk4_at_most_four_personal_checking",
+            "bk6_no_close_cc_with_pending_replacement",
+            "POLICIES"
+          ]
+        }
+      }
+    },
+    "environments/tau2/c1_domain.py": {
+      "environment": "Extensions",
+      "lines_total": 191,
+      "code_lines": 163,
+      "categories": {
+        "glue": {
+          "lines": 9,
+          "definitions": [
+            "Expr",
+            "ImportFrom",
+            "Import",
+            "ImportFrom",
+            "ImportFrom",
+            "Import",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom",
+            "V"
+          ]
+        },
+        "docs": {
+          "lines": 30,
+          "definitions": [
+            "__all__",
+            "SIGMA_DELTA",
+            "_BASE_DOC"
+          ]
+        },
+        "events": {
+          "lines": 55,
+          "definitions": [
+            "ENV_BILL_FALLS_OVERDUE",
+            "ENV_BILL_ISSUED",
+            "ENV_BILL_FALLS_OVERDUE_NODATE"
+          ]
+        },
+        "tools": {
+          "lines": 27,
+          "definitions": [
+            "_base",
+            "_mk",
+            "c1_min_domain",
+            "c1_rich_domain",
+            "c1_nodate_domain",
+            "VARIANTS"
+          ]
+        },
+        "data": {
+          "lines": 42,
+          "definitions": [
+            "C1_MIN_CUSTOMER",
+            "d0_shipped",
+            "firing_set",
+            "_arm",
+            "d0_armed",
+            "d0_armed_derived_rule",
+            "INITIAL_STATES"
+          ]
+        }
+      }
+    },
+    "environments/tau2/tau2_telecom.py": {
+      "environment": "Telecom",
+      "lines_total": 169,
+      "code_lines": 146,
+      "categories": {
+        "glue": {
+          "lines": 9,
+          "definitions": [
+            "Expr",
+            "ImportFrom",
+            "Import",
+            "Import",
+            "Import",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom",
+            "Import",
+            "Import"
+          ]
+        },
+        "data": {
+          "lines": 137,
+          "definitions": [
+            "DEFAULT_DB_PATH",
+            "LINE_STATUS",
+            "BILL_STATUS",
+            "ACCOUNT_STATUS",
+            "LINE_DATE_COLUMNS",
+            "BILL_DATE_COLUMNS",
+            "_date",
+            "_enum",
+            "as_mapping",
+            "collect_dates",
+            "schema_for",
+            "instance_from_mapping",
+            "instance_from_db",
+            "instance_from_toml",
+            "load_instance",
+            "restrict_to_customers"
+          ]
+        }
+      }
+    },
+    "environments/tau2/telecom.py": {
+      "environment": "Telecom",
+      "lines_total": 753,
+      "code_lines": 689,
+      "categories": {
+        "glue": {
+          "lines": 27,
+          "definitions": [
+            "Expr",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom",
+            "V",
+            "problem"
+          ]
+        },
+        "schema": {
+          "lines": 74,
+          "definitions": [
+            "LINE_ACTIVE",
+            "LINE_SUSPENDED",
+            "LINE_PENDING",
+            "LINE_CLOSED",
+            "LINE_STATUSES",
+            "BILL_DRAFT",
+            "BILL_ISSUED",
+            "BILL_AWAITING",
+            "BILL_PAID",
+            "BILL_OVERDUE",
+            "BILL_DISPUTED",
+            "BILL_STATUSES",
+            "ACCT_ACTIVE",
+            "ACCT_SUSPENDED",
+            "ACCT_PENDING",
+            "ACCT_CLOSED",
+            "ACCOUNT_STATUSES",
+            "RELATIONS",
+            "make_schema",
+            "SCHEMA"
+          ]
+        },
+        "data": {
+          "lines": 39,
+          "definitions": [
+            "TODAY",
+            "DB_DATES",
+            "shipped_init",
+            "derived_init"
+          ]
+        },
+        "tools": {
+          "lines": 277,
+          "definitions": [
+            "customer_exists",
+            "line_exists",
+            "bill_exists",
+            "target_line",
+            "_bills_resolve",
+            "_has_bill_with_status",
+            "_set_status",
+            "_clear",
+            "_set_to_today",
+            "FRAME_ONLY",
+            "SUSPEND_LINE",
+            "RESUME_LINE",
+            "SEND_PAYMENT_REQUEST",
+            "ENABLE_ROAMING",
+            "DISABLE_ROAMING",
+            "WRITE_TOOLS",
+            "GET_CUSTOMER_BY_ID",
+            "GET_CUSTOMER_BY_PHONE",
+            "GET_BILLS_FOR_CUSTOMER",
+            "GET_DATA_USAGE",
+            "GET_DETAILS_LINE",
+            "GET_DETAILS_BILL",
+            "GET_DETAILS_CUSTOMER",
+            "GET_DETAILS_DEVICE",
+            "GET_DETAILS_PLAN",
+            "TRANSFER_TO_HUMAN",
+            "READ_TOOLS",
+            "REFUEL_DATA_STRUCTURAL",
+            "make_domain",
+            "DOMAIN",
+            "WRITE_DOMAIN",
+            "domain_with_bill_creation",
+            "domain_with_environment"
+          ]
+        },
+        "docs": {
+          "lines": 82,
+          "definitions": [
+            "OUT_OF_FRAGMENT",
+            "USER_ACTOR_MAP",
+            "USER_ACTOR_JUSTIFICATION",
+            "USER_READ_TOOLS_ARE_EXCLUDED_BY_CONSTRUCTION",
+            "NEEDS_A_MONITOR"
+          ]
+        },
+        "events": {
+          "lines": 12,
+          "definitions": [
+            "ENV_PAYMENT_RECEIVED"
+          ]
+        },
+        "integrity": {
+          "lines": 79,
+          "definitions": [
+            "_functional",
+            "INTEGRITY"
+          ]
+        },
+        "requirement": {
+          "lines": 99,
+          "definitions": [
+            "_in_the_past",
+            "no_service_with_overdue_bill",
+            "no_service_past_contract_end",
+            "suspension_discipline",
+            "at_most_one_awaiting_payment",
+            "suspension_has_cause",
+            "payment_request_needs_overdue"
+          ]
+        }
+      }
+    },
+    "environments/vendorpaths.py": {
+      "environment": "Framework",
+      "lines_total": 30,
+      "code_lines": 21,
+      "categories": {
+        "glue": {
+          "lines": 21,
+          "definitions": [
+            "Expr",
+            "ImportFrom",
+            "Import",
+            "ImportFrom",
+            "ARTIFACT_ROOT",
+            "VENDOR",
+            "_root",
+            "TAU2_BENCH",
+            "WORKBENCH",
+            "APPWORLD",
+            "SCRATCH",
+            "require"
+          ]
+        }
+      }
+    },
+    "environments/workbench/slices.py": {
+      "environment": "WorkBench",
+      "lines_total": 41,
+      "code_lines": 36,
+      "categories": {
+        "glue": {
+          "lines": 3,
+          "definitions": [
+            "Expr",
+            "ImportFrom",
+            "Import",
+            "Import"
+          ]
+        },
+        "data": {
+          "lines": 33,
+          "definitions": [
+            "POOL",
+            "DEPS",
+            "STUTTER",
+            "slice_state"
+          ]
+        }
+      }
+    },
+    "environments/workbench/wb_native.py": {
+      "environment": "WorkBench",
+      "lines_total": 192,
+      "code_lines": 175,
+      "categories": {
+        "glue": {
+          "lines": 12,
+          "definitions": [
+            "Expr",
+            "ImportFrom",
+            "Import",
+            "Import",
+            "ImportFrom",
+            "Import",
+            "Expr",
+            "Expr",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom"
+          ]
+        },
+        "data": {
+          "lines": 163,
+          "definitions": [
+            "WB_ROOT",
+            "NEW_EMAIL",
+            "NEW_STATUS",
+            "NEW_INTEREST",
+            "_state_holder",
+            "_st",
+            "_patch",
+            "fresh_state",
+            "_ok_id",
+            "_ok_msg",
+            "INVOKE"
+          ]
+        }
+      }
+    },
+    "environments/workbench/workbench_domain.py": {
+      "environment": "WorkBench",
+      "lines_total": 642,
+      "code_lines": 589,
+      "categories": {
+        "glue": {
+          "lines": 25,
+          "definitions": [
+            "Expr",
+            "ImportFrom",
+            "Import",
+            "Import",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom",
+            "ImportFrom",
+            "V",
+            "Import",
+            "WB_ROOT",
+            "WB_SHA",
+            "PREFIX",
+            "ImportFrom"
+          ]
+        },
+        "schema": {
+          "lines": 45,
+          "definitions": [
+            "VALID_LISTS",
+            "VALID_BOARDS",
+            "VALID_STATUSES",
+            "VALID_PRODUCT_INTERESTS",
+            "SCHEMA"
+          ]
+        },
+        "docs": {
+          "lines": 29,
+          "definitions": [
+            "OUT_OF_MENU",
+            "PSI_FAMILY",
+            "PSI_PROVENANCE",
+            "PSI_HOME"
+          ]
+        },
+        "data": {
+          "lines": 68,
+          "definitions": [
+            "COLUMN_MAP",
+            "ID_COL",
+            "_isna",
+            "instance_from_state"
+          ]
+        },
+        "tools": {
+          "lines": 353,
+          "definitions": [
+            "unprefix",
+            "ins1",
+            "del1",
+            "ins2",
+            "del2",
+            "set2",
+            "total",
+            "read",
+            "_assignee_known",
+            "CREATE_TASK",
+            "DELETE_TASK",
+            "_task_exists",
+            "UPDATE_TASK_NAME",
+            "UPDATE_TASK_DUE",
+            "UPDATE_TASK_ASSIGNEE",
+            "UPDATE_TASK_LIST",
+            "UPDATE_TASK_BOARD",
+            "CREATE_EVENT",
+            "CREATE_EVENT_NEW_PARTICIPANT",
+            "DELETE_EVENT",
+            "_ev",
+            "UPDATE_EVENT_NAME",
+            "UPDATE_EVENT_PARTICIPANT",
+            "UPDATE_EVENT_PARTICIPANT_NEW",
+            "UPDATE_EVENT_START",
+            "UPDATE_EVENT_DURATION",
+            "_ADD_ASSIGN",
+            "_ADD_PARAMS",
+            "ADD_CUSTOMER",
+            "ADD_CUSTOMER_NEW_STATUS",
+            "ADD_CUSTOMER_NEW_INTEREST",
+            "ADD_CUSTOMER_NEW_ASSIGNEE",
+            "DELETE_CUSTOMER",
+            "_cu",
+            "UPDATE_CUST_NAME",
+            "UPDATE_CUST_ASSIGNEE",
+            "UPDATE_CUST_ASSIGNEE_NEW",
+            "UPDATE_CUST_EMAIL",
+            "UPDATE_CUST_PHONE",
+            "UPDATE_CUST_LASTCONTACT",
+            "UPDATE_CUST_FOLLOWUP",
+            "UPDATE_CUST_NOTES",
+            "UPDATE_CUST_STATUS",
+            "UPDATE_CUST_INTEREST",
+            "READ_TOOLS",
+            "TASK_WRITES",
+            "CAL_WRITES",
+            "CRM_WRITES",
+            "ALL_WRITES",
+            "make_domain",
+            "DOMAIN",
+            "PM_READS",
+            "CAL_READS",
+            "CRM_READS",
+            "PM_DOMAIN",
+            "CAL_DOMAIN",
+            "CRM_DOMAIN"
+          ]
+        },
+        "requirement": {
+          "lines": 69,
+          "definitions": [
+            "_fk_in_directory",
+            "_in_catalogue",
+            "wb1",
+            "wb2",
+            "wb3",
+            "wb4",
+            "wb5",
+            "wb6",
+            "wb7",
+            "wb8"
+          ]
+        }
+      }
+    }
+  },
+  "environments": {
+    "Framework": {
+      "glue": 569,
+      "specification": 0
+    },
+    "AppWorld": {
+      "glue": 37,
+      "data": 322,
+      "tools": 1081,
+      "schema": 41,
+      "docs": 7,
+      "integrity": 147,
+      "requirement": 140,
+      "specification": 1409
+    },
+    "Extensions": {
+      "glue": 26,
+      "data": 50,
+      "tools": 67,
+      "docs": 30,
+      "events": 55,
+      "specification": 122
+    },
+    "Airline": {
+      "glue": 96,
+      "schema": 153,
+      "data": 206,
+      "tools": 247,
+      "docs": 7,
+      "integrity": 22,
+      "requirement": 226,
+      "specification": 648
+    },
+    "Banking": {
+      "glue": 95,
+      "data": 233,
+      "schema": 137,
+      "docs": 20,
+      "tools": 515,
+      "events": 18,
+      "requirement": 108,
+      "integrity": 52,
+      "specification": 830
+    },
+    "Telecom": {
+      "glue": 36,
+      "data": 176,
+      "schema": 74,
+      "tools": 277,
+      "docs": 82,
+      "events": 12,
+      "integrity": 79,
+      "requirement": 99,
+      "specification": 541
+    },
+    "WorkBench": {
+      "glue": 40,
+      "data": 264,
+      "schema": 45,
+      "docs": 29,
+      "tools": 353,
+      "requirement": 69,
+      "specification": 467
+    }
+  }
+}

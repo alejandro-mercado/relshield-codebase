@@ -1,0 +1,24 @@
+{\small\setlength{\tabcolsep}{3.2pt}
+\begin{longtable}{@{}lrr@{\hspace{7pt}}rrr@{\hspace{7pt}}rrrr@{}}
+\caption{Synthesis after removing state-preserving calls.
+The main census and controlled extensions are reported separately.
+Synthesis shares use all census instances; outcome shares use the 39 certified
+instances. $I\not\subseteq W$ denotes certified nonexistence; NC denotes no
+certificate within the budget.}\label{tab:state-preserving-ablation}\\
+\toprule
+ & & & \multicolumn{3}{c}{\texttt{RelShield}} & \multicolumn{4}{c}{Certified outcome} \\
+\cmidrule(lr){4-6}\cmidrule(l){7-10}
+Benchmark & Env. & Inst. & Symbolic & Finite & NC & $\Sstar{=}\Gc$ & $\Sstar{=}\Sone$ & $\Sstar{\subsetneq}\Sone$ & $I{\not\subseteq}W$ \\
+\midrule
+$\tau^2$-bench Telecom & 2 & 7 & 2 & 5 & 0 & 2 & 5 & 0 & 0 \\
+$\tau^2$-bench Airline & 8 & 14 & 6 & 8 & 0 & 5 & 7 & 0 & 2 \\
+$\tau^2$-bench Banking & 4 & 5 & 0 & 4 & 1 & 0 & 0 & 1 & 3 \\
+AppWorld & 2 & 7 & 5 & 2 & 0 & 6 & 1 & 0 & 0 \\
+WorkBench & 3 & 8 & 7 & 0 & 1 & 3 & 4 & 0 & 0 \\
+\midrule
+Total & 19 & 41 & 20 & 19 & 2 & 16 & 17 & 1 & 5 \\
+Share &  &  & 48.8\% & 46.3\% & 4.9\% & 41.0\% & 43.6\% & 2.6\% & 12.8\% \\
+\midrule
+Controlled extensions & 8 & 9 & 4 & 5 & 0 & 1 & 0 & 6 & 2 \\
+\bottomrule
+\end{longtable}}

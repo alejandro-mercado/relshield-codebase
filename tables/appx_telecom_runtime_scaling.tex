@@ -1,0 +1,20 @@
+{\small\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}rrrllll@{}}
+\caption{Telecom runtime scaling with the exact evaluator optimization.
+Times are median (largest observed) in milliseconds. Each arm checks the same
+number of calls at each size. A is the overdue-plus-payment variant; B is the
+overdue-only variant.}\label{tab:telecom-runtime-scaling}\\
+\toprule
+ & & & \multicolumn{2}{c}{Variant A} & \multicolumn{2}{c}{Variant B} \\
+\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Customers & Facts & Checks & Permitted & Blocked & Permitted & Blocked \\
+\midrule
+1 & 217 & 198 & 0.29 (0.37) & 0.41 (0.44) & 0.29 (0.36) & 0.4 (0.42) \\
+2 & 262 & 336 & 0.39 (0.49) & 0.6 (0.72) & 0.4 (0.51) & 0.71 (0.75) \\
+4 & 352 & 378 & 0.68 (0.88) & 1.13 (1.66) & 0.66 (0.89) & 1.27 (1.61) \\
+8 & 532 & 396 & 1.39 (1.94) & 3.06 (4.46) & 1.45 (2.02) & 2.7 (4.61) \\
+16 & 892 & 396 & 3.69 (5.5) & 8.34 (14.3) & 3.75 (5.66) & 9.63 (14) \\
+32 & 1,612 & 396 & 11.4 (18) & 34.4 (50.4) & 11.5 (18.4) & 39.9 (47.9) \\
+64 & 3,052 & 396 & 39.1 (63.5) & 153 (197) & 39.5 (65) & 139 (181) \\
+\bottomrule
+\end{longtable}}

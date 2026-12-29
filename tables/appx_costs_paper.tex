@@ -1,0 +1,16 @@
+{\small\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}lrrrrr@{}}
+\caption{Original instances: median (maximum) over certified instances, using the definitions above.}\label{tab:costs-paper}\\
+\toprule
+Domain & \shortstack{Total time\\(s)} & \shortstack{Finite, excl.\\symbolic (s)} & \shortstack{Finite\\states} & \shortstack{Guard size\\(nodes)} & \shortstack{Check time\\(ms)} \\
+\midrule
+Telecom & 134 (310) & -- & -- & 936 (1,537) & 0.34 (0.45) \\
+Airline & 60 (330) & -- & -- & 1,107 (1,628) & 0.33 (2.4)$^\dagger$ \\
+Banking & 923 (1,848) & 38.1 (46.4) & 458 (900) & 446 (566) & 0.16 (0.25) \\
+AppWorld & 236 (572) & -- & -- & 1,524 (3,666) & 0.15 (0.52) \\
+WorkBench & 123 (742) & -- & -- & 1,534 (4,407) & 0.57 (5.3) \\
+Extensions & 570 (1,812) & 4.9 (5.4) & 259 (279) & 768 (3,442) & 0.23 (0.28) \\
+\midrule
+All & 134 (1,848) & 5.4 (46.4) & 259 (900) & 953 (4,407) & 0.28 (5.3)$^\dagger$ \\
+\bottomrule
+\end{longtable}}

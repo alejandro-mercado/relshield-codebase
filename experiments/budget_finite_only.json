@@ -1,0 +1,13 @@
+{
+  "build_arena": true,
+  "max_iters": 6,
+  "max_states": 20000,
+  "measure_deployment": true,
+  "one_step_check": true,
+  "prefer": "symbolic",
+  "smt_timeout_ms": 30000,
+  "wall_s": 1800,
+  "workers": 16,
+  "measurement_wall_s": 300,
+  "symbolic_phase": false
+}

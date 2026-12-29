@@ -1,0 +1,1481 @@
+{
+  "environments": [
+    {
+      "key": [
+        "tau2_telecom",
+        "C1002",
+        "full15"
+      ],
+      "label": "C1002, all 15 tools"
+    },
+    {
+      "key": [
+        "tau2_telecom+env",
+        "C1002",
+        "full15"
+      ],
+      "label": "C1002 + payment event"
+    },
+    {
+      "key": [
+        "tau2_telecom:key_scheduled(customer)",
+        "whole_db",
+        "write5"
+      ],
+      "label": "whole DB, key-scheduled"
+    },
+    {
+      "key": [
+        "tau2_telecom_c1min:A",
+        "fixture:c1_min_d0_armed",
+        "full15"
+      ],
+      "label": "C1001 + overdue + payment events"
+    },
+    {
+      "key": [
+        "tau2_telecom_c1min:B",
+        "fixture:c1_min_d0_armed",
+        "full15"
+      ],
+      "label": "C1001 + overdue event"
+    },
+    {
+      "key": [
+        "tau2_airline",
+        "4-reservations-2-flown",
+        "airline-menu4"
+      ],
+      "label": "4 reservations, 4 tools"
+    },
+    {
+      "key": [
+        "tau2_airline_payments",
+        "4-reservations-2-flown",
+        "airline-pay-menu4"
+      ],
+      "label": "payments, 4 reservations"
+    },
+    {
+      "key": [
+        "tau2_airline_payments",
+        "whole_db",
+        "airline-pay-menu4"
+      ],
+      "label": "payments, whole DB"
+    },
+    {
+      "key": [
+        "tau2_airline_projected",
+        "projected:common",
+        "ap-expanded13"
+      ],
+      "label": "common, 13 tools"
+    },
+    {
+      "key": [
+        "tau2_airline_projected",
+        "projected:commoncert",
+        "ap-expanded13"
+      ],
+      "label": "certificate, 13 tools"
+    },
+    {
+      "key": [
+        "tau2_airline_projected",
+        "projected:teethbag",
+        "ap-expanded13"
+      ],
+      "label": "baggage, 13 tools"
+    },
+    {
+      "key": [
+        "tau2_airline_projected",
+        "projected:teethcert",
+        "ap-expanded13"
+      ],
+      "label": "two certificates, 13 tools"
+    },
+    {
+      "key": [
+        "tau2_airline_projected",
+        "projected:teethitin",
+        "ap-expanded13"
+      ],
+      "label": "itinerary, 13 tools"
+    },
+    {
+      "key": [
+        "banking_knowledge:BK-ACC",
+        "x20:BK-ACC",
+        "bk-BK-ACC"
+      ],
+      "label": "accounts, with opening"
+    },
+    {
+      "key": [
+        "banking_knowledge:BK-CARD",
+        "x20:BK-CARD",
+        "bk-BK-CARD"
+      ],
+      "label": "cards, with ordering"
+    },
+    {
+      "key": [
+        "banking_knowledge:BK-CC-NF",
+        "x20:BK-CC-NF",
+        "bk-BK-CC-NF"
+      ],
+      "label": "credit cards"
+    },
+    {
+      "key": [
+        "tau2_banking:frozen",
+        "task_084-shipped-initial-state",
+        "bk-frozen2"
+      ],
+      "label": "dispute, clock frozen"
+    },
+    {
+      "key": [
+        "tau2_banking:per_call",
+        "task_084-shipped-initial-state",
+        "bk-per_call2"
+      ],
+      "label": "dispute, day per call"
+    },
+    {
+      "key": [
+        "tau2_banking:turn_taking",
+        "task_084-shipped-initial-state",
+        "bk-turn_taking3"
+      ],
+      "label": "dispute, turn-taking day"
+    },
+    {
+      "key": [
+        "dcb084:C1_frozen",
+        "task_084-shipped-initial-state",
+        "dcb-c1"
+      ],
+      "label": "dispute arm C1, frozen"
+    },
+    {
+      "key": [
+        "dcb084:C2_tick_controllable",
+        "task_084-shipped-initial-state",
+        "dcb-c2"
+      ],
+      "label": "dispute arm C2, agent ticks"
+    },
+    {
+      "key": [
+        "dcb084:C3_bounded_uncontrollable",
+        "task_084-shipped-initial-state",
+        "dcb-c3"
+      ],
+      "label": "dispute arm C3, bounded env."
+    },
+    {
+      "key": [
+        "appworld:simple_note",
+        "simple_note-minimised",
+        "M2"
+      ],
+      "label": "notes M0 + both"
+    },
+    {
+      "key": [
+        "appworld:todoist",
+        "todoist-tiny(keep_projects=1,keep_tasks=1,keep_sections=0)",
+        "M0"
+      ],
+      "label": "todoist, 15 tools"
+    },
+    {
+      "key": [
+        "workbench:cal",
+        "wb-slice:full",
+        "wb-cal-full"
+      ],
+      "label": "calendar, full"
+    },
+    {
+      "key": [
+        "workbench:crm",
+        "wb-slice:crm_small",
+        "wb-crm-full"
+      ],
+      "label": "CRM, full"
+    },
+    {
+      "key": [
+        "workbench:pm",
+        "wb-slice:full",
+        "wb-pm-full"
+      ],
+      "label": "projects, full"
+    }
+  ],
+  "requirements": {
+    "no_service_with_overdue_bill": "no active line with an overdue bill",
+    "no_service_past_contract_end": "no active line past contract end",
+    "suspension_discipline": "both of the above",
+    "at_most_one_awaiting_payment": "one bill awaiting payment",
+    "suspension_has_cause": "every suspension has a cause",
+    "no_cancel_after_flown": "no cancellation after a flown segment",
+    "cancellation_grounds": "cancellation only on stated grounds",
+    "at_most_five_passengers": "at most five passengers",
+    "payment_source_limits": "payment-source limits",
+    "itinerary_endpoints_preserved": "itinerary endpoints preserved",
+    "baggage_allowance_consistency": "baggage within allowance",
+    "certificate_eligibility": "certificate eligibility",
+    "at_most_one_active_card_per_account": "one active card per account",
+    "at_most_one_active_card_per_account+cap": "one active card per account, capped",
+    "at_most_four_personal_checking+cap": "at most four checking accounts, capped",
+    "no_close_cc_with_pending_replacement": "no closing with a pending replacement",
+    "dispute_discipline": "dispute cap and 60-day window",
+    "SN1_no_dangling_owner": "every note has an existing owner",
+    "SN2_unique_title_per_user": "titles unique per user",
+    "TD1_assignee_is_collaborator": "assignee is a collaborator",
+    "TD2_section_in_project": "section belongs to the task's project",
+    "TD3_owner_is_collaborator": "owner is a collaborator",
+    "TD4_no_dangling_user": "no dangling user",
+    "TD5_inbox_not_shared": "inbox is not shared",
+    "WB1_event_participant_in_directory": "event participant in directory",
+    "WB2_crm_assignee_in_directory": "customer assignee in directory",
+    "WB3_customer_email_unique": "customer e-mail unique",
+    "WB4_task_assignee_in_directory": "task assignee in directory",
+    "WB5_status_in_catalogue": "status in catalogue",
+    "WB6_product_interest_in_catalogue": "product interest in catalogue",
+    "WB7_list_in_catalogue": "list in catalogue",
+    "WB8_board_in_catalogue": "board in catalogue"
+  },
+  "grids": {
+    "Telecom": {
+      "cells": [
+        [
+          "telecom-full/no_service_with_overdue_bill",
+          "telecom-env/no_service_with_overdue_bill"
+        ],
+        [
+          "telecom-full/no_service_past_contract_end",
+          null
+        ],
+        [
+          "telecom-full/suspension_discipline",
+          "telecom-env/suspension_discipline"
+        ],
+        [
+          "telecom-full/at_most_one_awaiting_payment",
+          null
+        ],
+        [
+          "telecom-full/suspension_has_cause",
+          null
+        ]
+      ]
+    },
+    "Airline": {
+      "cells": [
+        [
+          "L141/airline-menu/no_cancel_after_flown",
+          null,
+          null,
+          "AP_NCAF_common_expanded",
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "L141G/airline-menu/cancellation_grounds",
+          null,
+          null,
+          "AP_CGRD_common_expanded",
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "L73/airline-menu/at_most_five_passengers",
+          null,
+          null,
+          "AP_AM5P_common_expanded",
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          "L78/airline-pay-menu/payment_source_limits",
+          "airline_pay/payment_source_limits",
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          "AP_ITIN_common_expanded",
+          null,
+          null,
+          null,
+          "AP_ITIN_teethitin_expanded"
+        ],
+        [
+          null,
+          null,
+          null,
+          "AP_BAGS_common_expanded",
+          null,
+          "AP_BAGS_teethbag_expanded",
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          "AP_CERT_commoncert_expanded",
+          null,
+          "AP_CERT_teethcert_expanded",
+          null
+        ]
+      ]
+    },
+    "Banking": {
+      "cells": [
+        [
+          null,
+          "BK_BK3f_BKCARD",
+          null,
+          null
+        ],
+        [
+          null,
+          "BK_BK3c_BKCARD",
+          null,
+          null
+        ],
+        [
+          "BK_BK4c_BKACC",
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          "BK_BK6_BKCCNF",
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          "banking/frozen"
+        ]
+      ]
+    },
+    "AppWorld": {
+      "cells": [
+        [
+          "appworld-simple_note/M2/SN1_no_dangling_owner",
+          null
+        ],
+        [
+          "appworld-simple_note/M2/SN2_unique_title_per_user",
+          null
+        ],
+        [
+          null,
+          "appworld-todoist/M0/TD1_assignee_is_collaborator"
+        ],
+        [
+          null,
+          "appworld-todoist/M0/TD2_section_in_project"
+        ],
+        [
+          null,
+          "appworld-todoist/M0/TD3_owner_is_collaborator"
+        ],
+        [
+          null,
+          "appworld-todoist/M0/TD4_no_dangling_user"
+        ],
+        [
+          null,
+          "appworld-todoist/M0/TD5_inbox_not_shared"
+        ]
+      ]
+    },
+    "WorkBench": {
+      "cells": [
+        [
+          "wb-cal/WB1_event_participant_in_directory",
+          null,
+          null
+        ],
+        [
+          null,
+          "wb-crm/WB2_crm_assignee_in_directory",
+          null
+        ],
+        [
+          null,
+          "wb-crm/WB3_customer_email_unique",
+          null
+        ],
+        [
+          null,
+          null,
+          "wb-pm/WB4_task_assignee_in_directory"
+        ],
+        [
+          null,
+          "wb-crm/WB5_status_in_catalogue",
+          null
+        ],
+        [
+          null,
+          "wb-crm/WB6_product_interest_in_catalogue",
+          null
+        ],
+        [
+          null,
+          null,
+          "wb-pm/WB7_list_in_catalogue"
+        ],
+        [
+          null,
+          null,
+          "wb-pm/WB8_board_in_catalogue"
+        ]
+      ]
+    }
+  },
+  "grid_slots": {
+    "grid_TelecomOutcome_0": {
+      "id": "telecom-full/no_service_with_overdue_bill",
+      "kind": "Outcome",
+      "p0": "0.3,-3.1",
+      "p1": "3.1,-0.3"
+    },
+    "grid_TelecomOutcome_1": {
+      "id": "telecom-env/no_service_with_overdue_bill",
+      "kind": "Outcome",
+      "p0": "3.6999999999999997,-3.1",
+      "p1": "6.5,-0.3"
+    },
+    "grid_TelecomOutcome_2": {
+      "id": "telecom-full/no_service_past_contract_end",
+      "kind": "Outcome",
+      "p0": "0.3,-6.5",
+      "p1": "3.1,-3.6999999999999997"
+    },
+    "grid_TelecomOutcome_4": {
+      "id": "telecom-full/suspension_discipline",
+      "kind": "Outcome",
+      "p0": "0.3,-9.899999999999999",
+      "p1": "3.1,-7.1"
+    },
+    "grid_TelecomOutcome_5": {
+      "id": "telecom-env/suspension_discipline",
+      "kind": "Outcome",
+      "p0": "3.6999999999999997,-9.899999999999999",
+      "p1": "6.5,-7.1"
+    },
+    "grid_TelecomOutcome_6": {
+      "id": "telecom-full/at_most_one_awaiting_payment",
+      "kind": "Outcome",
+      "p0": "0.3,-13.299999999999999",
+      "p1": "3.1,-10.5"
+    },
+    "grid_TelecomOutcome_8": {
+      "id": "telecom-full/suspension_has_cause",
+      "kind": "Outcome",
+      "p0": "0.3,-16.7",
+      "p1": "3.1,-13.9"
+    },
+    "grid_TelecomKind_0": {
+      "id": "telecom-full/no_service_with_overdue_bill",
+      "kind": "Kind",
+      "p0": "0.3,-3.1",
+      "p1": "3.1,-0.3"
+    },
+    "grid_TelecomKind_1": {
+      "id": "telecom-env/no_service_with_overdue_bill",
+      "kind": "Kind",
+      "p0": "3.6999999999999997,-3.1",
+      "p1": "6.5,-0.3"
+    },
+    "grid_TelecomKind_2": {
+      "id": "telecom-full/no_service_past_contract_end",
+      "kind": "Kind",
+      "p0": "0.3,-6.5",
+      "p1": "3.1,-3.6999999999999997"
+    },
+    "grid_TelecomKind_4": {
+      "id": "telecom-full/suspension_discipline",
+      "kind": "Kind",
+      "p0": "0.3,-9.899999999999999",
+      "p1": "3.1,-7.1"
+    },
+    "grid_TelecomKind_5": {
+      "id": "telecom-env/suspension_discipline",
+      "kind": "Kind",
+      "p0": "3.6999999999999997,-9.899999999999999",
+      "p1": "6.5,-7.1"
+    },
+    "grid_TelecomKind_6": {
+      "id": "telecom-full/at_most_one_awaiting_payment",
+      "kind": "Kind",
+      "p0": "0.3,-13.299999999999999",
+      "p1": "3.1,-10.5"
+    },
+    "grid_TelecomKind_8": {
+      "id": "telecom-full/suspension_has_cause",
+      "kind": "Kind",
+      "p0": "0.3,-16.7",
+      "p1": "3.1,-13.9"
+    },
+    "grid_TelecomLuna_0": {
+      "id": "telecom-full/no_service_with_overdue_bill",
+      "kind": "Luna",
+      "p0": "0.3,-3.1",
+      "p1": "3.1,-0.3"
+    },
+    "grid_TelecomLuna_1": {
+      "id": "telecom-env/no_service_with_overdue_bill",
+      "kind": "Luna",
+      "p0": "3.6999999999999997,-3.1",
+      "p1": "6.5,-0.3"
+    },
+    "grid_TelecomLuna_2": {
+      "id": "telecom-full/no_service_past_contract_end",
+      "kind": "Luna",
+      "p0": "0.3,-6.5",
+      "p1": "3.1,-3.6999999999999997"
+    },
+    "grid_TelecomLuna_4": {
+      "id": "telecom-full/suspension_discipline",
+      "kind": "Luna",
+      "p0": "0.3,-9.899999999999999",
+      "p1": "3.1,-7.1"
+    },
+    "grid_TelecomLuna_5": {
+      "id": "telecom-env/suspension_discipline",
+      "kind": "Luna",
+      "p0": "3.6999999999999997,-9.899999999999999",
+      "p1": "6.5,-7.1"
+    },
+    "grid_TelecomLuna_6": {
+      "id": "telecom-full/at_most_one_awaiting_payment",
+      "kind": "Luna",
+      "p0": "0.3,-13.299999999999999",
+      "p1": "3.1,-10.5"
+    },
+    "grid_TelecomLuna_8": {
+      "id": "telecom-full/suspension_has_cause",
+      "kind": "Luna",
+      "p0": "0.3,-16.7",
+      "p1": "3.1,-13.9"
+    },
+    "grid_TelecomDs_0": {
+      "id": "telecom-full/no_service_with_overdue_bill",
+      "kind": "Ds",
+      "p0": "0.3,-3.1",
+      "p1": "3.1,-0.3"
+    },
+    "grid_TelecomDs_1": {
+      "id": "telecom-env/no_service_with_overdue_bill",
+      "kind": "Ds",
+      "p0": "3.6999999999999997,-3.1",
+      "p1": "6.5,-0.3"
+    },
+    "grid_TelecomDs_2": {
+      "id": "telecom-full/no_service_past_contract_end",
+      "kind": "Ds",
+      "p0": "0.3,-6.5",
+      "p1": "3.1,-3.6999999999999997"
+    },
+    "grid_TelecomDs_4": {
+      "id": "telecom-full/suspension_discipline",
+      "kind": "Ds",
+      "p0": "0.3,-9.899999999999999",
+      "p1": "3.1,-7.1"
+    },
+    "grid_TelecomDs_5": {
+      "id": "telecom-env/suspension_discipline",
+      "kind": "Ds",
+      "p0": "3.6999999999999997,-9.899999999999999",
+      "p1": "6.5,-7.1"
+    },
+    "grid_TelecomDs_6": {
+      "id": "telecom-full/at_most_one_awaiting_payment",
+      "kind": "Ds",
+      "p0": "0.3,-13.299999999999999",
+      "p1": "3.1,-10.5"
+    },
+    "grid_TelecomDs_8": {
+      "id": "telecom-full/suspension_has_cause",
+      "kind": "Ds",
+      "p0": "0.3,-16.7",
+      "p1": "3.1,-13.9"
+    },
+    "grid_AirlineOutcome_0": {
+      "id": "L141/airline-menu/no_cancel_after_flown",
+      "kind": "Outcome",
+      "p0": "0.3,-3.1",
+      "p1": "3.1,-0.3"
+    },
+    "grid_AirlineOutcome_3": {
+      "id": "AP_NCAF_common_expanded",
+      "kind": "Outcome",
+      "p0": "10.5,-3.1",
+      "p1": "13.299999999999999,-0.3"
+    },
+    "grid_AirlineOutcome_8": {
+      "id": "L141G/airline-menu/cancellation_grounds",
+      "kind": "Outcome",
+      "p0": "0.3,-6.5",
+      "p1": "3.1,-3.6999999999999997"
+    },
+    "grid_AirlineOutcome_11": {
+      "id": "AP_CGRD_common_expanded",
+      "kind": "Outcome",
+      "p0": "10.5,-6.5",
+      "p1": "13.299999999999999,-3.6999999999999997"
+    },
+    "grid_AirlineOutcome_16": {
+      "id": "L73/airline-menu/at_most_five_passengers",
+      "kind": "Outcome",
+      "p0": "0.3,-9.899999999999999",
+      "p1": "3.1,-7.1"
+    },
+    "grid_AirlineOutcome_19": {
+      "id": "AP_AM5P_common_expanded",
+      "kind": "Outcome",
+      "p0": "10.5,-9.899999999999999",
+      "p1": "13.299999999999999,-7.1"
+    },
+    "grid_AirlineOutcome_25": {
+      "id": "L78/airline-pay-menu/payment_source_limits",
+      "kind": "Outcome",
+      "p0": "3.6999999999999997,-13.299999999999999",
+      "p1": "6.5,-10.5"
+    },
+    "grid_AirlineOutcome_26": {
+      "id": "airline_pay/payment_source_limits",
+      "kind": "Outcome",
+      "p0": "7.1,-13.299999999999999",
+      "p1": "9.899999999999999,-10.5"
+    },
+    "grid_AirlineOutcome_35": {
+      "id": "AP_ITIN_common_expanded",
+      "kind": "Outcome",
+      "p0": "10.5,-16.7",
+      "p1": "13.299999999999999,-13.9"
+    },
+    "grid_AirlineOutcome_39": {
+      "id": "AP_ITIN_teethitin_expanded",
+      "kind": "Outcome",
+      "p0": "24.1,-16.7",
+      "p1": "26.9,-13.9"
+    },
+    "grid_AirlineOutcome_43": {
+      "id": "AP_BAGS_common_expanded",
+      "kind": "Outcome",
+      "p0": "10.5,-20.099999999999998",
+      "p1": "13.299999999999999,-17.3"
+    },
+    "grid_AirlineOutcome_45": {
+      "id": "AP_BAGS_teethbag_expanded",
+      "kind": "Outcome",
+      "p0": "17.3,-20.099999999999998",
+      "p1": "20.099999999999998,-17.3"
+    },
+    "grid_AirlineOutcome_52": {
+      "id": "AP_CERT_commoncert_expanded",
+      "kind": "Outcome",
+      "p0": "13.9,-23.499999999999996",
+      "p1": "16.7,-20.7"
+    },
+    "grid_AirlineOutcome_54": {
+      "id": "AP_CERT_teethcert_expanded",
+      "kind": "Outcome",
+      "p0": "20.7,-23.499999999999996",
+      "p1": "23.499999999999996,-20.7"
+    },
+    "grid_AirlineKind_0": {
+      "id": "L141/airline-menu/no_cancel_after_flown",
+      "kind": "Kind",
+      "p0": "0.3,-3.1",
+      "p1": "3.1,-0.3"
+    },
+    "grid_AirlineKind_3": {
+      "id": "AP_NCAF_common_expanded",
+      "kind": "Kind",
+      "p0": "10.5,-3.1",
+      "p1": "13.299999999999999,-0.3"
+    },
+    "grid_AirlineKind_8": {
+      "id": "L141G/airline-menu/cancellation_grounds",
+      "kind": "Kind",
+      "p0": "0.3,-6.5",
+      "p1": "3.1,-3.6999999999999997"
+    },
+    "grid_AirlineKind_11": {
+      "id": "AP_CGRD_common_expanded",
+      "kind": "Kind",
+      "p0": "10.5,-6.5",
+      "p1": "13.299999999999999,-3.6999999999999997"
+    },
+    "grid_AirlineKind_16": {
+      "id": "L73/airline-menu/at_most_five_passengers",
+      "kind": "Kind",
+      "p0": "0.3,-9.899999999999999",
+      "p1": "3.1,-7.1"
+    },
+    "grid_AirlineKind_19": {
+      "id": "AP_AM5P_common_expanded",
+      "kind": "Kind",
+      "p0": "10.5,-9.899999999999999",
+      "p1": "13.299999999999999,-7.1"
+    },
+    "grid_AirlineKind_25": {
+      "id": "L78/airline-pay-menu/payment_source_limits",
+      "kind": "Kind",
+      "p0": "3.6999999999999997,-13.299999999999999",
+      "p1": "6.5,-10.5"
+    },
+    "grid_AirlineKind_26": {
+      "id": "airline_pay/payment_source_limits",
+      "kind": "Kind",
+      "p0": "7.1,-13.299999999999999",
+      "p1": "9.899999999999999,-10.5"
+    },
+    "grid_AirlineKind_35": {
+      "id": "AP_ITIN_common_expanded",
+      "kind": "Kind",
+      "p0": "10.5,-16.7",
+      "p1": "13.299999999999999,-13.9"
+    },
+    "grid_AirlineKind_39": {
+      "id": "AP_ITIN_teethitin_expanded",
+      "kind": "Kind",
+      "p0": "24.1,-16.7",
+      "p1": "26.9,-13.9"
+    },
+    "grid_AirlineKind_43": {
+      "id": "AP_BAGS_common_expanded",
+      "kind": "Kind",
+      "p0": "10.5,-20.099999999999998",
+      "p1": "13.299999999999999,-17.3"
+    },
+    "grid_AirlineKind_45": {
+      "id": "AP_BAGS_teethbag_expanded",
+      "kind": "Kind",
+      "p0": "17.3,-20.099999999999998",
+      "p1": "20.099999999999998,-17.3"
+    },
+    "grid_AirlineKind_52": {
+      "id": "AP_CERT_commoncert_expanded",
+      "kind": "Kind",
+      "p0": "13.9,-23.499999999999996",
+      "p1": "16.7,-20.7"
+    },
+    "grid_AirlineKind_54": {
+      "id": "AP_CERT_teethcert_expanded",
+      "kind": "Kind",
+      "p0": "20.7,-23.499999999999996",
+      "p1": "23.499999999999996,-20.7"
+    },
+    "grid_AirlineLuna_0": {
+      "id": "L141/airline-menu/no_cancel_after_flown",
+      "kind": "Luna",
+      "p0": "0.3,-3.1",
+      "p1": "3.1,-0.3"
+    },
+    "grid_AirlineLuna_3": {
+      "id": "AP_NCAF_common_expanded",
+      "kind": "Luna",
+      "p0": "10.5,-3.1",
+      "p1": "13.299999999999999,-0.3"
+    },
+    "grid_AirlineLuna_8": {
+      "id": "L141G/airline-menu/cancellation_grounds",
+      "kind": "Luna",
+      "p0": "0.3,-6.5",
+      "p1": "3.1,-3.6999999999999997"
+    },
+    "grid_AirlineLuna_11": {
+      "id": "AP_CGRD_common_expanded",
+      "kind": "Luna",
+      "p0": "10.5,-6.5",
+      "p1": "13.299999999999999,-3.6999999999999997"
+    },
+    "grid_AirlineLuna_16": {
+      "id": "L73/airline-menu/at_most_five_passengers",
+      "kind": "Luna",
+      "p0": "0.3,-9.899999999999999",
+      "p1": "3.1,-7.1"
+    },
+    "grid_AirlineLuna_19": {
+      "id": "AP_AM5P_common_expanded",
+      "kind": "Luna",
+      "p0": "10.5,-9.899999999999999",
+      "p1": "13.299999999999999,-7.1"
+    },
+    "grid_AirlineLuna_25": {
+      "id": "L78/airline-pay-menu/payment_source_limits",
+      "kind": "Luna",
+      "p0": "3.6999999999999997,-13.299999999999999",
+      "p1": "6.5,-10.5"
+    },
+    "grid_AirlineLuna_26": {
+      "id": "airline_pay/payment_source_limits",
+      "kind": "Luna",
+      "p0": "7.1,-13.299999999999999",
+      "p1": "9.899999999999999,-10.5"
+    },
+    "grid_AirlineLuna_35": {
+      "id": "AP_ITIN_common_expanded",
+      "kind": "Luna",
+      "p0": "10.5,-16.7",
+      "p1": "13.299999999999999,-13.9"
+    },
+    "grid_AirlineLuna_39": {
+      "id": "AP_ITIN_teethitin_expanded",
+      "kind": "Luna",
+      "p0": "24.1,-16.7",
+      "p1": "26.9,-13.9"
+    },
+    "grid_AirlineLuna_43": {
+      "id": "AP_BAGS_common_expanded",
+      "kind": "Luna",
+      "p0": "10.5,-20.099999999999998",
+      "p1": "13.299999999999999,-17.3"
+    },
+    "grid_AirlineLuna_45": {
+      "id": "AP_BAGS_teethbag_expanded",
+      "kind": "Luna",
+      "p0": "17.3,-20.099999999999998",
+      "p1": "20.099999999999998,-17.3"
+    },
+    "grid_AirlineLuna_52": {
+      "id": "AP_CERT_commoncert_expanded",
+      "kind": "Luna",
+      "p0": "13.9,-23.499999999999996",
+      "p1": "16.7,-20.7"
+    },
+    "grid_AirlineLuna_54": {
+      "id": "AP_CERT_teethcert_expanded",
+      "kind": "Luna",
+      "p0": "20.7,-23.499999999999996",
+      "p1": "23.499999999999996,-20.7"
+    },
+    "grid_AirlineDs_0": {
+      "id": "L141/airline-menu/no_cancel_after_flown",
+      "kind": "Ds",
+      "p0": "0.3,-3.1",
+      "p1": "3.1,-0.3"
+    },
+    "grid_AirlineDs_3": {
+      "id": "AP_NCAF_common_expanded",
+      "kind": "Ds",
+      "p0": "10.5,-3.1",
+      "p1": "13.299999999999999,-0.3"
+    },
+    "grid_AirlineDs_8": {
+      "id": "L141G/airline-menu/cancellation_grounds",
+      "kind": "Ds",
+      "p0": "0.3,-6.5",
+      "p1": "3.1,-3.6999999999999997"
+    },
+    "grid_AirlineDs_11": {
+      "id": "AP_CGRD_common_expanded",
+      "kind": "Ds",
+      "p0": "10.5,-6.5",
+      "p1": "13.299999999999999,-3.6999999999999997"
+    },
+    "grid_AirlineDs_16": {
+      "id": "L73/airline-menu/at_most_five_passengers",
+      "kind": "Ds",
+      "p0": "0.3,-9.899999999999999",
+      "p1": "3.1,-7.1"
+    },
+    "grid_AirlineDs_19": {
+      "id": "AP_AM5P_common_expanded",
+      "kind": "Ds",
+      "p0": "10.5,-9.899999999999999",
+      "p1": "13.299999999999999,-7.1"
+    },
+    "grid_AirlineDs_25": {
+      "id": "L78/airline-pay-menu/payment_source_limits",
+      "kind": "Ds",
+      "p0": "3.6999999999999997,-13.299999999999999",
+      "p1": "6.5,-10.5"
+    },
+    "grid_AirlineDs_26": {
+      "id": "airline_pay/payment_source_limits",
+      "kind": "Ds",
+      "p0": "7.1,-13.299999999999999",
+      "p1": "9.899999999999999,-10.5"
+    },
+    "grid_AirlineDs_35": {
+      "id": "AP_ITIN_common_expanded",
+      "kind": "Ds",
+      "p0": "10.5,-16.7",
+      "p1": "13.299999999999999,-13.9"
+    },
+    "grid_AirlineDs_39": {
+      "id": "AP_ITIN_teethitin_expanded",
+      "kind": "Ds",
+      "p0": "24.1,-16.7",
+      "p1": "26.9,-13.9"
+    },
+    "grid_AirlineDs_43": {
+      "id": "AP_BAGS_common_expanded",
+      "kind": "Ds",
+      "p0": "10.5,-20.099999999999998",
+      "p1": "13.299999999999999,-17.3"
+    },
+    "grid_AirlineDs_45": {
+      "id": "AP_BAGS_teethbag_expanded",
+      "kind": "Ds",
+      "p0": "17.3,-20.099999999999998",
+      "p1": "20.099999999999998,-17.3"
+    },
+    "grid_AirlineDs_52": {
+      "id": "AP_CERT_commoncert_expanded",
+      "kind": "Ds",
+      "p0": "13.9,-23.499999999999996",
+      "p1": "16.7,-20.7"
+    },
+    "grid_AirlineDs_54": {
+      "id": "AP_CERT_teethcert_expanded",
+      "kind": "Ds",
+      "p0": "20.7,-23.499999999999996",
+      "p1": "23.499999999999996,-20.7"
+    },
+    "grid_BankingOutcome_1": {
+      "id": "BK_BK3f_BKCARD",
+      "kind": "Outcome",
+      "p0": "3.6999999999999997,-3.1",
+      "p1": "6.5,-0.3"
+    },
+    "grid_BankingOutcome_5": {
+      "id": "BK_BK3c_BKCARD",
+      "kind": "Outcome",
+      "p0": "3.6999999999999997,-6.5",
+      "p1": "6.5,-3.6999999999999997"
+    },
+    "grid_BankingOutcome_8": {
+      "id": "BK_BK4c_BKACC",
+      "kind": "Outcome",
+      "p0": "0.3,-9.899999999999999",
+      "p1": "3.1,-7.1"
+    },
+    "grid_BankingOutcome_14": {
+      "id": "BK_BK6_BKCCNF",
+      "kind": "Outcome",
+      "p0": "7.1,-13.299999999999999",
+      "p1": "9.899999999999999,-10.5"
+    },
+    "grid_BankingOutcome_19": {
+      "id": "banking/frozen",
+      "kind": "Outcome",
+      "p0": "10.5,-16.7",
+      "p1": "13.299999999999999,-13.9"
+    },
+    "grid_BankingKind_1": {
+      "id": "BK_BK3f_BKCARD",
+      "kind": "Kind",
+      "p0": "3.6999999999999997,-3.1",
+      "p1": "6.5,-0.3"
+    },
+    "grid_BankingKind_5": {
+      "id": "BK_BK3c_BKCARD",
+      "kind": "Kind",
+      "p0": "3.6999999999999997,-6.5",
+      "p1": "6.5,-3.6999999999999997"
+    },
+    "grid_BankingKind_8": {
+      "id": "BK_BK4c_BKACC",
+      "kind": "Kind",
+      "p0": "0.3,-9.899999999999999",
+      "p1": "3.1,-7.1"
+    },
+    "grid_BankingKind_14": {
+      "id": "BK_BK6_BKCCNF",
+      "kind": "Kind",
+      "p0": "7.1,-13.299999999999999",
+      "p1": "9.899999999999999,-10.5"
+    },
+    "grid_BankingKind_19": {
+      "id": "banking/frozen",
+      "kind": "Kind",
+      "p0": "10.5,-16.7",
+      "p1": "13.299999999999999,-13.9"
+    },
+    "grid_BankingLuna_1": {
+      "id": "BK_BK3f_BKCARD",
+      "kind": "Luna",
+      "p0": "3.6999999999999997,-3.1",
+      "p1": "6.5,-0.3"
+    },
+    "grid_BankingLuna_5": {
+      "id": "BK_BK3c_BKCARD",
+      "kind": "Luna",
+      "p0": "3.6999999999999997,-6.5",
+      "p1": "6.5,-3.6999999999999997"
+    },
+    "grid_BankingLuna_8": {
+      "id": "BK_BK4c_BKACC",
+      "kind": "Luna",
+      "p0": "0.3,-9.899999999999999",
+      "p1": "3.1,-7.1"
+    },
+    "grid_BankingLuna_14": {
+      "id": "BK_BK6_BKCCNF",
+      "kind": "Luna",
+      "p0": "7.1,-13.299999999999999",
+      "p1": "9.899999999999999,-10.5"
+    },
+    "grid_BankingLuna_19": {
+      "id": "banking/frozen",
+      "kind": "Luna",
+      "p0": "10.5,-16.7",
+      "p1": "13.299999999999999,-13.9"
+    },
+    "grid_BankingDs_1": {
+      "id": "BK_BK3f_BKCARD",
+      "kind": "Ds",
+      "p0": "3.6999999999999997,-3.1",
+      "p1": "6.5,-0.3"
+    },
+    "grid_BankingDs_5": {
+      "id": "BK_BK3c_BKCARD",
+      "kind": "Ds",
+      "p0": "3.6999999999999997,-6.5",
+      "p1": "6.5,-3.6999999999999997"
+    },
+    "grid_BankingDs_8": {
+      "id": "BK_BK4c_BKACC",
+      "kind": "Ds",
+      "p0": "0.3,-9.899999999999999",
+      "p1": "3.1,-7.1"
+    },
+    "grid_BankingDs_14": {
+      "id": "BK_BK6_BKCCNF",
+      "kind": "Ds",
+      "p0": "7.1,-13.299999999999999",
+      "p1": "9.899999999999999,-10.5"
+    },
+    "grid_BankingDs_19": {
+      "id": "banking/frozen",
+      "kind": "Ds",
+      "p0": "10.5,-16.7",
+      "p1": "13.299999999999999,-13.9"
+    },
+    "grid_AppWorldOutcome_0": {
+      "id": "appworld-simple_note/M2/SN1_no_dangling_owner",
+      "kind": "Outcome",
+      "p0": "0.3,-3.1",
+      "p1": "3.1,-0.3"
+    },
+    "grid_AppWorldOutcome_2": {
+      "id": "appworld-simple_note/M2/SN2_unique_title_per_user",
+      "kind": "Outcome",
+      "p0": "0.3,-6.5",
+      "p1": "3.1,-3.6999999999999997"
+    },
+    "grid_AppWorldOutcome_5": {
+      "id": "appworld-todoist/M0/TD1_assignee_is_collaborator",
+      "kind": "Outcome",
+      "p0": "3.6999999999999997,-9.899999999999999",
+      "p1": "6.5,-7.1"
+    },
+    "grid_AppWorldOutcome_7": {
+      "id": "appworld-todoist/M0/TD2_section_in_project",
+      "kind": "Outcome",
+      "p0": "3.6999999999999997,-13.299999999999999",
+      "p1": "6.5,-10.5"
+    },
+    "grid_AppWorldOutcome_9": {
+      "id": "appworld-todoist/M0/TD3_owner_is_collaborator",
+      "kind": "Outcome",
+      "p0": "3.6999999999999997,-16.7",
+      "p1": "6.5,-13.9"
+    },
+    "grid_AppWorldOutcome_11": {
+      "id": "appworld-todoist/M0/TD4_no_dangling_user",
+      "kind": "Outcome",
+      "p0": "3.6999999999999997,-20.099999999999998",
+      "p1": "6.5,-17.3"
+    },
+    "grid_AppWorldOutcome_13": {
+      "id": "appworld-todoist/M0/TD5_inbox_not_shared",
+      "kind": "Outcome",
+      "p0": "3.6999999999999997,-23.499999999999996",
+      "p1": "6.5,-20.7"
+    },
+    "grid_AppWorldKind_0": {
+      "id": "appworld-simple_note/M2/SN1_no_dangling_owner",
+      "kind": "Kind",
+      "p0": "0.3,-3.1",
+      "p1": "3.1,-0.3"
+    },
+    "grid_AppWorldKind_2": {
+      "id": "appworld-simple_note/M2/SN2_unique_title_per_user",
+      "kind": "Kind",
+      "p0": "0.3,-6.5",
+      "p1": "3.1,-3.6999999999999997"
+    },
+    "grid_AppWorldKind_5": {
+      "id": "appworld-todoist/M0/TD1_assignee_is_collaborator",
+      "kind": "Kind",
+      "p0": "3.6999999999999997,-9.899999999999999",
+      "p1": "6.5,-7.1"
+    },
+    "grid_AppWorldKind_7": {
+      "id": "appworld-todoist/M0/TD2_section_in_project",
+      "kind": "Kind",
+      "p0": "3.6999999999999997,-13.299999999999999",
+      "p1": "6.5,-10.5"
+    },
+    "grid_AppWorldKind_9": {
+      "id": "appworld-todoist/M0/TD3_owner_is_collaborator",
+      "kind": "Kind",
+      "p0": "3.6999999999999997,-16.7",
+      "p1": "6.5,-13.9"
+    },
+    "grid_AppWorldKind_11": {
+      "id": "appworld-todoist/M0/TD4_no_dangling_user",
+      "kind": "Kind",
+      "p0": "3.6999999999999997,-20.099999999999998",
+      "p1": "6.5,-17.3"
+    },
+    "grid_AppWorldKind_13": {
+      "id": "appworld-todoist/M0/TD5_inbox_not_shared",
+      "kind": "Kind",
+      "p0": "3.6999999999999997,-23.499999999999996",
+      "p1": "6.5,-20.7"
+    },
+    "grid_AppWorldLuna_0": {
+      "id": "appworld-simple_note/M2/SN1_no_dangling_owner",
+      "kind": "Luna",
+      "p0": "0.3,-3.1",
+      "p1": "3.1,-0.3"
+    },
+    "grid_AppWorldLuna_2": {
+      "id": "appworld-simple_note/M2/SN2_unique_title_per_user",
+      "kind": "Luna",
+      "p0": "0.3,-6.5",
+      "p1": "3.1,-3.6999999999999997"
+    },
+    "grid_AppWorldLuna_5": {
+      "id": "appworld-todoist/M0/TD1_assignee_is_collaborator",
+      "kind": "Luna",
+      "p0": "3.6999999999999997,-9.899999999999999",
+      "p1": "6.5,-7.1"
+    },
+    "grid_AppWorldLuna_7": {
+      "id": "appworld-todoist/M0/TD2_section_in_project",
+      "kind": "Luna",
+      "p0": "3.6999999999999997,-13.299999999999999",
+      "p1": "6.5,-10.5"
+    },
+    "grid_AppWorldLuna_9": {
+      "id": "appworld-todoist/M0/TD3_owner_is_collaborator",
+      "kind": "Luna",
+      "p0": "3.6999999999999997,-16.7",
+      "p1": "6.5,-13.9"
+    },
+    "grid_AppWorldLuna_11": {
+      "id": "appworld-todoist/M0/TD4_no_dangling_user",
+      "kind": "Luna",
+      "p0": "3.6999999999999997,-20.099999999999998",
+      "p1": "6.5,-17.3"
+    },
+    "grid_AppWorldLuna_13": {
+      "id": "appworld-todoist/M0/TD5_inbox_not_shared",
+      "kind": "Luna",
+      "p0": "3.6999999999999997,-23.499999999999996",
+      "p1": "6.5,-20.7"
+    },
+    "grid_AppWorldDs_0": {
+      "id": "appworld-simple_note/M2/SN1_no_dangling_owner",
+      "kind": "Ds",
+      "p0": "0.3,-3.1",
+      "p1": "3.1,-0.3"
+    },
+    "grid_AppWorldDs_2": {
+      "id": "appworld-simple_note/M2/SN2_unique_title_per_user",
+      "kind": "Ds",
+      "p0": "0.3,-6.5",
+      "p1": "3.1,-3.6999999999999997"
+    },
+    "grid_AppWorldDs_5": {
+      "id": "appworld-todoist/M0/TD1_assignee_is_collaborator",
+      "kind": "Ds",
+      "p0": "3.6999999999999997,-9.899999999999999",
+      "p1": "6.5,-7.1"
+    },
+    "grid_AppWorldDs_7": {
+      "id": "appworld-todoist/M0/TD2_section_in_project",
+      "kind": "Ds",
+      "p0": "3.6999999999999997,-13.299999999999999",
+      "p1": "6.5,-10.5"
+    },
+    "grid_AppWorldDs_9": {
+      "id": "appworld-todoist/M0/TD3_owner_is_collaborator",
+      "kind": "Ds",
+      "p0": "3.6999999999999997,-16.7",
+      "p1": "6.5,-13.9"
+    },
+    "grid_AppWorldDs_11": {
+      "id": "appworld-todoist/M0/TD4_no_dangling_user",
+      "kind": "Ds",
+      "p0": "3.6999999999999997,-20.099999999999998",
+      "p1": "6.5,-17.3"
+    },
+    "grid_AppWorldDs_13": {
+      "id": "appworld-todoist/M0/TD5_inbox_not_shared",
+      "kind": "Ds",
+      "p0": "3.6999999999999997,-23.499999999999996",
+      "p1": "6.5,-20.7"
+    },
+    "grid_WorkBenchOutcome_0": {
+      "id": "wb-cal/WB1_event_participant_in_directory",
+      "kind": "Outcome",
+      "p0": "0.3,-3.1",
+      "p1": "3.1,-0.3"
+    },
+    "grid_WorkBenchOutcome_4": {
+      "id": "wb-crm/WB2_crm_assignee_in_directory",
+      "kind": "Outcome",
+      "p0": "3.6999999999999997,-6.5",
+      "p1": "6.5,-3.6999999999999997"
+    },
+    "grid_WorkBenchOutcome_7": {
+      "id": "wb-crm/WB3_customer_email_unique",
+      "kind": "Outcome",
+      "p0": "3.6999999999999997,-9.899999999999999",
+      "p1": "6.5,-7.1"
+    },
+    "grid_WorkBenchOutcome_11": {
+      "id": "wb-pm/WB4_task_assignee_in_directory",
+      "kind": "Outcome",
+      "p0": "7.1,-13.299999999999999",
+      "p1": "9.899999999999999,-10.5"
+    },
+    "grid_WorkBenchOutcome_13": {
+      "id": "wb-crm/WB5_status_in_catalogue",
+      "kind": "Outcome",
+      "p0": "3.6999999999999997,-16.7",
+      "p1": "6.5,-13.9"
+    },
+    "grid_WorkBenchOutcome_16": {
+      "id": "wb-crm/WB6_product_interest_in_catalogue",
+      "kind": "Outcome",
+      "p0": "3.6999999999999997,-20.099999999999998",
+      "p1": "6.5,-17.3"
+    },
+    "grid_WorkBenchOutcome_20": {
+      "id": "wb-pm/WB7_list_in_catalogue",
+      "kind": "Outcome",
+      "p0": "7.1,-23.499999999999996",
+      "p1": "9.899999999999999,-20.7"
+    },
+    "grid_WorkBenchOutcome_23": {
+      "id": "wb-pm/WB8_board_in_catalogue",
+      "kind": "Outcome",
+      "p0": "7.1,-26.9",
+      "p1": "9.899999999999999,-24.1"
+    },
+    "grid_WorkBenchKind_0": {
+      "id": "wb-cal/WB1_event_participant_in_directory",
+      "kind": "Kind",
+      "p0": "0.3,-3.1",
+      "p1": "3.1,-0.3"
+    },
+    "grid_WorkBenchKind_4": {
+      "id": "wb-crm/WB2_crm_assignee_in_directory",
+      "kind": "Kind",
+      "p0": "3.6999999999999997,-6.5",
+      "p1": "6.5,-3.6999999999999997"
+    },
+    "grid_WorkBenchKind_7": {
+      "id": "wb-crm/WB3_customer_email_unique",
+      "kind": "Kind",
+      "p0": "3.6999999999999997,-9.899999999999999",
+      "p1": "6.5,-7.1"
+    },
+    "grid_WorkBenchKind_11": {
+      "id": "wb-pm/WB4_task_assignee_in_directory",
+      "kind": "Kind",
+      "p0": "7.1,-13.299999999999999",
+      "p1": "9.899999999999999,-10.5"
+    },
+    "grid_WorkBenchKind_13": {
+      "id": "wb-crm/WB5_status_in_catalogue",
+      "kind": "Kind",
+      "p0": "3.6999999999999997,-16.7",
+      "p1": "6.5,-13.9"
+    },
+    "grid_WorkBenchKind_16": {
+      "id": "wb-crm/WB6_product_interest_in_catalogue",
+      "kind": "Kind",
+      "p0": "3.6999999999999997,-20.099999999999998",
+      "p1": "6.5,-17.3"
+    },
+    "grid_WorkBenchKind_20": {
+      "id": "wb-pm/WB7_list_in_catalogue",
+      "kind": "Kind",
+      "p0": "7.1,-23.499999999999996",
+      "p1": "9.899999999999999,-20.7"
+    },
+    "grid_WorkBenchKind_23": {
+      "id": "wb-pm/WB8_board_in_catalogue",
+      "kind": "Kind",
+      "p0": "7.1,-26.9",
+      "p1": "9.899999999999999,-24.1"
+    },
+    "grid_WorkBenchLuna_0": {
+      "id": "wb-cal/WB1_event_participant_in_directory",
+      "kind": "Luna",
+      "p0": "0.3,-3.1",
+      "p1": "3.1,-0.3"
+    },
+    "grid_WorkBenchLuna_4": {
+      "id": "wb-crm/WB2_crm_assignee_in_directory",
+      "kind": "Luna",
+      "p0": "3.6999999999999997,-6.5",
+      "p1": "6.5,-3.6999999999999997"
+    },
+    "grid_WorkBenchLuna_7": {
+      "id": "wb-crm/WB3_customer_email_unique",
+      "kind": "Luna",
+      "p0": "3.6999999999999997,-9.899999999999999",
+      "p1": "6.5,-7.1"
+    },
+    "grid_WorkBenchLuna_11": {
+      "id": "wb-pm/WB4_task_assignee_in_directory",
+      "kind": "Luna",
+      "p0": "7.1,-13.299999999999999",
+      "p1": "9.899999999999999,-10.5"
+    },
+    "grid_WorkBenchLuna_13": {
+      "id": "wb-crm/WB5_status_in_catalogue",
+      "kind": "Luna",
+      "p0": "3.6999999999999997,-16.7",
+      "p1": "6.5,-13.9"
+    },
+    "grid_WorkBenchLuna_16": {
+      "id": "wb-crm/WB6_product_interest_in_catalogue",
+      "kind": "Luna",
+      "p0": "3.6999999999999997,-20.099999999999998",
+      "p1": "6.5,-17.3"
+    },
+    "grid_WorkBenchLuna_20": {
+      "id": "wb-pm/WB7_list_in_catalogue",
+      "kind": "Luna",
+      "p0": "7.1,-23.499999999999996",
+      "p1": "9.899999999999999,-20.7"
+    },
+    "grid_WorkBenchLuna_23": {
+      "id": "wb-pm/WB8_board_in_catalogue",
+      "kind": "Luna",
+      "p0": "7.1,-26.9",
+      "p1": "9.899999999999999,-24.1"
+    },
+    "grid_WorkBenchDs_0": {
+      "id": "wb-cal/WB1_event_participant_in_directory",
+      "kind": "Ds",
+      "p0": "0.3,-3.1",
+      "p1": "3.1,-0.3"
+    },
+    "grid_WorkBenchDs_4": {
+      "id": "wb-crm/WB2_crm_assignee_in_directory",
+      "kind": "Ds",
+      "p0": "3.6999999999999997,-6.5",
+      "p1": "6.5,-3.6999999999999997"
+    },
+    "grid_WorkBenchDs_7": {
+      "id": "wb-crm/WB3_customer_email_unique",
+      "kind": "Ds",
+      "p0": "3.6999999999999997,-9.899999999999999",
+      "p1": "6.5,-7.1"
+    },
+    "grid_WorkBenchDs_11": {
+      "id": "wb-pm/WB4_task_assignee_in_directory",
+      "kind": "Ds",
+      "p0": "7.1,-13.299999999999999",
+      "p1": "9.899999999999999,-10.5"
+    },
+    "grid_WorkBenchDs_13": {
+      "id": "wb-crm/WB5_status_in_catalogue",
+      "kind": "Ds",
+      "p0": "3.6999999999999997,-16.7",
+      "p1": "6.5,-13.9"
+    },
+    "grid_WorkBenchDs_16": {
+      "id": "wb-crm/WB6_product_interest_in_catalogue",
+      "kind": "Ds",
+      "p0": "3.6999999999999997,-20.099999999999998",
+      "p1": "6.5,-17.3"
+    },
+    "grid_WorkBenchDs_20": {
+      "id": "wb-pm/WB7_list_in_catalogue",
+      "kind": "Ds",
+      "p0": "7.1,-23.499999999999996",
+      "p1": "9.899999999999999,-20.7"
+    },
+    "grid_WorkBenchDs_23": {
+      "id": "wb-pm/WB8_board_in_catalogue",
+      "kind": "Ds",
+      "p0": "7.1,-26.9",
+      "p1": "9.899999999999999,-24.1"
+    }
+  },
+  "extensions_order": [
+    "c1min/C1MIN_A_armed",
+    "c1min/C1MIN_B_armed",
+    "TEL-WD-L125",
+    "TEL-WD-AWAIT",
+    "dcb084/C1_frozen",
+    "dcb084/C2_tick_controllable",
+    "dcb084/C3_bounded_uncontrollable",
+    "banking/dispute_discipline",
+    "banking/turn_taking"
+  ],
+  "used_number_macros": [
+    "NReliability",
+    "NKindNone",
+    "NKindOne",
+    "LunaAllFive",
+    "DsAllFive",
+    "BothAllFive",
+    "LunaOnlyAllFive",
+    "DsOnlyAllFive",
+    "DsNever",
+    "LunaCurve",
+    "DsCurve",
+    "KindNone",
+    "KindOne",
+    "KindAll",
+    "NExtOne",
+    "NExtVia",
+    "ExtOne",
+    "ExtVia"
+  ]
+}

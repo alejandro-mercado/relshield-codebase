@@ -1,0 +1,16 @@
+{\small\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}lrrrrr@{}}
+\caption{State-preserving calls removed: median (maximum) over certified instances, using the definitions above.}\label{tab:costs-ablated}\\
+\toprule
+Domain & \shortstack{Total time\\(s)} & \shortstack{Finite, excl.\\symbolic (s)} & \shortstack{Finite\\states} & \shortstack{Guard size\\(nodes)} & \shortstack{Check time\\(ms)} \\
+\midrule
+Telecom & 1,793 (2,056) & 107.3 (197.0) & 3,072 (3,456) & 549 (909) & 0.39 (0.61) \\
+Airline & 283 (2,073) & 22.2 (272.2) & 96 (3,744) & 933 (1,138) & 0.33 (3.2)$^\dagger$ \\
+Banking & 1,260 (1,832) & 8.7 (30.7) & 16 (900) & -- & 0.10 (0.10) \\
+AppWorld & 193 (1,048) & 164.5 (219.3) & 435 (435) & 1,476 (4,060) & 0.19 (0.51) \\
+WorkBench & 75 (299) & -- & -- & 857 (2,306) & 0.79 (6.2) \\
+Extensions & 1,264 (1,811) & 4.5 (6.8) & 259 (279) & 773 (823) & 0.20 (0.34) \\
+\midrule
+All & 242 (2,073) & 22.2 (272.2) & 269 (3,744) & 857 (4,060) & 0.34 (6.2)$^\dagger$ \\
+\bottomrule
+\end{longtable}}

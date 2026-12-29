@@ -1,0 +1,10 @@
+-r requirements.txt
+addict==2.4.0
+deepdiff==9.1.0
+docstring-parser==0.18.0
+loguru==0.7.3
+pandas==2.2.3
+pydantic==2.13.5
+python-dotenv==1.2.3
+PyYAML==6.0.3
+toml==0.10.2

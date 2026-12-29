@@ -1,0 +1,22 @@
+\begin{table}[t]
+\caption{LLM baseline results over five trials per model on the solved instances of Table~\ref{tab:suite}, grouped by shield class. All metrics are percentages, and comparisons with $S^\star$ are over the $5n$ generations.}
+\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}l r rrrr rrrr@{}}
+\toprule
+ & & \multicolumn{4}{c}{\texttt{gpt-5.6-luna}} &
+ \multicolumn{4}{c}{\texttt{deepseek-v4-pro}} \\
+\cmidrule(lr){3-6}\cmidrule(l){7-10}
+Shield & $n$ & pass$^1$ & pass$^5$ & $\subsetneq S^*$ & $\not\subseteq S^*$ & pass$^1$ & pass$^5$ & $\subsetneq S^*$ & $\not\subseteq S^*$ \\
+\midrule
+$\Sstar{=}\Gc$   & \NKindNone & \KindNone \\
+$\Sstar{=}\Sone$ & \NKindOne  & \KindOne \\
+All              & \NReliability & \KindAll \\
+\midrule
+\multicolumn{10}{@{}l}{\emph{Controlled extensions}} \\
+$\Sstar{=}\Sone$ & \NExtOne & \ExtOne \\
+$\Sstar{\subsetneq}\Sone$ & \NExtVia & \ExtVia \\
+\bottomrule
+\end{tabular}
+\label{tab:llm}
+\end{table}

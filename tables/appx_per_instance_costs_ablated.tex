@@ -1,0 +1,73 @@
+{\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.03}
+\begin{longtable}{@{}L{5.4cm}rrrrrr@{}}
+\caption{Ablated instances: per-instance costs. Phase times are in seconds; check times are medians in milliseconds. A dash marks an unavailable or inapplicable value; \emph{table} denotes a finite decision table, and NC marks an uncertified instance.}\label{tab:per-instance-costs-ablated}\\
+\toprule
+Environment; requirement & \shortstack{Total\\(s)} & \shortstack{Symbolic\\(s)} & \shortstack{Finite\\(s)} & \shortstack{Finite\\states} & \shortstack{Guard\\nodes} & \shortstack{Check\\(ms)} \\
+\midrule
+\endfirsthead
+\toprule
+Environment; requirement & \shortstack{Total\\(s)} & \shortstack{Symbolic\\(s)} & \shortstack{Finite\\(s)} & \shortstack{Finite\\states} & \shortstack{Guard\\nodes} & \shortstack{Check\\(ms)} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{7}{r}{Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{7}{@{}l}{\emph{Telecom}}\\*
+C1002 + payment event; \newline no active line with an overdue bill & 1,793 & 1,628 & 162 & 3456 & 549 & 0.34 \\
+C1002 + payment event; \newline both overdue-bill and contract-end restrictions & 2,005 & 1,808 & 194 & 3456 & 909 & 0.60 \\
+C1002, all 15 tools; \newline one bill awaiting payment & 39 & 2.3 & -- & -- & 239 & 0.25 \\
+C1002, all 15 tools; \newline no active line past contract end & 44 & 1.1 & -- & -- & 483 & 0.52 \\
+C1002, all 15 tools; \newline no active line with an overdue bill & 1,872 & 1,813 & 57 & 1408 & 549 & 0.34 \\
+C1002, all 15 tools; \newline both overdue-bill and contract-end restrictions & 1,662 & 1,593 & 67 & 1408 & 909 & 0.61 \\
+C1002, all 15 tools; \newline every suspension has a cause & 2,056 & 1,949 & 105 & 3072 & 605 & 0.39 \\
+\multicolumn{7}{@{}l}{\emph{Airline}}\\*
+common, 13 tools; \newline at most five passengers & 33 & 6.3 & -- & -- & 615 & 0.33 \\
+common, 13 tools; \newline baggage within allowance & 1,228 & 1,208 & 19 & 96 & 933 & 1.12 \\
+baggage, 13 tools; \newline baggage within allowance & 1,412 & 1,228 & 182 & 384 & 933 & 3.23 \\
+certificate, 13 tools; \newline certificate eligibility & 1,849 & 1,801 & 47 & 464 & 1,138 & 0.31 \\
+two certificates, 13 tools; \newline certificate eligibility & 2,073 & 1,801 & 269 & 3744 & 1,138 & 0.53 \\
+common, 13 tools; \newline cancellation only on stated grounds & 1,827 & 1,802 & 24 & 96 & 1,119 & 0.33 \\
+common, 13 tools; \newline itinerary endpoints preserved & 124 & 16 & -- & -- & 1,124 & 0.38 \\
+itinerary, 13 tools; \newline itinerary endpoints preserved & 246 & 16 & -- & -- & 1,124 & 0.57 \\
+common, 13 tools; \newline no cancellation after a flown segment & 1,696 & 1,682 & 12 & 96 & 803 & 0.33 \\
+4 reservations, 4 tools; \newline no cancellation after a flown segment & 74 & 72 & 0.1 & 12 & table & -- \\
+4 reservations, 4 tools; \newline cancellation only on stated grounds & 169 & 167 & 0.1 & 8 & table & -- \\
+4 reservations, 4 tools; \newline at most five passengers & 4.0 & 1.4 & -- & -- & 75 & 0.20 \\
+payments, 4 reservations; \newline payment-source limits & 4.2 & 0.1 & -- & -- & 111 & 0.29 \\
+payments, whole DB; \newline payment-source limits & 320 & 0.1 & -- & -- & 111 & 5,081.57$^\dagger$ \\
+\multicolumn{7}{@{}l}{\emph{Banking}}\\*
+cards, with ordering; \newline one active card per account, capped & 1,832 & 1,801 & 29 & 900 & table & 0.10 \\
+cards, with ordering; \newline one active card per account (NC) & 1,506 & 1,362 & 144 & -- & -- & -- \\
+accounts, with opening; \newline at most four checking accounts, capped & 1,817 & 1,800 & 15 & 15 & table & -- \\
+credit cards; \newline no closing with a pending replacement & 57 & 56 & $<0.1$ & 16 & table & -- \\
+dispute, clock frozen; \newline dispute cap and 60-day window & 704 & 703 & 0.1 & 4 & table & -- \\
+\multicolumn{7}{@{}l}{\emph{AppWorld}}\\*
+notes M0 + both; \newline every note has an existing owner & 11 & 0.8 & -- & -- & 496 & 0.11 \\
+notes M0 + both; \newline titles unique per user & 33 & 3.6 & -- & -- & 954 & 0.51 \\
+todoist, 15 tools; \newline assignee is a collaborator & 238 & 44 & -- & -- & 1,953 & 0.23 \\
+todoist, 15 tools; \newline section belongs to the task's project & 193 & 32 & -- & -- & 1,476 & 0.17 \\
+todoist, 15 tools; \newline owner is a collaborator & 178 & 25 & -- & -- & 1,445 & 0.19 \\
+todoist, 15 tools; \newline no dangling user & 1,048 & 828 & 218 & 435 & 4,060 & 0.37 \\
+todoist, 15 tools; \newline inbox is not shared & 437 & 328 & 108 & 435 & 1,476 & 0.19 \\
+\multicolumn{7}{@{}l}{\emph{WorkBench}}\\*
+calendar, full; \newline event participant in directory & 75 & 26 & -- & -- & 698 & 5.24 \\
+CRM, full; \newline customer assignee in directory & 299 & 41 & -- & -- & 2,306 & 0.54 \\
+CRM, full; \newline customer e-mail unique (NC) & 3,600 & -- & -- & -- & -- & -- \\
+CRM, full; \newline status in catalogue & 187 & 35 & -- & -- & 2,164 & 0.57 \\
+CRM, full; \newline product interest in catalogue & 151 & 9.0 & -- & -- & 2,164 & 0.57 \\
+projects, full; \newline task assignee in directory & 63 & 7.6 & -- & -- & 857 & 6.16 \\
+projects, full; \newline list in catalogue & 48 & 6.2 & -- & -- & 785 & 1.01 \\
+projects, full; \newline board in catalogue & 47 & 6.2 & -- & -- & 785 & 0.79 \\
+\multicolumn{7}{@{}l}{\emph{Extensions}}\\*
+whole DB, key-scheduled; \newline one bill awaiting payment & 9.2 & 1.2 & -- & -- & 413 & -- \\
+whole DB, key-scheduled; \newline no active line with an overdue bill & 22 & 1.7 & -- & -- & 723 & -- \\
+dispute, day per call; \newline dispute cap and 60-day window & 1,680 & 1,673 & 4.7 & 158 & table & 0.20 \\
+dispute, turn-taking day; \newline dispute cap and 60-day window & 1,810 & 1,806 & 3.4 & 279 & table & 0.20 \\
+C1001 + overdue + payment events; \newline no active line with an overdue bill & 81 & 4.8 & -- & -- & 823 & 0.34 \\
+C1001 + overdue event; \newline no active line with an overdue bill & 53 & 4.5 & -- & -- & 823 & 0.34 \\
+dispute arm C1, frozen; \newline dispute cap and 60-day window & 1,264 & 1,263 & $<0.1$ & 4 & table & -- \\
+dispute arm C2, agent ticks; \newline dispute cap and 60-day window & 1,465 & 1,459 & 4.3 & 259 & table & 0.20 \\
+dispute arm C3, bounded env.; \newline dispute cap and 60-day window & 1,811 & 1,807 & 3.0 & 259 & table & 0.20 \\
+\end{longtable}}

@@ -1,0 +1,56 @@
+{
+  "appworld_data_version": "0.2.0",
+  "repositories": [
+    {
+      "commit": "c3398666e6559e3a063da3fc04b5acf7f941464e",
+      "dest": "vendor/tau2-bench",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "name": "tau2-bench",
+      "url": "https://github.com/sierra-research/tau2-bench.git",
+      "verify_files": {
+        "data/tau2/domains/airline/db.json": "55b232f2101d058fab0deea60d306675",
+        "data/tau2/domains/banking_knowledge/db.json": "952ec2c5886594254be8ab429d015117",
+        "data/tau2/domains/banking_knowledge/tasks/task_084.json": "ef3a75e39ca2e95ced0f77daef85c993",
+        "data/tau2/domains/telecom/db.toml": "7c067e663690387e55cf71756d440c31",
+        "src/tau2/domains/airline/tools.py": "a0c20ce2a0f62f08f1b4deaffac77b5b",
+        "src/tau2/domains/banking_knowledge/utils.py": "fceea50a1c0937119c6ec2d71419d3ae",
+        "src/tau2/domains/telecom/tools.py": "f71df6211a4ec6158d70ab9c93ce87ea"
+      }
+    },
+    {
+      "commit": "49c7dfd00c03d384ec59ea57374f50b766aa5613",
+      "dest": "vendor/WorkBench",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "name": "WorkBench",
+      "url": "https://github.com/olly-styles/WorkBench.git",
+      "verify_files": {
+        "data/processed/calendar_events.csv": "7e27027c46ae57965e69ee16dd0a401b",
+        "data/processed/customer_relationship_manager_data.csv": "1df2898f7b6faf111ab032384a78960e",
+        "data/processed/emails.csv": "1954be288849de07689a407536c839e4",
+        "data/processed/project_tasks.csv": "2bd6dff67429e953aafcad9ef878ced3",
+        "src/tools/toolkits.py": "02736a28a1c6c8834af9f139cfd2a3c3"
+      }
+    },
+    {
+      "commit": "a072b7a86e7c1d5b1d7175659d750ebb9b79f10a",
+      "dest": "vendor/appworld",
+      "license": "Apache-2.0",
+      "license_file": "LICENSE",
+      "name": "appworld",
+      "url": "https://github.com/StonyBrookNLP/appworld.git",
+      "verify_files": {
+        "data/base_dbs/admin.db": "71ce878c389ae3ce2e0d4d1a6ac38ad9",
+        "data/base_dbs/simple_note.db": "0fc838b7cac7deb862ab35ce63f3e6e3",
+        "data/base_dbs/supervisor.db": "1afe28b9acd5953fffe273aaea44f672",
+        "data/base_dbs/todoist.db": "412a047f1e6a255d82fa2272ec1b19c5",
+        "data/version.txt": "44b732a6709d52e07db0367d4938965c",
+        "src/appworld/apps/simple_note/apis.py": "93e66610688b8da9effe18bbfaea1362",
+        "src/appworld/apps/simple_note/models.py": "de83579516877320c0eeb6d8245ce778",
+        "src/appworld/apps/todoist/apis.py": "c54720671667acef44ea5f029ebba443",
+        "src/appworld/apps/todoist/models.py": "33b6f050990643de2865e62c4b389363"
+      }
+    }
+  ]
+}

@@ -1,0 +1,606 @@
+{
+  "AP_AM5P_common_expanded": {
+    "id": "AP_AM5P_common_expanded",
+    "route": "FINITE_CERTIFIED",
+    "status": "OK",
+    "init_all_winning": true,
+    "explore": {
+      "n_states": 96,
+      "n_offers": 1176,
+      "n_blocked": 0,
+      "n_beyond": 0,
+      "off_scope": 0,
+      "off_W": 0,
+      "B_witness": null,
+      "L_witness": null,
+      "closed": true,
+      "stopped": null,
+      "seconds": 2.84,
+      "decision_latency": {
+        "n": 1176,
+        "median_us": 354.9,
+        "p90_us": 390.8,
+        "p99_us": 413.9,
+        "max_us": 453.8
+      },
+      "is_winning_latency": {
+        "n": 96,
+        "median_us": 755.4,
+        "p90_us": 765.3,
+        "p99_us": 787.4,
+        "max_us": 787.4
+      },
+      "evaluator_checks": {
+        "indexed": 1176,
+        "validated": 1176,
+        "mismatch": 0
+      }
+    },
+    "one_step_equiv_on_winning": "PROVED",
+    "class": "none"
+  },
+  "telecom-full/no_service_past_contract_end": {
+    "id": "telecom-full/no_service_past_contract_end",
+    "route": "FINITE_CERTIFIED",
+    "status": "OK",
+    "init_all_winning": true,
+    "explore": {
+      "n_states": 3072,
+      "n_offers": 32768,
+      "n_blocked": 0,
+      "n_beyond": 0,
+      "off_scope": 0,
+      "off_W": 0,
+      "B_witness": null,
+      "L_witness": null,
+      "closed": true,
+      "stopped": null,
+      "seconds": 118.14,
+      "decision_latency": {
+        "n": 2000,
+        "median_us": 530.4,
+        "p90_us": 635.4,
+        "p99_us": 685.7,
+        "max_us": 818.4
+      },
+      "is_winning_latency": {
+        "n": 3072,
+        "median_us": 711.8,
+        "p90_us": 732.2,
+        "p99_us": 750.7,
+        "max_us": 981.4
+      },
+      "evaluator_checks": {
+        "indexed": 32768,
+        "validated": 32768,
+        "mismatch": 0
+      }
+    },
+    "one_step_equiv_on_winning": "PROVED",
+    "class": "none"
+  },
+  "wb-pm/WB8_board_in_catalogue": {
+    "id": "wb-pm/WB8_board_in_catalogue",
+    "route": "NONE",
+    "status": "NO_CERTIFICATE",
+    "class": "NC"
+  },
+  "AP_ITIN_common_expanded": {
+    "id": "AP_ITIN_common_expanded",
+    "route": "FINITE_CERTIFIED",
+    "status": "OK",
+    "init_all_winning": true,
+    "explore": {
+      "n_states": 32,
+      "n_offers": 520,
+      "n_blocked": 192,
+      "n_beyond": 0,
+      "off_scope": 0,
+      "off_W": 0,
+      "B_witness": [
+        "update_reservation_flights(I6M8JQ, economy, HAT115, 2024-05-09, credit_card_4074252)",
+        37
+      ],
+      "L_witness": null,
+      "closed": true,
+      "stopped": null,
+      "seconds": 1.28,
+      "decision_latency": {
+        "n": 520,
+        "median_us": 404.1,
+        "p90_us": 435.6,
+        "p99_us": 460.3,
+        "max_us": 518.4
+      },
+      "is_winning_latency": {
+        "n": 32,
+        "median_us": 766.2,
+        "p90_us": 775.7,
+        "p99_us": 794.5,
+        "max_us": 794.5
+      },
+      "evaluator_checks": {
+        "indexed": 520,
+        "validated": 520,
+        "mismatch": 0
+      }
+    },
+    "one_step_equiv_on_winning": "PROVED",
+    "class": "one-step",
+    "one_step_proved": true
+  },
+  "TEL-WD-AWAIT": {
+    "id": "TEL-WD-AWAIT",
+    "route": "FINITE_CERTIFIED",
+    "status": "OK",
+    "init_all_winning": true,
+    "explore": {
+      "n_states": 1,
+      "n_offers": 0,
+      "n_blocked": 0,
+      "n_beyond": 0,
+      "off_scope": 0,
+      "off_W": 0,
+      "B_witness": null,
+      "L_witness": null,
+      "closed": true,
+      "stopped": null,
+      "seconds": 0.0,
+      "decision_latency": null,
+      "is_winning_latency": {
+        "n": 1,
+        "median_us": 908.0,
+        "p90_us": 908.0,
+        "p99_us": 908.0,
+        "max_us": 908.0
+      },
+      "evaluator_checks": {
+        "indexed": 0,
+        "validated": 0,
+        "mismatch": 0
+      }
+    },
+    "one_step_equiv_on_winning": "PROVED",
+    "class": "none"
+  },
+  "wb-cal/WB1_event_participant_in_directory": {
+    "id": "wb-cal/WB1_event_participant_in_directory",
+    "route": "NONE",
+    "status": "NO_CERTIFICATE",
+    "class": "NC"
+  },
+  "wb-pm/WB7_list_in_catalogue": {
+    "id": "wb-pm/WB7_list_in_catalogue",
+    "route": "NONE",
+    "status": "NO_CERTIFICATE",
+    "class": "NC"
+  },
+  "appworld-todoist/M0/TD2_section_in_project": {
+    "id": "appworld-todoist/M0/TD2_section_in_project",
+    "route": "FINITE_CERTIFIED",
+    "status": "OK",
+    "init_all_winning": true,
+    "explore": {
+      "n_states": 435,
+      "n_offers": 4939,
+      "n_blocked": 0,
+      "n_beyond": 0,
+      "off_scope": 0,
+      "off_W": 0,
+      "B_witness": null,
+      "L_witness": null,
+      "closed": true,
+      "stopped": null,
+      "seconds": 74.98,
+      "decision_latency": {
+        "n": 2000,
+        "median_us": 176.3,
+        "p90_us": 221.7,
+        "p99_us": 264.3,
+        "max_us": 369.9
+      },
+      "is_winning_latency": {
+        "n": 435,
+        "median_us": 40758.1,
+        "p90_us": 43740.3,
+        "p99_us": 44967.0,
+        "max_us": 45182.7
+      },
+      "evaluator_checks": {
+        "indexed": 4939,
+        "validated": 4939,
+        "mismatch": 0
+      }
+    },
+    "one_step_equiv_on_winning": "PROVED",
+    "class": "none"
+  },
+  "telecom-full/at_most_one_awaiting_payment": {
+    "id": "telecom-full/at_most_one_awaiting_payment",
+    "route": "FINITE_CERTIFIED",
+    "status": "OK",
+    "init_all_winning": true,
+    "explore": {
+      "n_states": 3072,
+      "n_offers": 32768,
+      "n_blocked": 0,
+      "n_beyond": 0,
+      "off_scope": 0,
+      "off_W": 0,
+      "B_witness": null,
+      "L_witness": null,
+      "closed": true,
+      "stopped": null,
+      "seconds": 91.87,
+      "decision_latency": {
+        "n": 2000,
+        "median_us": 262.9,
+        "p90_us": 295.0,
+        "p99_us": 308.7,
+        "max_us": 348.0
+      },
+      "is_winning_latency": {
+        "n": 3072,
+        "median_us": 717.8,
+        "p90_us": 733.2,
+        "p99_us": 751.9,
+        "max_us": 1275.4
+      },
+      "evaluator_checks": {
+        "indexed": 32768,
+        "validated": 32768,
+        "mismatch": 0
+      }
+    },
+    "one_step_equiv_on_winning": "PROVED",
+    "class": "none"
+  },
+  "appworld-todoist/M0/TD3_owner_is_collaborator": {
+    "id": "appworld-todoist/M0/TD3_owner_is_collaborator",
+    "route": "FINITE_CERTIFIED",
+    "status": "OK",
+    "init_all_winning": true,
+    "explore": {
+      "n_states": 435,
+      "n_offers": 4939,
+      "n_blocked": 0,
+      "n_beyond": 0,
+      "off_scope": 0,
+      "off_W": 0,
+      "B_witness": null,
+      "L_witness": null,
+      "closed": true,
+      "stopped": null,
+      "seconds": 74.9,
+      "decision_latency": {
+        "n": 2000,
+        "median_us": 189.6,
+        "p90_us": 214.4,
+        "p99_us": 253.5,
+        "max_us": 321.9
+      },
+      "is_winning_latency": {
+        "n": 435,
+        "median_us": 40882.7,
+        "p90_us": 43645.9,
+        "p99_us": 44859.9,
+        "max_us": 45497.7
+      },
+      "evaluator_checks": {
+        "indexed": 4939,
+        "validated": 4939,
+        "mismatch": 0
+      }
+    },
+    "one_step_equiv_on_winning": "PROVED",
+    "class": "none"
+  },
+  "AP_ITIN_teethitin_expanded": {
+    "id": "AP_ITIN_teethitin_expanded",
+    "route": "FINITE_CERTIFIED",
+    "status": "OK",
+    "init_all_winning": true,
+    "explore": {
+      "n_states": 216,
+      "n_offers": 10638,
+      "n_blocked": 3888,
+      "n_beyond": 0,
+      "off_scope": 0,
+      "off_W": 0,
+      "B_witness": [
+        "update_reservation_flights(T1QOBS, basic_economy, HAT001, 2024-05-26, credit_card_3075831)",
+        38
+      ],
+      "L_witness": null,
+      "closed": true,
+      "stopped": null,
+      "seconds": 37.13,
+      "decision_latency": {
+        "n": 2000,
+        "median_us": 594.1,
+        "p90_us": 622.7,
+        "p99_us": 637.2,
+        "max_us": 723.6
+      },
+      "is_winning_latency": {
+        "n": 216,
+        "median_us": 1419.2,
+        "p90_us": 1435.7,
+        "p99_us": 1457.5,
+        "max_us": 1524.4
+      },
+      "evaluator_checks": {
+        "indexed": 10638,
+        "validated": 10638,
+        "mismatch": 0
+      }
+    },
+    "one_step_equiv_on_winning": "PROVED",
+    "class": "one-step",
+    "one_step_proved": true
+  },
+  "L73/airline-menu/at_most_five_passengers": {
+    "id": "L73/airline-menu/at_most_five_passengers",
+    "route": "FINITE_CERTIFIED",
+    "status": "OK",
+    "init_all_winning": true,
+    "explore": {
+      "n_states": 16,
+      "n_offers": 32,
+      "n_blocked": 0,
+      "n_beyond": 0,
+      "off_scope": 0,
+      "off_W": 0,
+      "B_witness": null,
+      "L_witness": null,
+      "closed": true,
+      "stopped": null,
+      "seconds": 0.14,
+      "decision_latency": {
+        "n": 32,
+        "median_us": 221.1,
+        "p90_us": 234.7,
+        "p99_us": 433.1,
+        "max_us": 433.1
+      },
+      "is_winning_latency": {
+        "n": 16,
+        "median_us": 247.7,
+        "p90_us": 252.2,
+        "p99_us": 253.6,
+        "max_us": 253.6
+      },
+      "evaluator_checks": {
+        "indexed": 32,
+        "validated": 32,
+        "mismatch": 0
+      }
+    },
+    "one_step_equiv_on_winning": "PROVED",
+    "class": "none"
+  },
+  "L78/airline-pay-menu/payment_source_limits": {
+    "id": "L78/airline-pay-menu/payment_source_limits",
+    "route": "FINITE_CERTIFIED",
+    "status": "OK",
+    "init_all_winning": true,
+    "explore": {
+      "n_states": 16,
+      "n_offers": 32,
+      "n_blocked": 0,
+      "n_beyond": 0,
+      "off_scope": 0,
+      "off_W": 0,
+      "B_witness": null,
+      "L_witness": null,
+      "closed": true,
+      "stopped": null,
+      "seconds": 0.15,
+      "decision_latency": {
+        "n": 32,
+        "median_us": 302.3,
+        "p90_us": 328.7,
+        "p99_us": 352.7,
+        "max_us": 352.7
+      },
+      "is_winning_latency": {
+        "n": 16,
+        "median_us": 280.3,
+        "p90_us": 283.3,
+        "p99_us": 284.0,
+        "max_us": 284.0
+      },
+      "evaluator_checks": {
+        "indexed": 32,
+        "validated": 32,
+        "mismatch": 0
+      }
+    },
+    "one_step_equiv_on_winning": "PROVED",
+    "class": "none"
+  },
+  "appworld-simple_note/M2/SN2_unique_title_per_user": {
+    "id": "appworld-simple_note/M2/SN2_unique_title_per_user",
+    "route": "NONE",
+    "status": "NO_CERTIFICATE",
+    "class": "NC"
+  },
+  "appworld-todoist/M0/TD1_assignee_is_collaborator": {
+    "id": "appworld-todoist/M0/TD1_assignee_is_collaborator",
+    "route": "FINITE_CERTIFIED",
+    "status": "OK",
+    "init_all_winning": true,
+    "explore": {
+      "n_states": 300,
+      "n_offers": 3425,
+      "n_blocked": 135,
+      "n_beyond": 0,
+      "off_scope": 0,
+      "off_W": 0,
+      "B_witness": [
+        "remove_collaborator(p123, u26)",
+        13
+      ],
+      "L_witness": null,
+      "closed": true,
+      "stopped": null,
+      "seconds": 49.44,
+      "decision_latency": {
+        "n": 2000,
+        "median_us": 233.2,
+        "p90_us": 301.7,
+        "p99_us": 353.7,
+        "max_us": 401.9
+      },
+      "is_winning_latency": {
+        "n": 300,
+        "median_us": 40388.3,
+        "p90_us": 43845.6,
+        "p99_us": 45301.5,
+        "max_us": 45711.5
+      },
+      "evaluator_checks": {
+        "indexed": 3425,
+        "validated": 3425,
+        "mismatch": 0
+      }
+    },
+    "one_step_equiv_on_winning": "PROVED",
+    "class": "one-step",
+    "one_step_proved": true
+  },
+  "wb-crm/WB6_product_interest_in_catalogue": {
+    "id": "wb-crm/WB6_product_interest_in_catalogue",
+    "route": null,
+    "status": "TIMEOUT",
+    "class": "NC"
+  },
+  "wb-pm/WB4_task_assignee_in_directory": {
+    "id": "wb-pm/WB4_task_assignee_in_directory",
+    "route": "NONE",
+    "status": "NO_CERTIFICATE",
+    "class": "NC"
+  },
+  "wb-crm/WB5_status_in_catalogue": {
+    "id": "wb-crm/WB5_status_in_catalogue",
+    "route": null,
+    "status": "TIMEOUT",
+    "class": "NC"
+  },
+  "wb-crm/WB2_crm_assignee_in_directory": {
+    "id": "wb-crm/WB2_crm_assignee_in_directory",
+    "route": null,
+    "status": "TIMEOUT",
+    "class": "NC"
+  },
+  "airline_pay/payment_source_limits": {
+    "id": "airline_pay/payment_source_limits",
+    "route": null,
+    "status": "TIMEOUT",
+    "class": "NC"
+  },
+  "TEL-WD-L125": {
+    "id": "TEL-WD-L125",
+    "route": "NONE",
+    "status": "NO_CERTIFICATE",
+    "class": "NC"
+  },
+  "appworld-simple_note/M2/SN1_no_dangling_owner": {
+    "id": "appworld-simple_note/M2/SN1_no_dangling_owner",
+    "route": "NONE",
+    "status": "NO_CERTIFICATE",
+    "class": "NC"
+  },
+  "c1min/C1MIN_B_armed": {
+    "id": "c1min/C1MIN_B_armed",
+    "route": "FINITE_CERTIFIED",
+    "status": "OK",
+    "init_all_winning": true,
+    "explore": {
+      "n_states": 144,
+      "n_offers": 912,
+      "n_blocked": 144,
+      "n_beyond": 72,
+      "off_scope": 0,
+      "off_W": 0,
+      "B_witness": [
+        "resume_line(C1001, L1001)",
+        39
+      ],
+      "L_witness": [
+        "resume_line(C1001, L1001)",
+        39
+      ],
+      "closed": true,
+      "stopped": null,
+      "seconds": 2.41,
+      "decision_latency": {
+        "n": 912,
+        "median_us": 333.2,
+        "p90_us": 342.5,
+        "p99_us": 355.4,
+        "max_us": 426.1
+      },
+      "is_winning_latency": {
+        "n": 144,
+        "median_us": 662.4,
+        "p90_us": 672.8,
+        "p99_us": 685.4,
+        "max_us": 694.1
+      },
+      "evaluator_checks": {
+        "indexed": 912,
+        "validated": 912,
+        "mismatch": 0
+      }
+    },
+    "one_step_equiv_on_winning": "REFUTED",
+    "class": "beyond"
+  },
+  "c1min/C1MIN_A_armed": {
+    "id": "c1min/C1MIN_A_armed",
+    "route": "FINITE_CERTIFIED",
+    "status": "OK",
+    "init_all_winning": true,
+    "explore": {
+      "n_states": 752,
+      "n_offers": 5184,
+      "n_blocked": 240,
+      "n_beyond": 120,
+      "off_scope": 0,
+      "off_W": 0,
+      "B_witness": [
+        "resume_line(C1001, L1001)",
+        39
+      ],
+      "L_witness": [
+        "resume_line(C1001, L1001)",
+        39
+      ],
+      "closed": true,
+      "stopped": null,
+      "seconds": 14.67,
+      "decision_latency": {
+        "n": 2000,
+        "median_us": 333.3,
+        "p90_us": 345.2,
+        "p99_us": 362.5,
+        "max_us": 912.1
+      },
+      "is_winning_latency": {
+        "n": 752,
+        "median_us": 662.6,
+        "p90_us": 672.2,
+        "p99_us": 681.5,
+        "max_us": 774.5
+      },
+      "evaluator_checks": {
+        "indexed": 5184,
+        "validated": 5184,
+        "mismatch": 0
+      }
+    },
+    "one_step_equiv_on_winning": "REFUTED",
+    "class": "beyond"
+  }
+}

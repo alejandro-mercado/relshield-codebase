@@ -1,0 +1,425 @@
+[
+  {
+    "config_id": "AP_BAGS_common_expanded",
+    "sha256": "5f8a5da865b4c50add472e3d3396489b940a400929a24315310082f3c9d9276d",
+    "bytes": 11335,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/00.txt.gz"
+  },
+  {
+    "config_id": "AP_BAGS_teethbag_expanded",
+    "sha256": "0b9c51a03c9fe412734059dbc5c176eea887a2b32fb70b099672a976d85c5ff8",
+    "bytes": 11347,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/01.txt.gz"
+  },
+  {
+    "config_id": "AP_CERT_commoncert_expanded",
+    "sha256": "7173f12d9fc2ef4cadefcb916d5a57afe019f26b9f25dbda8235ade77ac4e1c2",
+    "bytes": 11300,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/02.txt.gz"
+  },
+  {
+    "config_id": "AP_CERT_teethcert_expanded",
+    "sha256": "42c07dba764ca608b69853f8d3b078d0b439bbd55b038d238fce20426cfddfa7",
+    "bytes": 11320,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/03.txt.gz"
+  },
+  {
+    "config_id": "AP_CGRD_common_expanded",
+    "sha256": "b7fc813579c64914170dce53bbf4287dbb969bd886708ba4b3d18fced75a6ecf",
+    "bytes": 12393,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/04.txt.gz"
+  },
+  {
+    "config_id": "AP_ITIN_common_expanded",
+    "sha256": "822851e21c2b5a6f942fc25f9f3f31762773482331a536002a55e2872bedbf25",
+    "bytes": 11615,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/05.txt.gz"
+  },
+  {
+    "config_id": "AP_ITIN_teethitin_expanded",
+    "sha256": "013c69fe89a3f1c0ad9e330d59f8b0dae36f270d3d9c224bb1fbd3b69bf5c59b",
+    "bytes": 11621,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/06.txt.gz"
+  },
+  {
+    "config_id": "AP_NCAF_common_expanded",
+    "sha256": "272d75fe3b3615c4859d6020c702a92b66bc271ef7f99610e1c0ca1a5207a8b8",
+    "bytes": 11318,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/07.txt.gz"
+  },
+  {
+    "config_id": "BK_BK3c_BKCARD",
+    "sha256": "de54739d5838e0248d56f6c249f33b387a38674357270b02ea6d91ec1210fd4a",
+    "bytes": 9820,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/08.txt.gz"
+  },
+  {
+    "config_id": "BK_BK4c_BKACC",
+    "sha256": "7431a3bc5241dda9054c587f11943a2063f0a276ae04377bc87d273ee971b529",
+    "bytes": 8448,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/09.txt.gz"
+  },
+  {
+    "config_id": "BK_BK6_BKCCNF",
+    "sha256": "fe6ff247e5b0baff3e24a306708fcc89a885a3fd523881daf95aee3a5abe3211",
+    "bytes": 5487,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/10.txt.gz"
+  },
+  {
+    "config_id": "L141G/airline-menu/cancellation_grounds",
+    "sha256": "a336e93016feeb7c86dad2642b8890fd51acded1b49d9560690b29e4bda065c8",
+    "bytes": 7329,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/11.txt.gz"
+  },
+  {
+    "config_id": "L141/airline-menu/no_cancel_after_flown",
+    "sha256": "dd317a86df4f2afe2107a5a51bca81c742b58060fbd95bbc073840ba137c9e66",
+    "bytes": 6254,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/12.txt.gz"
+  },
+  {
+    "config_id": "L73/airline-menu/at_most_five_passengers",
+    "sha256": "aa56d3ac0fc89dcb6920fa69b08bab59bca74221091838429d28bd6cba462bc9",
+    "bytes": 5700,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/13.txt.gz"
+  },
+  {
+    "config_id": "L78/airline-pay-menu/payment_source_limits",
+    "sha256": "a7c548571ce351aba0a9c321ea99e9bea4e4aa1c8ea70c835f34529645fd7eb6",
+    "bytes": 6387,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/14.txt.gz"
+  },
+  {
+    "config_id": "appworld-simple_note/M2/SN1_no_dangling_owner",
+    "sha256": "f92734d58b366aae64b2063c3918560cd54a89ec0d5cde332a68c4ffe3423cb8",
+    "bytes": 7818,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/15.txt.gz"
+  },
+  {
+    "config_id": "appworld-simple_note/M2/SN2_unique_title_per_user",
+    "sha256": "d337cd03b484d4f35af058af7ede57a686495f2719a59156411460eb20655e72",
+    "bytes": 8021,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/16.txt.gz"
+  },
+  {
+    "config_id": "banking/dispute_discipline",
+    "sha256": "14a16d6cbac12f3e7b8a8acc424427c91c10c0ed263aa7ed160c3cad2f7ea776",
+    "bytes": 8296,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/17.txt.gz"
+  },
+  {
+    "config_id": "banking/frozen",
+    "sha256": "992684eb4b0bceb32c10da73d17bbf07b791f4bdfa861649a899b0cbd0ad61ea",
+    "bytes": 7673,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/18.txt.gz"
+  },
+  {
+    "config_id": "banking/turn_taking",
+    "sha256": "4ea8f20d2a4727ebaea828b7cde177672b673e964bbe917eec4c80df51d0273e",
+    "bytes": 8866,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/19.txt.gz"
+  },
+  {
+    "config_id": "c1min/C1MIN_A_armed",
+    "sha256": "003f7640a40774b741cc1158c6401206959f30ef0d22c9e793fc8bed05711a44",
+    "bytes": 12421,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/20.txt.gz"
+  },
+  {
+    "config_id": "c1min/C1MIN_B_armed",
+    "sha256": "ac35b2a1d7e49a674bd7d18520b213e37d65448b4c6b3b7b2404070408bcefbd",
+    "bytes": 11957,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/21.txt.gz"
+  },
+  {
+    "config_id": "dcb084/C1_frozen",
+    "sha256": "9b62bc3c10caf2e64f15320ec6ab5266a1e3afd786fcc2fc02726769df2a0010",
+    "bytes": 7796,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/22.txt.gz"
+  },
+  {
+    "config_id": "dcb084/C2_tick_controllable",
+    "sha256": "61477822c6587906ba96c9a6db7594bc28f4f64063133d86f9f1b27c079d4ac9",
+    "bytes": 8881,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/23.txt.gz"
+  },
+  {
+    "config_id": "dcb084/C3_bounded_uncontrollable",
+    "sha256": "58b3baa0f7c477bc4441a2f3601379d78af844c4f4d8a84a50e750495dedcfa0",
+    "bytes": 8993,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/24.txt.gz"
+  },
+  {
+    "config_id": "telecom-env/no_service_with_overdue_bill",
+    "sha256": "39e6ad3a851efae2566bd18e894cd08826352be72e2858a0134fafa45af0d50b",
+    "bytes": 11850,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/25.txt.gz"
+  },
+  {
+    "config_id": "telecom-env/suspension_discipline",
+    "sha256": "c81a1bd4925ca8b784ba4fa20ecd2007edc880a975bf297c7d65ac0fb3bd6266",
+    "bytes": 12433,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/26.txt.gz"
+  },
+  {
+    "config_id": "telecom-full/at_most_one_awaiting_payment",
+    "sha256": "542f22774a7fdb9503176b51ef6713246fa6b3e2d76b2cc12d7fc8e2da134ff1",
+    "bytes": 11096,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/27.txt.gz"
+  },
+  {
+    "config_id": "telecom-full/no_service_past_contract_end",
+    "sha256": "864aadecf6972dbfaa27dcdf1124e07b5d0b26362251429606a81157a8ef0458",
+    "bytes": 11294,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/28.txt.gz"
+  },
+  {
+    "config_id": "telecom-full/no_service_with_overdue_bill",
+    "sha256": "a2b23aeb6179458562f4433b99697a10e6cee6a9332b0e21b7d9520e191bdeed",
+    "bytes": 11248,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/29.txt.gz"
+  },
+  {
+    "config_id": "telecom-full/suspension_discipline",
+    "sha256": "1fd78e9b8b932ea47d35bda537d005daa6db37294d5152500515f674d397e010",
+    "bytes": 11831,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/30.txt.gz"
+  },
+  {
+    "config_id": "telecom-full/suspension_has_cause",
+    "sha256": "bf4d7d4919bd127a99c5c7a03c409c0a755fc514354c826bb41ca7b2edef03a8",
+    "bytes": 11658,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/31.txt.gz"
+  },
+  {
+    "config_id": "wb-cal/WB1_event_participant_in_directory",
+    "sha256": "45b7316183d63733e3cd0a4b29fe70894932c5c50caf2ab384ac0d5404e72b91",
+    "bytes": 10933,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/32.txt.gz"
+  },
+  {
+    "config_id": "wb-crm/WB2_crm_assignee_in_directory",
+    "sha256": "be5a7de11c9c204c5b8491102fe7ac140fe341a4ca173bd87cc285ae640af1e3",
+    "bytes": 17843,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/33.txt.gz"
+  },
+  {
+    "config_id": "wb-crm/WB5_status_in_catalogue",
+    "sha256": "efe71386cbcfe87e53ae0322b1f514b8ffcb6fe0691e5be4d91bbc951181725e",
+    "bytes": 17857,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/34.txt.gz"
+  },
+  {
+    "config_id": "wb-crm/WB6_product_interest_in_catalogue",
+    "sha256": "59a2359bcf67cf5c3a8ba58589de23012a4c4168abd9382ae36ac41f7f7431fd",
+    "bytes": 17869,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/35.txt.gz"
+  },
+  {
+    "config_id": "wb-pm/WB4_task_assignee_in_directory",
+    "sha256": "7a133f3e0e0f82598be8be1e3e3d03fb5ff4b8262eaf7f5e7a92821090d2ceed",
+    "bytes": 10147,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/36.txt.gz"
+  },
+  {
+    "config_id": "wb-pm/WB7_list_in_catalogue",
+    "sha256": "0e8eb7194e01f8f1dea885b593303d54c02140d0c68af60fb89f719657876d8d",
+    "bytes": 10139,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/37.txt.gz"
+  },
+  {
+    "config_id": "wb-pm/WB8_board_in_catalogue",
+    "sha256": "adb66d9722aae7b4b9112c45a32651c249a2e8fef4183ce0fcff4cb1042e1a8d",
+    "bytes": 10145,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/38.txt.gz"
+  },
+  {
+    "config_id": "AP_AM5P_common_expanded",
+    "sha256": "df5cd7f4d39260b5daf9af7c30bd12f0ea68aa582824e8d28a9a2e442478ea8a",
+    "bytes": 10764,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/39.txt.gz"
+  },
+  {
+    "config_id": "airline_pay/payment_source_limits",
+    "sha256": "a7c548571ce351aba0a9c321ea99e9bea4e4aa1c8ea70c835f34529645fd7eb6",
+    "bytes": 6387,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/40.txt.gz"
+  },
+  {
+    "config_id": "appworld-todoist/M0/TD1_assignee_is_collaborator",
+    "sha256": "308b4efa8d56daa84a47fc5f0fa3041807ab4ea75e23c162e5dec84a7b43bc29",
+    "bytes": 13815,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/41.txt.gz"
+  },
+  {
+    "config_id": "appworld-todoist/M0/TD2_section_in_project",
+    "sha256": "f936d160002df124b9f1e245d988910f5dc9cbae4923c91e3ea940e82d2aa4e8",
+    "bytes": 13821,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/42.txt.gz"
+  },
+  {
+    "config_id": "appworld-todoist/M0/TD3_owner_is_collaborator",
+    "sha256": "193fdc055bb1e1e2634fc1a03ffcbc5dd2b2f44458a0ac574d95dfd7ee5937f2",
+    "bytes": 13710,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/43.txt.gz"
+  },
+  {
+    "config_id": "appworld-todoist/M0/TD4_no_dangling_user",
+    "sha256": "27dc1be31c501c1e5fd63bc45d3b2158c55bcfff7a8bf37b674f9efec7bfe3ea",
+    "bytes": 14072,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/44.txt.gz"
+  },
+  {
+    "config_id": "appworld-todoist/M0/TD5_inbox_not_shared",
+    "sha256": "5c66068f68670057724ecdd067e4c1ae92802c868dd4a9d3424095ddfc3401ef",
+    "bytes": 13750,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/45.txt.gz"
+  },
+  {
+    "config_id": "wb-crm/WB3_customer_email_unique",
+    "sha256": "48fd3a6fdffbdb71be789cb2888645982badf73304af80fdd38d73c4d9a9630e",
+    "bytes": 17912,
+    "requirement_variant": "F",
+    "tool_variant": "tau",
+    "include_initial_family": false,
+    "file": "records/prompts/46.txt.gz"
+  }
+]

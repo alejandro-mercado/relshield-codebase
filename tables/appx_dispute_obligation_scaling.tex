@@ -1,0 +1,30 @@
+{\small\setlength{\tabcolsep}{5pt}\begin{longtable}{@{}rrrrrrr@{}}
+\caption{Scaling the three dispute extensions with accounts and outstanding
+filing obligations. Finite time covers the finite procedure alone. Finite states
+belong to the synthesized game, and states under shield to the timed exploration.
+Check times are in milliseconds, as median (maximum).}\label{tab:dispute-obligation-scaling}\\
+\toprule
+Accounts & Obligations & \shortstack{Finite\\states} & \shortstack{Finite\\time (s)} & \shortstack{States under\\shield} & \shortstack{Checks\\timed} & \shortstack{Check time\\(ms)} \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{C3, bounded environment}}\\*
+1 & 1 & 259 & 2.7 & 158 & 257 & 0.20 (0.29) \\
+2 & 2 & 636 & 7.5 & 234 & 546 & 0.21 (0.31) \\
+3 & 3 & 1,769 & 23.9 & 378 & 1,170 & 0.23 (0.25) \\
+4 & 4 & 5,298 & 81.7 & 650 & 2,000 & 0.24 (0.66) \\
+5 & 5 & 16,351 & 284.4 & 1,162 & 2,000 & 0.26 (0.35) \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Day per call}}\\*
+1 & 2 & 158 & 2.2 & 99 & 198 & 0.19 (0.28) \\
+2 & 4 & 433 & 8.0 & 175 & 525 & 0.21 (0.31) \\
+3 & 6 & 1,271 & 29.9 & 319 & 1,276 & 0.23 (0.34) \\
+4 & 8 & 3,909 & 106.7 & 591 & 2,000 & 0.25 (0.38) \\
+5 & 10 & 12,275 & 373.9 & 1,103 & 2,000 & 0.27 (1.03) \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Turn-taking day}}\\*
+1 & 2 & 279 & 3.0 & 196 & 295 & 0.20 (0.33) \\
+2 & 4 & 714 & 8.7 & 344 & 692 & 0.21 (0.92) \\
+3 & 6 & 1,979 & 27.1 & 624 & 1,572 & 0.23 (0.36) \\
+4 & 8 & 5,784 & 90.4 & 1,152 & 2,000 & 0.25 (0.27) \\
+5 & 10 & 17,393 & 298.1 & 2,144 & 2,000 & 0.26 (0.65) \\
+\bottomrule
+\end{longtable}}

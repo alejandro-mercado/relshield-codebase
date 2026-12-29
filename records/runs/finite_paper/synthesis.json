@@ -1,0 +1,5646 @@
+[
+  {
+    "domain": "airline-projected",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 0.5533711910247803,
+      "fixpoint": 0.0,
+      "boundedness": 0.001943826675415039,
+      "finite": 4.520798683166504,
+      "lowering": 2.2172927856445312e-05,
+      "one_step": 3.7215356826782227,
+      "guards": 0.00013971328735351562
+    },
+    "id": "AP_AM5P_common_expanded",
+    "status": "OK",
+    "initial_family": "projected:common",
+    "menu": "ap-expanded13",
+    "psi_id": "at_most_five_passengers",
+    "wall_s": 13.259837303310633,
+    "peak_memory_kb": 432440,
+    "input_fingerprint": "84cbd21d42292797",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "reservation<=1 (no tool creates reservation values); flight<=3 (no tool creates flight values); user<=1 (no tool creates user values); passenger<=2 (no tool creates passenger values); payment<=6 (no tool creates payment values); airport<=5 (no tool creates airport values); instant<=3 (no tool creates instant values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: airport:5, flight:3, instant:3, passenger:2, payment:6, reservation:1, user:1",
+      "finite licence GRANTED: boundedness proved, carrier width {'airport': 5, 'flight': 3, 'instant': 3, 'passenger': 2, 'payment': 6, 'reservation': 1, 'user': 1} >= {'airport': 5, 'flight': 3, 'instant': 3, 'passenger': 2, 'payment': 6, 'reservation': 1, 'user': 1}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 13.259837303310633,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.554,
+        "peak_rss_kb_so_far": 136384
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.554,
+        "end_s": 0.554,
+        "peak_rss_kb_so_far": 136384
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.555,
+        "end_s": 0.557,
+        "peak_rss_kb_so_far": 136384
+      },
+      {
+        "phase": "finite",
+        "start_s": 0.557,
+        "end_s": 13.208,
+        "peak_rss_kb_so_far": 155112
+      }
+    ],
+    "smt": {
+      "checks": 338,
+      "seconds": 1.329,
+      "max_s": 0.011,
+      "sat": 269,
+      "unsat": 69,
+      "unknown": 0
+    },
+    "cpu_user_s": 14.46,
+    "cpu_sys_s": 0.21,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 96,
+    "table_states": 96,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 13,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 96,
+      "edges": 2568,
+      "good": 96,
+      "winning_states": 96
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "reservation": 1,
+      "flight": 3,
+      "user": 1,
+      "passenger": 2,
+      "payment": 6,
+      "airport": 5,
+      "instant": 3,
+      "fdate": 0,
+      "fstatus": 0,
+      "cabin": 0,
+      "paykind": 0,
+      "member": 0,
+      "bagcount": 0,
+      "pcount": 0,
+      "certslot": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.001,
+    "reference_decisions_checked": 0,
+    "reference_decisions_match": null,
+    "worker_wall_s": 14.157
+  },
+  {
+    "domain": "airline-projected",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 0.5628213882446289,
+      "fixpoint": 0.0,
+      "boundedness": 0.0020537376403808594,
+      "finite": 4.531861305236816,
+      "lowering": 1.9788742065429688e-05,
+      "one_step": 5.09015679359436,
+      "guards": 0.00024008750915527344
+    },
+    "id": "AP_BAGS_common_expanded",
+    "status": "OK",
+    "initial_family": "projected:common",
+    "menu": "ap-expanded13",
+    "psi_id": "baggage_allowance_consistency",
+    "wall_s": 20.99124649167061,
+    "peak_memory_kb": 433524,
+    "input_fingerprint": "1e90df57dd9c6e74",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "reservation<=1 (no tool creates reservation values); flight<=3 (no tool creates flight values); user<=1 (no tool creates user values); passenger<=2 (no tool creates passenger values); payment<=6 (no tool creates payment values); airport<=5 (no tool creates airport values); instant<=3 (no tool creates instant values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: airport:5, flight:3, instant:3, passenger:2, payment:6, reservation:1, user:1",
+      "finite licence GRANTED: boundedness proved, carrier width {'airport': 5, 'flight': 3, 'instant': 3, 'passenger': 2, 'payment': 6, 'reservation': 1, 'user': 1} >= {'airport': 5, 'flight': 3, 'instant': 3, 'passenger': 2, 'payment': 6, 'reservation': 1, 'user': 1}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 20.99124649167061,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.564,
+        "peak_rss_kb_so_far": 135436
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.564,
+        "end_s": 0.564,
+        "peak_rss_kb_so_far": 135436
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.564,
+        "end_s": 0.566,
+        "peak_rss_kb_so_far": 135436
+      },
+      {
+        "phase": "finite",
+        "start_s": 0.567,
+        "end_s": 20.939,
+        "peak_rss_kb_so_far": 154216
+      }
+    ],
+    "smt": {
+      "checks": 593,
+      "seconds": 2.042,
+      "max_s": 0.011,
+      "sat": 524,
+      "unsat": 69,
+      "unknown": 0
+    },
+    "cpu_user_s": 19.73,
+    "cpu_sys_s": 2.37,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 96,
+    "table_states": 96,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 13,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 96,
+      "edges": 2568,
+      "good": 96,
+      "winning_states": 96
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "reservation": 1,
+      "flight": 3,
+      "user": 1,
+      "passenger": 2,
+      "payment": 6,
+      "airport": 5,
+      "instant": 3,
+      "fdate": 0,
+      "fstatus": 0,
+      "cabin": 0,
+      "paykind": 0,
+      "member": 0,
+      "bagcount": 0,
+      "pcount": 0,
+      "certslot": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.001,
+    "reference_decisions_checked": 100,
+    "reference_decisions_match": true,
+    "worker_wall_s": 22.032
+  },
+  {
+    "domain": "airline-projected",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 0.5661613941192627,
+      "fixpoint": 0.0,
+      "boundedness": 0.004169940948486328,
+      "finite": 101.19747686386108,
+      "lowering": 6.151199340820312e-05,
+      "one_step": 117.11045408248901,
+      "guards": 0.0002467632293701172
+    },
+    "id": "AP_BAGS_teethbag_expanded",
+    "status": "OK",
+    "initial_family": "projected:teethbag",
+    "menu": "ap-expanded13",
+    "psi_id": "baggage_allowance_consistency",
+    "wall_s": 230.46227294765413,
+    "peak_memory_kb": 509820,
+    "input_fingerprint": "f059357b9d42f1a9",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "reservation<=1 (no tool creates reservation values); flight<=1 (no tool creates flight values); user<=1 (no tool creates user values); passenger<=4 (no tool creates passenger values); payment<=4 (no tool creates payment values); airport<=2 (no tool creates airport values); instant<=3 (no tool creates instant values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: airport:2, flight:1, instant:3, passenger:4, payment:4, reservation:1, user:1",
+      "finite licence GRANTED: boundedness proved, carrier width {'airport': 2, 'flight': 1, 'instant': 3, 'passenger': 4, 'payment': 4, 'reservation': 1, 'user': 1} >= {'airport': 2, 'flight': 1, 'instant': 3, 'passenger': 4, 'payment': 4, 'reservation': 1, 'user': 1}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 230.46227294765413,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.567,
+        "peak_rss_kb_so_far": 136516
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.567,
+        "end_s": 0.567,
+        "peak_rss_kb_so_far": 136516
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.567,
+        "end_s": 0.572,
+        "peak_rss_kb_so_far": 136516
+      },
+      {
+        "phase": "finite",
+        "start_s": 0.572,
+        "end_s": 230.41,
+        "peak_rss_kb_so_far": 222188
+      }
+    ],
+    "smt": {
+      "checks": 593,
+      "seconds": 2.102,
+      "max_s": 0.011,
+      "sat": 524,
+      "unsat": 69,
+      "unknown": 0
+    },
+    "cpu_user_s": 228.88,
+    "cpu_sys_s": 2.7,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 336,
+    "table_states": 384,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 13,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 384,
+      "edges": 22764,
+      "good": 336,
+      "winning_states": 336
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "reservation": 1,
+      "flight": 1,
+      "user": 1,
+      "passenger": 4,
+      "payment": 4,
+      "airport": 2,
+      "instant": 3,
+      "fdate": 0,
+      "fstatus": 0,
+      "cabin": 0,
+      "paykind": 0,
+      "member": 0,
+      "bagcount": 0,
+      "pcount": 0,
+      "certslot": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.003,
+    "reference_decisions_checked": 200,
+    "reference_decisions_match": true,
+    "worker_wall_s": 232.554
+  },
+  {
+    "domain": "airline-projected",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 0.5469286441802979,
+      "fixpoint": 0.0,
+      "boundedness": 0.0020720958709716797,
+      "finite": 23.556912899017334,
+      "lowering": 5.3882598876953125e-05,
+      "one_step": 18.913126230239868,
+      "guards": 0.00026106834411621094
+    },
+    "id": "AP_CERT_commoncert_expanded",
+    "status": "OK",
+    "initial_family": "projected:commoncert",
+    "menu": "ap-expanded13",
+    "psi_id": "certificate_eligibility",
+    "wall_s": 59.18970081023872,
+    "peak_memory_kb": 462884,
+    "input_fingerprint": "3d1e118c2ff342ad",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "reservation<=1 (no tool creates reservation values); flight<=3 (no tool creates flight values); user<=1 (no tool creates user values); passenger<=3 (no tool creates passenger values); payment<=7 (no tool creates payment values); airport<=3 (no tool creates airport values); instant<=3 (no tool creates instant values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: airport:3, flight:3, instant:3, passenger:3, payment:7, reservation:1, user:1",
+      "finite licence GRANTED: boundedness proved, carrier width {'airport': 3, 'flight': 3, 'instant': 3, 'passenger': 3, 'payment': 7, 'reservation': 1, 'user': 1} >= {'airport': 3, 'flight': 3, 'instant': 3, 'passenger': 3, 'payment': 7, 'reservation': 1, 'user': 1}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 59.18970081023872,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.548,
+        "peak_rss_kb_so_far": 134060
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.548,
+        "end_s": 0.548,
+        "peak_rss_kb_so_far": 134060
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.548,
+        "end_s": 0.55,
+        "peak_rss_kb_so_far": 134060
+      },
+      {
+        "phase": "finite",
+        "start_s": 0.551,
+        "end_s": 59.138,
+        "peak_rss_kb_so_far": 175948
+      }
+    ],
+    "smt": {
+      "checks": 800,
+      "seconds": 4.055,
+      "max_s": 0.017,
+      "sat": 717,
+      "unsat": 83,
+      "unknown": 0
+    },
+    "cpu_user_s": 59.53,
+    "cpu_sys_s": 0.89,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 264,
+    "table_states": 464,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 13,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 464,
+      "edges": 12360,
+      "good": 264,
+      "winning_states": 264
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "reservation": 1,
+      "flight": 3,
+      "user": 1,
+      "passenger": 3,
+      "payment": 7,
+      "airport": 3,
+      "instant": 3,
+      "fdate": 0,
+      "fstatus": 0,
+      "cabin": 0,
+      "paykind": 0,
+      "member": 0,
+      "bagcount": 0,
+      "pcount": 0,
+      "certslot": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.001,
+    "reference_decisions_checked": 200,
+    "reference_decisions_match": true,
+    "worker_wall_s": 60.407
+  },
+  {
+    "domain": "airline-projected",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 0.5627882480621338,
+      "fixpoint": 0.0,
+      "boundedness": 0.0031745433807373047,
+      "finite": 243.51798057556152,
+      "lowering": 0.00040459632873535156,
+      "one_step": 185.36861968040466,
+      "guards": 0.00026488304138183594
+    },
+    "id": "AP_CERT_teethcert_expanded",
+    "status": "OK",
+    "initial_family": "projected:teethcert",
+    "menu": "ap-expanded13",
+    "psi_id": "certificate_eligibility",
+    "wall_s": 447.5607429482043,
+    "peak_memory_kb": 964816,
+    "input_fingerprint": "17d8acf2de961552",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "reservation<=2 (no tool creates reservation values); flight<=4 (no tool creates flight values); user<=2 (no tool creates user values); passenger<=2 (no tool creates passenger values); payment<=4 (no tool creates payment values); airport<=6 (no tool creates airport values); instant<=4 (no tool creates instant values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: airport:6, flight:4, instant:4, passenger:2, payment:4, reservation:2, user:2",
+      "finite licence GRANTED: boundedness proved, carrier width {'airport': 6, 'flight': 4, 'instant': 4, 'passenger': 2, 'payment': 4, 'reservation': 2, 'user': 2} >= {'airport': 6, 'flight': 4, 'instant': 4, 'passenger': 2, 'payment': 4, 'reservation': 2, 'user': 2}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 447.5607429482043,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.564,
+        "peak_rss_kb_so_far": 135584
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.564,
+        "end_s": 0.564,
+        "peak_rss_kb_so_far": 135584
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.564,
+        "end_s": 0.567,
+        "peak_rss_kb_so_far": 135584
+      },
+      {
+        "phase": "finite",
+        "start_s": 0.568,
+        "end_s": 447.505,
+        "peak_rss_kb_so_far": 679792
+      }
+    ],
+    "smt": {
+      "checks": 800,
+      "seconds": 4.157,
+      "max_s": 0.021,
+      "sat": 717,
+      "unsat": 83,
+      "unknown": 0
+    },
+    "cpu_user_s": 447.71,
+    "cpu_sys_s": 1.26,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 1872,
+    "table_states": 3744,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 13,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 3744,
+      "edges": 68796,
+      "good": 1872,
+      "winning_states": 1872
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "reservation": 2,
+      "flight": 4,
+      "user": 2,
+      "passenger": 2,
+      "payment": 4,
+      "airport": 6,
+      "instant": 4,
+      "fdate": 0,
+      "fstatus": 0,
+      "cabin": 0,
+      "paykind": 0,
+      "member": 0,
+      "bagcount": 0,
+      "pcount": 0,
+      "certslot": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.002,
+    "reference_decisions_checked": 200,
+    "reference_decisions_match": true,
+    "worker_wall_s": 451.162
+  },
+  {
+    "domain": "airline-projected",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 0.49820828437805176,
+      "fixpoint": 0.0,
+      "boundedness": 0.00196075439453125,
+      "finite": 2.2403011322021484,
+      "lowering": 2.1219253540039062e-05,
+      "one_step": 1.8076872825622559,
+      "guards": 0.0003476142883300781
+    },
+    "id": "AP_CGRD_common_expanded",
+    "status": "OK",
+    "initial_family": "projected:common",
+    "menu": "ap-expanded13",
+    "psi_id": "cancellation_grounds",
+    "wall_s": 25.992842387408018,
+    "peak_memory_kb": 437220,
+    "input_fingerprint": "8cdfebc2e7fcd6e1",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "reservation<=1 (no tool creates reservation values); flight<=3 (no tool creates flight values); user<=1 (no tool creates user values); passenger<=2 (no tool creates passenger values); payment<=6 (no tool creates payment values); airport<=5 (no tool creates airport values); instant<=3 (no tool creates instant values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: airport:5, flight:3, instant:3, passenger:2, payment:6, reservation:1, user:1",
+      "finite licence GRANTED: boundedness proved, carrier width {'airport': 5, 'flight': 3, 'instant': 3, 'passenger': 2, 'payment': 6, 'reservation': 1, 'user': 1} >= {'airport': 5, 'flight': 3, 'instant': 3, 'passenger': 2, 'payment': 6, 'reservation': 1, 'user': 1}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 25.992842387408018,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.499,
+        "peak_rss_kb_so_far": 137124
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.499,
+        "end_s": 0.5,
+        "peak_rss_kb_so_far": 137124
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.5,
+        "end_s": 0.502,
+        "peak_rss_kb_so_far": 137124
+      },
+      {
+        "phase": "finite",
+        "start_s": 0.502,
+        "end_s": 25.942,
+        "peak_rss_kb_so_far": 156984
+      }
+    ],
+    "smt": {
+      "checks": 851,
+      "seconds": 3.795,
+      "max_s": 0.029,
+      "sat": 766,
+      "unsat": 85,
+      "unknown": 0
+    },
+    "cpu_user_s": 23.93,
+    "cpu_sys_s": 3.17,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 48,
+    "table_states": 96,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 13,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 96,
+      "edges": 1284,
+      "good": 48,
+      "winning_states": 48
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "reservation": 1,
+      "flight": 3,
+      "user": 1,
+      "passenger": 2,
+      "payment": 6,
+      "airport": 5,
+      "instant": 3,
+      "fdate": 0,
+      "fstatus": 0,
+      "cabin": 0,
+      "paykind": 0,
+      "member": 0,
+      "bagcount": 0,
+      "pcount": 0,
+      "certslot": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.001,
+    "reference_decisions_checked": 96,
+    "reference_decisions_match": true,
+    "worker_wall_s": 26.901
+  },
+  {
+    "domain": "airline-projected",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 0.5175859928131104,
+      "fixpoint": 0.0,
+      "boundedness": 0.0019376277923583984,
+      "finite": 1.6689786911010742,
+      "lowering": 2.002716064453125e-05,
+      "one_step": 1.3748400211334229,
+      "guards": 0.0003440380096435547
+    },
+    "id": "AP_ITIN_common_expanded",
+    "status": "OK",
+    "initial_family": "projected:common",
+    "menu": "ap-expanded13",
+    "psi_id": "itinerary_endpoints_preserved",
+    "wall_s": 36.47648057714105,
+    "peak_memory_kb": 439720,
+    "input_fingerprint": "1d227d040f3b4988",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "reservation<=1 (no tool creates reservation values); flight<=3 (no tool creates flight values); user<=1 (no tool creates user values); passenger<=2 (no tool creates passenger values); payment<=6 (no tool creates payment values); airport<=5 (no tool creates airport values); instant<=3 (no tool creates instant values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: airport:5, flight:3, instant:3, passenger:2, payment:6, reservation:1, user:1",
+      "finite licence GRANTED: boundedness proved, carrier width {'airport': 5, 'flight': 3, 'instant': 3, 'passenger': 2, 'payment': 6, 'reservation': 1, 'user': 1} >= {'airport': 5, 'flight': 3, 'instant': 3, 'passenger': 2, 'payment': 6, 'reservation': 1, 'user': 1}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 36.47648057714105,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.518,
+        "peak_rss_kb_so_far": 137536
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.519,
+        "end_s": 0.519,
+        "peak_rss_kb_so_far": 137536
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.519,
+        "end_s": 0.521,
+        "peak_rss_kb_so_far": 137536
+      },
+      {
+        "phase": "finite",
+        "start_s": 0.521,
+        "end_s": 36.426,
+        "peak_rss_kb_so_far": 158516
+      }
+    ],
+    "smt": {
+      "checks": 828,
+      "seconds": 5.336,
+      "max_s": 0.132,
+      "sat": 731,
+      "unsat": 97,
+      "unknown": 0
+    },
+    "cpu_user_s": 30.09,
+    "cpu_sys_s": 7.47,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 32,
+    "table_states": 96,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 13,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 96,
+      "edges": 920,
+      "good": 32,
+      "winning_states": 32
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "reservation": 1,
+      "flight": 3,
+      "user": 1,
+      "passenger": 2,
+      "payment": 6,
+      "airport": 5,
+      "instant": 3,
+      "fdate": 0,
+      "fstatus": 0,
+      "cabin": 0,
+      "paykind": 0,
+      "member": 0,
+      "bagcount": 0,
+      "pcount": 0,
+      "certslot": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.001,
+    "reference_decisions_checked": 200,
+    "reference_decisions_match": true,
+    "worker_wall_s": 37.481
+  },
+  {
+    "domain": "airline-projected",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 0.5283114910125732,
+      "fixpoint": 0.0,
+      "boundedness": 0.003002166748046875,
+      "finite": 41.97509813308716,
+      "lowering": 6.937980651855469e-05,
+      "one_step": 32.75112009048462,
+      "guards": 0.00036787986755371094
+    },
+    "id": "AP_ITIN_teethitin_expanded",
+    "status": "OK",
+    "initial_family": "projected:teethitin",
+    "menu": "ap-expanded13",
+    "psi_id": "itinerary_endpoints_preserved",
+    "wall_s": 108.07515696063638,
+    "peak_memory_kb": 515064,
+    "input_fingerprint": "1403b82d6f8dc581",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "reservation<=1 (no tool creates reservation values); flight<=3 (no tool creates flight values); user<=1 (no tool creates user values); passenger<=4 (no tool creates passenger values); payment<=4 (no tool creates payment values); airport<=5 (no tool creates airport values); instant<=3 (no tool creates instant values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: airport:5, flight:3, instant:3, passenger:4, payment:4, reservation:1, user:1",
+      "finite licence GRANTED: boundedness proved, carrier width {'airport': 5, 'flight': 3, 'instant': 3, 'passenger': 4, 'payment': 4, 'reservation': 1, 'user': 1} >= {'airport': 5, 'flight': 3, 'instant': 3, 'passenger': 4, 'payment': 4, 'reservation': 1, 'user': 1}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 108.07515696063638,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.529,
+        "peak_rss_kb_so_far": 135236
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.529,
+        "end_s": 0.529,
+        "peak_rss_kb_so_far": 135236
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.53,
+        "end_s": 0.533,
+        "peak_rss_kb_so_far": 135236
+      },
+      {
+        "phase": "finite",
+        "start_s": 0.533,
+        "end_s": 108.024,
+        "peak_rss_kb_so_far": 233248
+      }
+    ],
+    "smt": {
+      "checks": 828,
+      "seconds": 5.481,
+      "max_s": 0.134,
+      "sat": 731,
+      "unsat": 97,
+      "unknown": 0
+    },
+    "cpu_user_s": 101.71,
+    "cpu_sys_s": 7.3,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 216,
+    "table_states": 648,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 13,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 648,
+      "edges": 13986,
+      "good": 216,
+      "winning_states": 216
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "reservation": 1,
+      "flight": 3,
+      "user": 1,
+      "passenger": 4,
+      "payment": 4,
+      "airport": 5,
+      "instant": 3,
+      "fdate": 0,
+      "fstatus": 0,
+      "cabin": 0,
+      "paykind": 0,
+      "member": 0,
+      "bagcount": 0,
+      "pcount": 0,
+      "certslot": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.002,
+    "reference_decisions_checked": 200,
+    "reference_decisions_match": true,
+    "worker_wall_s": 109.681
+  },
+  {
+    "domain": "airline-projected",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 0.4722597599029541,
+      "fixpoint": 0.0,
+      "boundedness": 0.0019316673278808594,
+      "finite": 2.180311441421509,
+      "lowering": 1.9073486328125e-05,
+      "one_step": 1.759944200515747,
+      "guards": 0.00020122528076171875
+    },
+    "id": "AP_NCAF_common_expanded",
+    "status": "OK",
+    "initial_family": "projected:common",
+    "menu": "ap-expanded13",
+    "psi_id": "no_cancel_after_flown",
+    "wall_s": 12.505609719082713,
+    "peak_memory_kb": 434316,
+    "input_fingerprint": "4ae4fcbb5ca273db",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "reservation<=1 (no tool creates reservation values); flight<=3 (no tool creates flight values); user<=1 (no tool creates user values); passenger<=2 (no tool creates passenger values); payment<=6 (no tool creates payment values); airport<=5 (no tool creates airport values); instant<=3 (no tool creates instant values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: airport:5, flight:3, instant:3, passenger:2, payment:6, reservation:1, user:1",
+      "finite licence GRANTED: boundedness proved, carrier width {'airport': 5, 'flight': 3, 'instant': 3, 'passenger': 2, 'payment': 6, 'reservation': 1, 'user': 1} >= {'airport': 5, 'flight': 3, 'instant': 3, 'passenger': 2, 'payment': 6, 'reservation': 1, 'user': 1}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 12.505609719082713,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.473,
+        "peak_rss_kb_so_far": 138656
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.476,
+        "end_s": 0.476,
+        "peak_rss_kb_so_far": 138656
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.477,
+        "end_s": 0.478,
+        "peak_rss_kb_so_far": 138656
+      },
+      {
+        "phase": "finite",
+        "start_s": 0.479,
+        "end_s": 12.454,
+        "peak_rss_kb_so_far": 148384
+      }
+    ],
+    "smt": {
+      "checks": 522,
+      "seconds": 1.768,
+      "max_s": 0.017,
+      "sat": 451,
+      "unsat": 71,
+      "unknown": 0
+    },
+    "cpu_user_s": 15.84,
+    "cpu_sys_s": 0.69,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 48,
+    "table_states": 96,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 13,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 96,
+      "edges": 1284,
+      "good": 48,
+      "winning_states": 48
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "reservation": 1,
+      "flight": 3,
+      "user": 1,
+      "passenger": 2,
+      "payment": 6,
+      "airport": 5,
+      "instant": 3,
+      "fdate": 0,
+      "fstatus": 0,
+      "cabin": 0,
+      "paykind": 0,
+      "member": 0,
+      "bagcount": 0,
+      "pcount": 0,
+      "certslot": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.001,
+    "reference_decisions_checked": 96,
+    "reference_decisions_match": true,
+    "worker_wall_s": 13.456
+  },
+  {
+    "domain": "banking_knowledge/BK-CC-NF",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 0.368335485458374,
+      "fixpoint": 0.0,
+      "boundedness": 0.0008053779602050781,
+      "finite": 0.03351640701293945,
+      "lowering": 1.0728836059570312e-05,
+      "one_step": 0.030262470245361328,
+      "guards": 2.2411346435546875e-05
+    },
+    "id": "BK_BK6_BKCCNF",
+    "status": "OK",
+    "initial_family": "x20:BK-CC-NF",
+    "menu": "bk-BK-CC-NF",
+    "psi_id": "no_close_cc_with_pending_replacement",
+    "wall_s": 0.7874697297811508,
+    "peak_memory_kb": 412984,
+    "input_fingerprint": "9ebbc233f04ce2bd",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "user<=1 (no tool creates user values); account<=1 (no tool creates account values); card<=1 (no tool creates card values); ccacct<=4 (no tool creates ccacct values); clireq<=1 (no tool creates clireq values); ccorder<=1 (no tool creates ccorder values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: account:1, card:1, ccacct:4, ccorder:1, clireq:1, user:1",
+      "finite licence GRANTED: boundedness proved, carrier width {'account': 1, 'card': 1, 'ccacct': 4, 'ccorder': 1, 'clireq': 1, 'user': 1} >= {'account': 1, 'card': 1, 'ccacct': 4, 'ccorder': 1, 'clireq': 1, 'user': 1}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 0.7874697297811508,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.369,
+        "peak_rss_kb_so_far": 126644
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.369,
+        "end_s": 0.37,
+        "peak_rss_kb_so_far": 126644
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.37,
+        "end_s": 0.371,
+        "peak_rss_kb_so_far": 126644
+      },
+      {
+        "phase": "finite",
+        "start_s": 0.371,
+        "end_s": 0.783,
+        "peak_rss_kb_so_far": 127156
+      }
+    ],
+    "smt": {
+      "checks": 93,
+      "seconds": 0.169,
+      "max_s": 0.005,
+      "sat": 49,
+      "unsat": 44,
+      "unknown": 0
+    },
+    "cpu_user_s": 4.73,
+    "cpu_sys_s": 0.16,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 8,
+    "table_states": 16,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 2,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 16,
+      "edges": 64,
+      "good": 8,
+      "winning_states": 8
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "user": 1,
+      "account": 1,
+      "card": 1,
+      "ccacct": 4,
+      "clireq": 1,
+      "ccorder": 1,
+      "astatus": 0,
+      "cstatus": 0,
+      "aclass": 0,
+      "rstatus": 0,
+      "ostatus": 0,
+      "date": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.001,
+    "reference_decisions_checked": 16,
+    "reference_decisions_match": true,
+    "worker_wall_s": 1.631
+  },
+  {
+    "domain": "airline-menu",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 0.1506214141845703,
+      "fixpoint": 0.0,
+      "boundedness": 0.0015871524810791016,
+      "finite": 0.176253080368042,
+      "lowering": 1.0967254638671875e-05,
+      "one_step": 0.25746989250183105,
+      "guards": 3.600120544433594e-05
+    },
+    "id": "L141/airline-menu/no_cancel_after_flown",
+    "status": "OK",
+    "initial_family": "4-reservations-2-flown",
+    "menu": "airline-menu4",
+    "psi_id": "no_cancel_after_flown",
+    "wall_s": 1.242469372227788,
+    "peak_memory_kb": 351152,
+    "input_fingerprint": "356d5fbe72fdfa18",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "reservation<=4 (no tool creates reservation values); flight<=8 (no tool creates flight values); user<=4 (no tool creates user values); passenger<=10 (no tool creates passenger values); instant<=6 (no tool creates instant values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: flight:8, instant:6, passenger:10, reservation:4, user:4",
+      "finite licence GRANTED: boundedness proved, carrier width {'flight': 8, 'instant': 6, 'passenger': 10, 'reservation': 4, 'user': 4} >= {'flight': 8, 'instant': 6, 'passenger': 10, 'reservation': 4, 'user': 4}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 1.242469372227788,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.151,
+        "peak_rss_kb_so_far": 70240
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.151,
+        "end_s": 0.152,
+        "peak_rss_kb_so_far": 70240
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.155,
+        "end_s": 0.157,
+        "peak_rss_kb_so_far": 70240
+      },
+      {
+        "phase": "finite",
+        "start_s": 0.157,
+        "end_s": 1.19,
+        "peak_rss_kb_so_far": 70240
+      }
+    ],
+    "smt": {
+      "checks": 88,
+      "seconds": 0.155,
+      "max_s": 0.004,
+      "sat": 77,
+      "unsat": 11,
+      "unknown": 0
+    },
+    "cpu_user_s": 1.33,
+    "cpu_sys_s": 0.17,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 4,
+    "table_states": 12,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 4,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 12,
+      "edges": 52,
+      "good": 4,
+      "winning_states": 4
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "reservation": 4,
+      "flight": 8,
+      "user": 4,
+      "passenger": 10,
+      "fdate": 0,
+      "instant": 6,
+      "fstatus": 0,
+      "cabin": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.0,
+    "reference_decisions_checked": 16,
+    "reference_decisions_match": true,
+    "worker_wall_s": 1.936
+  },
+  {
+    "domain": "airline-menu",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 0.1507108211517334,
+      "fixpoint": 0.0,
+      "boundedness": 0.0014226436614990234,
+      "finite": 0.0935065746307373,
+      "lowering": 1.0728836059570312e-05,
+      "one_step": 0.12235021591186523,
+      "guards": 7.05718994140625e-05
+    },
+    "id": "L141G/airline-menu/cancellation_grounds",
+    "status": "OK",
+    "initial_family": "4-reservations-2-flown",
+    "menu": "airline-menu4",
+    "psi_id": "cancellation_grounds",
+    "wall_s": 1.8763794302940369,
+    "peak_memory_kb": 350864,
+    "input_fingerprint": "51ef6c40e6a93f48",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "reservation<=4 (no tool creates reservation values); flight<=8 (no tool creates flight values); user<=4 (no tool creates user values); passenger<=10 (no tool creates passenger values); instant<=6 (no tool creates instant values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: flight:8, instant:6, passenger:10, reservation:4, user:4",
+      "finite licence GRANTED: boundedness proved, carrier width {'flight': 8, 'instant': 6, 'passenger': 10, 'reservation': 4, 'user': 4} >= {'flight': 8, 'instant': 6, 'passenger': 10, 'reservation': 4, 'user': 4}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 1.8763794302940369,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.151,
+        "peak_rss_kb_so_far": 67908
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.152,
+        "end_s": 0.152,
+        "peak_rss_kb_so_far": 67908
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.152,
+        "end_s": 0.154,
+        "peak_rss_kb_so_far": 67908
+      },
+      {
+        "phase": "finite",
+        "start_s": 0.154,
+        "end_s": 1.824,
+        "peak_rss_kb_so_far": 67908
+      }
+    ],
+    "smt": {
+      "checks": 160,
+      "seconds": 0.338,
+      "max_s": 0.005,
+      "sat": 147,
+      "unsat": 13,
+      "unknown": 0
+    },
+    "cpu_user_s": 1.86,
+    "cpu_sys_s": 0.28,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 2,
+    "table_states": 8,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 4,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 8,
+      "edges": 26,
+      "good": 2,
+      "winning_states": 2
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "reservation": 4,
+      "flight": 8,
+      "user": 4,
+      "passenger": 10,
+      "fdate": 0,
+      "instant": 6,
+      "fstatus": 0,
+      "cabin": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.0,
+    "reference_decisions_checked": 16,
+    "reference_decisions_match": true,
+    "worker_wall_s": 2.565
+  },
+  {
+    "domain": "airline-menu",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 0.1507718563079834,
+      "fixpoint": 0.0,
+      "boundedness": 0.0014262199401855469,
+      "finite": 0.7260546684265137,
+      "lowering": 1.3589859008789062e-05,
+      "one_step": 0.7715780735015869,
+      "guards": 3.337860107421875e-05
+    },
+    "id": "L73/airline-menu/at_most_five_passengers",
+    "status": "OK",
+    "initial_family": "4-reservations-2-flown",
+    "menu": "airline-menu4",
+    "psi_id": "at_most_five_passengers",
+    "wall_s": 2.0942284259945154,
+    "peak_memory_kb": 351232,
+    "input_fingerprint": "a8222ee4559e9a73",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "reservation<=4 (no tool creates reservation values); flight<=8 (no tool creates flight values); user<=4 (no tool creates user values); passenger<=10 (no tool creates passenger values); instant<=6 (no tool creates instant values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: flight:8, instant:6, passenger:10, reservation:4, user:4",
+      "finite licence GRANTED: boundedness proved, carrier width {'flight': 8, 'instant': 6, 'passenger': 10, 'reservation': 4, 'user': 4} >= {'flight': 8, 'instant': 6, 'passenger': 10, 'reservation': 4, 'user': 4}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 2.0942284259945154,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.151,
+        "peak_rss_kb_so_far": 68368
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.152,
+        "end_s": 0.155,
+        "peak_rss_kb_so_far": 68368
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.156,
+        "end_s": 0.157,
+        "peak_rss_kb_so_far": 68368
+      },
+      {
+        "phase": "finite",
+        "start_s": 0.157,
+        "end_s": 2.041,
+        "peak_rss_kb_so_far": 68384
+      }
+    ],
+    "smt": {
+      "checks": 54,
+      "seconds": 0.118,
+      "max_s": 0.005,
+      "sat": 43,
+      "unsat": 11,
+      "unknown": 0
+    },
+    "cpu_user_s": 2.18,
+    "cpu_sys_s": 0.17,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 16,
+    "table_states": 16,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 4,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 16,
+      "edges": 208,
+      "good": 16,
+      "winning_states": 16
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "reservation": 4,
+      "flight": 8,
+      "user": 4,
+      "passenger": 10,
+      "fdate": 0,
+      "instant": 6,
+      "fstatus": 0,
+      "cabin": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.0,
+    "reference_decisions_checked": 100,
+    "reference_decisions_match": true,
+    "worker_wall_s": 2.812
+  },
+  {
+    "domain": "airline-pay-menu",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 0.17110943794250488,
+      "fixpoint": 0.0,
+      "boundedness": 0.0015697479248046875,
+      "finite": 0.7544503211975098,
+      "lowering": 1.2636184692382812e-05,
+      "one_step": 0.8610725402832031,
+      "guards": 5.507469177246094e-05
+    },
+    "id": "L78/airline-pay-menu/payment_source_limits",
+    "status": "OK",
+    "initial_family": "4-reservations-2-flown",
+    "menu": "airline-pay-menu4",
+    "psi_id": "payment_source_limits",
+    "wall_s": 2.9363688845187426,
+    "peak_memory_kb": 351788,
+    "input_fingerprint": "04c69f4066eb3575",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "reservation<=4 (no tool creates reservation values); flight<=8 (no tool creates flight values); user<=4 (no tool creates user values); passenger<=10 (no tool creates passenger values); instant<=6 (no tool creates instant values); paymethod<=4 (no tool creates paymethod values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: flight:8, instant:6, passenger:10, paymethod:4, reservation:4, user:4",
+      "finite licence GRANTED: boundedness proved, carrier width {'flight': 8, 'instant': 6, 'passenger': 10, 'paymethod': 4, 'reservation': 4, 'user': 4} >= {'flight': 8, 'instant': 6, 'passenger': 10, 'paymethod': 4, 'reservation': 4, 'user': 4}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 2.9363688845187426,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.172,
+        "peak_rss_kb_so_far": 71384
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.172,
+        "end_s": 0.172,
+        "peak_rss_kb_so_far": 71384
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.173,
+        "end_s": 0.174,
+        "peak_rss_kb_so_far": 71384
+      },
+      {
+        "phase": "finite",
+        "start_s": 0.175,
+        "end_s": 2.885,
+        "peak_rss_kb_so_far": 71888
+      }
+    ],
+    "smt": {
+      "checks": 113,
+      "seconds": 0.282,
+      "max_s": 0.009,
+      "sat": 99,
+      "unsat": 14,
+      "unknown": 0
+    },
+    "cpu_user_s": 3.05,
+    "cpu_sys_s": 0.19,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 16,
+    "table_states": 16,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 4,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 16,
+      "edges": 208,
+      "good": 16,
+      "winning_states": 16
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "reservation": 4,
+      "flight": 8,
+      "user": 4,
+      "passenger": 10,
+      "fdate": 0,
+      "instant": 6,
+      "fstatus": 0,
+      "cabin": 0,
+      "paymethod": 4,
+      "psource": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.0,
+    "reference_decisions_checked": 100,
+    "reference_decisions_match": true,
+    "worker_wall_s": 3.686
+  },
+  {
+    "domain": "telecom-write-scheduled",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 0.6326320171356201,
+      "fixpoint": 0.0,
+      "boundedness": 0.0019023418426513672,
+      "finite": 0.0036580562591552734,
+      "lowering": 1.0013580322265625e-05,
+      "one_step": 0.0025742053985595703,
+      "guards": 8.702278137207031e-05
+    },
+    "id": "TEL-WD-AWAIT",
+    "status": "OK",
+    "initial_family": "whole_db",
+    "menu": "write5",
+    "psi_id": "at_most_one_awaiting_payment",
+    "wall_s": 2.818306103348732,
+    "peak_memory_kb": 351688,
+    "input_fingerprint": "ff07147d06de5f3f",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "customer<=4 (no tool creates customer values); line<=9 (no tool creates line values); bill<=6 (no tool creates bill values); plan<=5 (no tool creates plan values); device<=9 (no tool creates device values); phone<=12 (no tool creates phone values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: bill:6, customer:4, device:9, line:9, phone:12, plan:5",
+      "finite licence GRANTED: boundedness proved, carrier width {'bill': 6, 'customer': 4, 'device': 9, 'line': 9, 'phone': 12, 'plan': 5} >= {'bill': 6, 'customer': 4, 'device': 9, 'line': 9, 'phone': 12, 'plan': 5}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 2.818306103348732,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.634,
+        "peak_rss_kb_so_far": 64000
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.634,
+        "end_s": 0.638,
+        "peak_rss_kb_so_far": 64000
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.639,
+        "end_s": 0.641,
+        "peak_rss_kb_so_far": 64000
+      },
+      {
+        "phase": "finite",
+        "start_s": 0.641,
+        "end_s": 2.766,
+        "peak_rss_kb_so_far": 73568
+      }
+    ],
+    "smt": {
+      "checks": 228,
+      "seconds": 0.802,
+      "max_s": 0.039,
+      "sat": 155,
+      "unsat": 73,
+      "unknown": 0
+    },
+    "cpu_user_s": 2.87,
+    "cpu_sys_s": 0.05,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 1,
+    "table_states": 1,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 5,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 1,
+      "edges": 0,
+      "good": 1,
+      "winning_states": 1
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "customer": 4,
+      "line": 9,
+      "bill": 6,
+      "plan": 5,
+      "device": 9,
+      "phone": 12,
+      "line_status": 0,
+      "bill_status": 0,
+      "account_status": 0,
+      "date": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.001,
+    "reference_decisions_checked": 0,
+    "reference_decisions_match": null,
+    "worker_wall_s": 3.512
+  },
+  {
+    "domain": "telecom-write-scheduled",
+    "synthesis_route": "NONE",
+    "certificate_mechanism": "NONE",
+    "certificate_scope": "NONE",
+    "exact_interface_certified": false,
+    "stabilization_horizon": null,
+    "runtime_representation": "NONE",
+    "outcome": "NO_CERTIFICATE",
+    "one_step_equiv_on_winning": "UNKNOWN",
+    "one_step_equiv_on_scope": "UNKNOWN",
+    "timings": {
+      "static": 0.6387066841125488,
+      "fixpoint": 0.0,
+      "boundedness": 0.0018868446350097656,
+      "finite": 0.002304553985595703
+    },
+    "id": "TEL-WD-L125",
+    "status": "NO_CERTIFICATE",
+    "initial_family": "whole_db",
+    "menu": "write5",
+    "psi_id": "no_service_with_overdue_bill",
+    "wall_s": 0.7008005976676941,
+    "peak_memory_kb": 64296,
+    "input_fingerprint": "009d0b250bbea18a",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "customer<=4 (no tool creates customer values); line<=9 (no tool creates line values); bill<=6 (no tool creates bill values); plan<=5 (no tool creates plan values); device<=9 (no tool creates device values); phone<=12 (no tool creates phone values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: bill:6, customer:4, device:9, line:9, phone:12, plan:5",
+      "finite licence REFUSED: no covered scope could be built",
+      "no certificate: finite licence REFUSED: no covered scope could be built"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 0.7008005976676941,
+    "symbolic_stop": "skipped",
+    "finite_stop": "finite licence REFUSED: no covered scope could be built",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.64,
+        "peak_rss_kb_so_far": 64296
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.64,
+        "end_s": 0.64,
+        "peak_rss_kb_so_far": 64296
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.641,
+        "end_s": 0.642,
+        "peak_rss_kb_so_far": 64296
+      },
+      {
+        "phase": "finite",
+        "start_s": 0.643,
+        "end_s": 0.648,
+        "peak_rss_kb_so_far": 64296
+      }
+    ],
+    "smt": {
+      "checks": 66,
+      "seconds": 0.136,
+      "max_s": 0.004,
+      "sat": 5,
+      "unsat": 61,
+      "unknown": 0
+    },
+    "cpu_user_s": 0.76,
+    "cpu_sys_s": 0.03,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": null,
+    "table_states": null,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 5,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 1,
+      "edges": 0,
+      "good": 0,
+      "winning_states": 0
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "customer": 4,
+      "line": 9,
+      "bill": 6,
+      "plan": 5,
+      "device": 9,
+      "phone": 12,
+      "line_status": 0,
+      "bill_status": 0,
+      "account_status": 0,
+      "date": 0
+    },
+    "worker_wall_s": 0.721
+  },
+  {
+    "id": "airline_pay/payment_source_limits",
+    "status": "TIMEOUT",
+    "exact_interface_certified": false,
+    "wall_s": 1800,
+    "returncode": null,
+    "stderr_log": "../runs/final2/fo_paper/8d8d038938ed4eb5/stderr.log",
+    "progress": {
+      "current": "finite",
+      "t_s": 17.1,
+      "done": [
+        {
+          "phase": "static",
+          "start_s": 0.001,
+          "end_s": 0.077,
+          "peak_rss_kb_so_far": 594536
+        },
+        {
+          "phase": "symbolic",
+          "start_s": 0.077,
+          "end_s": 0.077,
+          "peak_rss_kb_so_far": 594536
+        },
+        {
+          "phase": "boundedness",
+          "start_s": 0.081,
+          "end_s": 16.371,
+          "peak_rss_kb_so_far": 594536
+        }
+      ],
+      "rounds": null
+    },
+    "error": "Worker exceeded the 1800-second wall-clock budget."
+  },
+  {
+    "domain": "appworld_simple_note_M2",
+    "synthesis_route": "NONE",
+    "certificate_mechanism": "NONE",
+    "certificate_scope": "NONE",
+    "exact_interface_certified": false,
+    "stabilization_horizon": null,
+    "runtime_representation": "NONE",
+    "outcome": "NO_CERTIFICATE",
+    "one_step_equiv_on_winning": "UNKNOWN",
+    "one_step_equiv_on_scope": "UNKNOWN",
+    "timings": {
+      "static": 0.17051124572753906,
+      "fixpoint": 0.0,
+      "boundedness": 187.95780324935913
+    },
+    "id": "appworld-simple_note/M2/SN1_no_dangling_owner",
+    "status": "NO_CERTIFICATE",
+    "initial_family": "simple_note-minimised",
+    "menu": "M2",
+    "psi_id": "SN1_no_dangling_owner",
+    "wall_s": 188.1858703289181,
+    "peak_memory_kb": 2149028,
+    "input_fingerprint": "63a8d1f8e6a52f40",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "no capacity provable for sort(s) note after 1 worklist round(s); first unresolved note (tried 3..19); declare a capacity conjunct in the policy to obtain one by construction",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite licence REFUSED: no boundedness certificate; the finite carrier is not provably wide enough",
+      "no certificate: finite licence REFUSED: no boundedness certificate; the finite carrier is not provably wide enough"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 188.1858703289181,
+    "symbolic_stop": "skipped",
+    "finite_stop": "finite licence REFUSED: no boundedness certificate; the finite carrier is not provably wide enough",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.171,
+        "peak_rss_kb_so_far": 203864
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.171,
+        "end_s": 0.172,
+        "peak_rss_kb_so_far": 203864
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.172,
+        "end_s": 188.13,
+        "peak_rss_kb_so_far": 2149028
+      },
+      {
+        "phase": "finite",
+        "start_s": 188.13,
+        "end_s": 188.135,
+        "peak_rss_kb_so_far": 2149028
+      }
+    ],
+    "smt": {
+      "checks": 47,
+      "seconds": 185.661,
+      "max_s": 30.284,
+      "sat": 8,
+      "unsat": 27,
+      "unknown": 12
+    },
+    "cpu_user_s": 184.52,
+    "cpu_sys_s": 5.67,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": null,
+    "table_states": null,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 8,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": null,
+      "edges": null,
+      "good": null,
+      "winning_states": null
+    },
+    "boundedness_proved": false,
+    "boundedness_b": {},
+    "worker_wall_s": 188.198
+  },
+  {
+    "domain": "appworld_simple_note_M2",
+    "synthesis_route": "NONE",
+    "certificate_mechanism": "NONE",
+    "certificate_scope": "NONE",
+    "exact_interface_certified": false,
+    "stabilization_horizon": null,
+    "runtime_representation": "NONE",
+    "outcome": "NO_CERTIFICATE",
+    "one_step_equiv_on_winning": "UNKNOWN",
+    "one_step_equiv_on_scope": "UNKNOWN",
+    "timings": {
+      "static": 0.4166128635406494,
+      "fixpoint": 0.0,
+      "boundedness": 184.35922479629517
+    },
+    "id": "appworld-simple_note/M2/SN2_unique_title_per_user",
+    "status": "NO_CERTIFICATE",
+    "initial_family": "simple_note-minimised",
+    "menu": "M2",
+    "psi_id": "SN2_unique_title_per_user",
+    "wall_s": 184.83426974527538,
+    "peak_memory_kb": 2361476,
+    "input_fingerprint": "a100646e7d63c030",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "no capacity provable for sort(s) note after 1 worklist round(s); first unresolved note (tried 3..19); declare a capacity conjunct in the policy to obtain one by construction",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite licence REFUSED: no boundedness certificate; the finite carrier is not provably wide enough",
+      "no certificate: finite licence REFUSED: no boundedness certificate; the finite carrier is not provably wide enough"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 184.83426974527538,
+    "symbolic_stop": "skipped",
+    "finite_stop": "finite licence REFUSED: no boundedness certificate; the finite carrier is not provably wide enough",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.417,
+        "peak_rss_kb_so_far": 203576
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.418,
+        "end_s": 0.418,
+        "peak_rss_kb_so_far": 203576
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.419,
+        "end_s": 184.779,
+        "peak_rss_kb_so_far": 2361476
+      },
+      {
+        "phase": "finite",
+        "start_s": 184.779,
+        "end_s": 184.784,
+        "peak_rss_kb_so_far": 2361476
+      }
+    ],
+    "smt": {
+      "checks": 47,
+      "seconds": 182.077,
+      "max_s": 26.642,
+      "sat": 8,
+      "unsat": 27,
+      "unknown": 12
+    },
+    "cpu_user_s": 180.01,
+    "cpu_sys_s": 6.83,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": null,
+    "table_states": null,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 8,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": null,
+      "edges": null,
+      "good": null,
+      "winning_states": null
+    },
+    "boundedness_proved": false,
+    "boundedness_b": {},
+    "worker_wall_s": 184.847
+  },
+  {
+    "domain": "appworld_todoist",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 0.9182801246643066,
+      "fixpoint": 0.0,
+      "boundedness": 0.0009055137634277344,
+      "finite": 103.56711006164551,
+      "lowering": 4.792213439941406e-05,
+      "one_step": 8.441643238067627,
+      "guards": 0.00043272972106933594
+    },
+    "id": "appworld-todoist/M0/TD1_assignee_is_collaborator",
+    "status": "OK",
+    "initial_family": "todoist-tiny(keep_projects=1,keep_tasks=1,keep_sections=0)",
+    "menu": "M0",
+    "psi_id": "TD1_assignee_is_collaborator",
+    "wall_s": 152.03379513509572,
+    "peak_memory_kb": 494956,
+    "input_fingerprint": "65433635ede3629f",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "user<=2 (no tool creates user values); project<=2 (no tool creates project values); task<=3 (no tool creates task values); section<=1 (no tool creates section values); invite<=1 (no tool creates invite values); pname<=3 (no tool creates pname values); sname<=2 (no tool creates sname values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: invite:1, pname:3, project:2, section:1, sname:2, task:3, user:2",
+      "finite licence GRANTED: boundedness proved, carrier width {'invite': 1, 'pname': 3, 'project': 2, 'section': 1, 'sname': 2, 'task': 3, 'user': 2} >= {'invite': 1, 'pname': 3, 'project': 2, 'section': 1, 'sname': 2, 'task': 3, 'user': 2}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 152.03379513509572,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.919,
+        "peak_rss_kb_so_far": 195452
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.919,
+        "end_s": 0.92,
+        "peak_rss_kb_so_far": 195452
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.92,
+        "end_s": 0.921,
+        "peak_rss_kb_so_far": 195452
+      },
+      {
+        "phase": "finite",
+        "start_s": 0.922,
+        "end_s": 151.981,
+        "peak_rss_kb_so_far": 217212
+      }
+    ],
+    "smt": {
+      "checks": 1340,
+      "seconds": 7.089,
+      "max_s": 0.029,
+      "sat": 1173,
+      "unsat": 167,
+      "unknown": 0
+    },
+    "cpu_user_s": 161.24,
+    "cpu_sys_s": 0.34,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 300,
+    "table_states": 435,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 15,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 435,
+      "edges": 7335,
+      "good": 300,
+      "winning_states": 300
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "user": 2,
+      "project": 2,
+      "task": 3,
+      "section": 1,
+      "invite": 1,
+      "pname": 3,
+      "sname": 2
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.046,
+    "reference_decisions_checked": 0,
+    "reference_decisions_match": null,
+    "worker_wall_s": 153.209
+  },
+  {
+    "domain": "appworld_todoist",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 0.9183554649353027,
+      "fixpoint": 0.0,
+      "boundedness": 0.0009264945983886719,
+      "finite": 152.26723957061768,
+      "lowering": 4.863739013671875e-05,
+      "one_step": 12.388672828674316,
+      "guards": 0.0003647804260253906
+    },
+    "id": "appworld-todoist/M0/TD2_section_in_project",
+    "status": "OK",
+    "initial_family": "todoist-tiny(keep_projects=1,keep_tasks=1,keep_sections=0)",
+    "menu": "M0",
+    "psi_id": "TD2_section_in_project",
+    "wall_s": 191.51350923255086,
+    "peak_memory_kb": 492816,
+    "input_fingerprint": "2d1902200da906d7",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "user<=2 (no tool creates user values); project<=2 (no tool creates project values); task<=3 (no tool creates task values); section<=1 (no tool creates section values); invite<=1 (no tool creates invite values); pname<=3 (no tool creates pname values); sname<=2 (no tool creates sname values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: invite:1, pname:3, project:2, section:1, sname:2, task:3, user:2",
+      "finite licence GRANTED: boundedness proved, carrier width {'invite': 1, 'pname': 3, 'project': 2, 'section': 1, 'sname': 2, 'task': 3, 'user': 2} >= {'invite': 1, 'pname': 3, 'project': 2, 'section': 1, 'sname': 2, 'task': 3, 'user': 2}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 191.51350923255086,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.919,
+        "peak_rss_kb_so_far": 195092
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.92,
+        "end_s": 0.92,
+        "peak_rss_kb_so_far": 195092
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.924,
+        "end_s": 0.925,
+        "peak_rss_kb_so_far": 195092
+      },
+      {
+        "phase": "finite",
+        "start_s": 0.925,
+        "end_s": 191.46,
+        "peak_rss_kb_so_far": 214036
+      }
+    ],
+    "smt": {
+      "checks": 973,
+      "seconds": 3.943,
+      "max_s": 0.02,
+      "sat": 809,
+      "unsat": 164,
+      "unknown": 0
+    },
+    "cpu_user_s": 200.82,
+    "cpu_sys_s": 0.3,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 435,
+    "table_states": 435,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 15,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 435,
+      "edges": 10563,
+      "good": 435,
+      "winning_states": 435
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "user": 2,
+      "project": 2,
+      "task": 3,
+      "section": 1,
+      "invite": 1,
+      "pname": 3,
+      "sname": 2
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.045,
+    "reference_decisions_checked": 0,
+    "reference_decisions_match": null,
+    "worker_wall_s": 192.724
+  },
+  {
+    "domain": "appworld_todoist",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 0.9432482719421387,
+      "fixpoint": 0.0,
+      "boundedness": 0.001046895980834961,
+      "finite": 151.60945320129395,
+      "lowering": 4.935264587402344e-05,
+      "one_step": 12.001281023025513,
+      "guards": 0.00031375885009765625
+    },
+    "id": "appworld-todoist/M0/TD3_owner_is_collaborator",
+    "status": "OK",
+    "initial_family": "todoist-tiny(keep_projects=1,keep_tasks=1,keep_sections=0)",
+    "menu": "M0",
+    "psi_id": "TD3_owner_is_collaborator",
+    "wall_s": 187.35732214339077,
+    "peak_memory_kb": 492496,
+    "input_fingerprint": "b498d2d224ed10e7",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "user<=2 (no tool creates user values); project<=2 (no tool creates project values); task<=3 (no tool creates task values); section<=1 (no tool creates section values); invite<=1 (no tool creates invite values); pname<=3 (no tool creates pname values); sname<=2 (no tool creates sname values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: invite:1, pname:3, project:2, section:1, sname:2, task:3, user:2",
+      "finite licence GRANTED: boundedness proved, carrier width {'invite': 1, 'pname': 3, 'project': 2, 'section': 1, 'sname': 2, 'task': 3, 'user': 2} >= {'invite': 1, 'pname': 3, 'project': 2, 'section': 1, 'sname': 2, 'task': 3, 'user': 2}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 187.35732214339077,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.944,
+        "peak_rss_kb_so_far": 195988
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.944,
+        "end_s": 0.945,
+        "peak_rss_kb_so_far": 195988
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.948,
+        "end_s": 0.949,
+        "peak_rss_kb_so_far": 195988
+      },
+      {
+        "phase": "finite",
+        "start_s": 0.95,
+        "end_s": 187.298,
+        "peak_rss_kb_so_far": 213396
+      }
+    ],
+    "smt": {
+      "checks": 951,
+      "seconds": 4.058,
+      "max_s": 0.019,
+      "sat": 801,
+      "unsat": 150,
+      "unknown": 0
+    },
+    "cpu_user_s": 196.97,
+    "cpu_sys_s": 0.3,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 435,
+    "table_states": 435,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 15,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 435,
+      "edges": 10563,
+      "good": 435,
+      "winning_states": 435
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "user": 2,
+      "project": 2,
+      "task": 3,
+      "section": 1,
+      "invite": 1,
+      "pname": 3,
+      "sname": 2
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.045,
+    "reference_decisions_checked": 0,
+    "reference_decisions_match": null,
+    "worker_wall_s": 188.524
+  },
+  {
+    "domain": "appworld_todoist",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 0.9363675117492676,
+      "fixpoint": 0.0,
+      "boundedness": 0.000926971435546875,
+      "finite": 151.26400589942932,
+      "lowering": 4.649162292480469e-05,
+      "one_step": 13.965514659881592,
+      "guards": 0.0007803440093994141
+    },
+    "id": "appworld-todoist/M0/TD4_no_dangling_user",
+    "status": "OK",
+    "initial_family": "todoist-tiny(keep_projects=1,keep_tasks=1,keep_sections=0)",
+    "menu": "M0",
+    "psi_id": "TD4_no_dangling_user",
+    "wall_s": 304.95885051600635,
+    "peak_memory_kb": 528152,
+    "input_fingerprint": "b377fbb6d0c97222",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "user<=2 (no tool creates user values); project<=2 (no tool creates project values); task<=3 (no tool creates task values); section<=1 (no tool creates section values); invite<=1 (no tool creates invite values); pname<=3 (no tool creates pname values); sname<=2 (no tool creates sname values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: invite:1, pname:3, project:2, section:1, sname:2, task:3, user:2",
+      "finite licence GRANTED: boundedness proved, carrier width {'invite': 1, 'pname': 3, 'project': 2, 'section': 1, 'sname': 2, 'task': 3, 'user': 2} >= {'invite': 1, 'pname': 3, 'project': 2, 'section': 1, 'sname': 2, 'task': 3, 'user': 2}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 304.95885051600635,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.937,
+        "peak_rss_kb_so_far": 195804
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.938,
+        "end_s": 0.938,
+        "peak_rss_kb_so_far": 195804
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.942,
+        "end_s": 0.943,
+        "peak_rss_kb_so_far": 195804
+      },
+      {
+        "phase": "finite",
+        "start_s": 0.943,
+        "end_s": 304.9,
+        "peak_rss_kb_so_far": 245468
+      }
+    ],
+    "smt": {
+      "checks": 1955,
+      "seconds": 41.561,
+      "max_s": 0.222,
+      "sat": 1705,
+      "unsat": 229,
+      "unknown": 21
+    },
+    "cpu_user_s": 314.08,
+    "cpu_sys_s": 0.6,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 435,
+    "table_states": 435,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 15,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 435,
+      "edges": 10563,
+      "good": 435,
+      "winning_states": 435
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "user": 2,
+      "project": 2,
+      "task": 3,
+      "section": 1,
+      "invite": 1,
+      "pname": 3,
+      "sname": 2
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.046,
+    "reference_decisions_checked": 0,
+    "reference_decisions_match": null,
+    "worker_wall_s": 306.015
+  },
+  {
+    "domain": "appworld_todoist",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 0.9295346736907959,
+      "fixpoint": 0.0,
+      "boundedness": 0.00093841552734375,
+      "finite": 157.22553253173828,
+      "lowering": 4.696846008300781e-05,
+      "one_step": 12.02414321899414,
+      "guards": 0.0003294944763183594
+    },
+    "id": "appworld-todoist/M0/TD5_inbox_not_shared",
+    "status": "OK",
+    "initial_family": "todoist-tiny(keep_projects=1,keep_tasks=1,keep_sections=0)",
+    "menu": "M0",
+    "psi_id": "TD5_inbox_not_shared",
+    "wall_s": 194.58781611174345,
+    "peak_memory_kb": 492352,
+    "input_fingerprint": "d42f3a9d49e2c90a",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "user<=2 (no tool creates user values); project<=2 (no tool creates project values); task<=3 (no tool creates task values); section<=1 (no tool creates section values); invite<=1 (no tool creates invite values); pname<=3 (no tool creates pname values); sname<=2 (no tool creates sname values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: invite:1, pname:3, project:2, section:1, sname:2, task:3, user:2",
+      "finite licence GRANTED: boundedness proved, carrier width {'invite': 1, 'pname': 3, 'project': 2, 'section': 1, 'sname': 2, 'task': 3, 'user': 2} >= {'invite': 1, 'pname': 3, 'project': 2, 'section': 1, 'sname': 2, 'task': 3, 'user': 2}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 194.58781611174345,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.93,
+        "peak_rss_kb_so_far": 195332
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.931,
+        "end_s": 0.931,
+        "peak_rss_kb_so_far": 195332
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.938,
+        "end_s": 0.939,
+        "peak_rss_kb_so_far": 195332
+      },
+      {
+        "phase": "finite",
+        "start_s": 0.94,
+        "end_s": 194.535,
+        "peak_rss_kb_so_far": 213764
+      }
+    ],
+    "smt": {
+      "checks": 1001,
+      "seconds": 4.194,
+      "max_s": 0.019,
+      "sat": 851,
+      "unsat": 150,
+      "unknown": 0
+    },
+    "cpu_user_s": 203.86,
+    "cpu_sys_s": 0.27,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 435,
+    "table_states": 435,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 15,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 435,
+      "edges": 10563,
+      "good": 435,
+      "winning_states": 435
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "user": 2,
+      "project": 2,
+      "task": 3,
+      "section": 1,
+      "invite": 1,
+      "pname": 3,
+      "sname": 2
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.047,
+    "reference_decisions_checked": 0,
+    "reference_decisions_match": null,
+    "worker_wall_s": 195.772
+  },
+  {
+    "domain": "banking-frozen",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 0.0001437664031982422,
+      "fixpoint": 0.0,
+      "boundedness": 0.0005950927734375,
+      "finite": 0.03423118591308594,
+      "lowering": 8.58306884765625e-06,
+      "one_step": 0.03506278991699219,
+      "guards": 9.059906005859375e-05
+    },
+    "id": "banking/frozen",
+    "status": "OK",
+    "initial_family": "task_084-shipped-initial-state",
+    "menu": "bk-frozen2",
+    "psi_id": "dispute_discipline",
+    "wall_s": 5.467545395717025,
+    "peak_memory_kb": 351804,
+    "input_fingerprint": "48ed96e09b65b135",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "account<=1 (no tool creates account values); txn<=3 (no tool creates txn values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: account:1, txn:3",
+      "finite licence GRANTED: boundedness proved, carrier width {'account': 1, 'txn': 3} >= {'account': 1, 'txn': 3}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 5.467545395717025,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.001,
+        "peak_rss_kb_so_far": 49864
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.001,
+        "end_s": 0.001,
+        "peak_rss_kb_so_far": 49864
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.032,
+        "end_s": 0.032,
+        "peak_rss_kb_so_far": 49864
+      },
+      {
+        "phase": "finite",
+        "start_s": 0.033,
+        "end_s": 5.414,
+        "peak_rss_kb_so_far": 74144
+      }
+    ],
+    "smt": {
+      "checks": 251,
+      "seconds": 1.497,
+      "max_s": 0.108,
+      "sat": 246,
+      "unsat": 5,
+      "unknown": 0
+    },
+    "cpu_user_s": 5.56,
+    "cpu_sys_s": 0.11,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 3,
+    "table_states": 4,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 2,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 4,
+      "edges": 7,
+      "good": 3,
+      "winning_states": 3
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "account": 1,
+      "txn": 3,
+      "day": 0,
+      "txndate": 0,
+      "level": 0,
+      "tier": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.001,
+    "reference_decisions_checked": 4,
+    "reference_decisions_match": true,
+    "worker_wall_s": 6.162
+  },
+  {
+    "domain": "telecom+env+overdue",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "FINITE_TABLE",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "REFUTED",
+    "one_step_equiv_on_scope": "REFUTED",
+    "timings": {
+      "static": 1.5002448558807373,
+      "fixpoint": 0.0,
+      "boundedness": 0.0014824867248535156,
+      "finite": 79.29136729240417,
+      "lowering": 0.00013756752014160156,
+      "one_step": 67.382976770401
+    },
+    "id": "c1min/C1MIN_A_armed",
+    "status": "OK",
+    "initial_family": "fixture:c1_min_d0_armed",
+    "menu": "full15",
+    "psi_id": "no_service_with_overdue_bill",
+    "wall_s": 148.6746592335403,
+    "peak_memory_kb": 466768,
+    "input_fingerprint": "67d28152031defa3",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "customer<=1 (no tool creates customer values); line<=3 (no tool creates line values); bill<=3 (no tool creates bill values); plan<=2 (no tool creates plan values); device<=3 (no tool creates device values); phone<=3 (no tool creates phone values)",
+    "notes_tail": [
+      "Q_psi is NOT provably closed under the uncontrollable interface: the environment may leave the one-step-safe region on its own, so S_1 is not sound and the fixpoint is doing real work",
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: bill:3, customer:1, device:3, line:3, phone:3, plan:2",
+      "finite licence GRANTED: boundedness proved, carrier width {'bill': 3, 'customer': 1, 'device': 3, 'line': 3, 'phone': 3, 'plan': 2} >= {'bill': 3, 'customer': 1, 'device': 3, 'line': 3, 'phone': 3, 'plan': 2}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 148.6746592335403,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 1.501,
+        "peak_rss_kb_so_far": 68248
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 1.501,
+        "end_s": 1.502,
+        "peak_rss_kb_so_far": 68248
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 1.502,
+        "end_s": 1.504,
+        "peak_rss_kb_so_far": 68248
+      },
+      {
+        "phase": "finite",
+        "start_s": 1.504,
+        "end_s": 148.622,
+        "peak_rss_kb_so_far": 168088
+      }
+    ],
+    "smt": {
+      "checks": 161,
+      "seconds": 0.4,
+      "max_s": 0.125,
+      "sat": 1,
+      "unsat": 160,
+      "unknown": 0
+    },
+    "cpu_user_s": 148.67,
+    "cpu_sys_s": 0.1,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 1232,
+    "table_states": 1632,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 15,
+    "n_uncontrollable": 2,
+    "arena": {
+      "states": 1632,
+      "edges": 39504,
+      "good": 1232,
+      "winning_states": 832
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "customer": 1,
+      "line": 3,
+      "bill": 3,
+      "plan": 2,
+      "device": 3,
+      "phone": 3,
+      "line_status": 0,
+      "bill_status": 0,
+      "account_status": 0,
+      "date": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.001,
+    "reference_decisions_checked": 200,
+    "reference_decisions_match": true,
+    "worker_wall_s": 150.246
+  },
+  {
+    "domain": "telecom+overdue",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "FINITE_TABLE",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "REFUTED",
+    "one_step_equiv_on_scope": "REFUTED",
+    "timings": {
+      "static": 1.3289647102355957,
+      "fixpoint": 0.0,
+      "boundedness": 0.0014815330505371094,
+      "finite": 26.043769359588623,
+      "lowering": 6.389617919921875e-05,
+      "one_step": 23.044894695281982
+    },
+    "id": "c1min/C1MIN_B_armed",
+    "status": "OK",
+    "initial_family": "fixture:c1_min_d0_armed",
+    "menu": "full15",
+    "psi_id": "no_service_with_overdue_bill",
+    "wall_s": 50.63751244917512,
+    "peak_memory_kb": 395428,
+    "input_fingerprint": "1f5c2bc06bc28065",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "customer<=1 (no tool creates customer values); line<=3 (no tool creates line values); bill<=3 (no tool creates bill values); plan<=2 (no tool creates plan values); device<=3 (no tool creates device values); phone<=3 (no tool creates phone values)",
+    "notes_tail": [
+      "Q_psi is NOT provably closed under the uncontrollable interface: the environment may leave the one-step-safe region on its own, so S_1 is not sound and the fixpoint is doing real work",
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: bill:3, customer:1, device:3, line:3, phone:3, plan:2",
+      "finite licence GRANTED: boundedness proved, carrier width {'bill': 3, 'customer': 1, 'device': 3, 'line': 3, 'phone': 3, 'plan': 2} >= {'bill': 3, 'customer': 1, 'device': 3, 'line': 3, 'phone': 3, 'plan': 2}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 50.63751244917512,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 1.33,
+        "peak_rss_kb_so_far": 66848
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 1.33,
+        "end_s": 1.334,
+        "peak_rss_kb_so_far": 66848
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 1.335,
+        "end_s": 1.337,
+        "peak_rss_kb_so_far": 66848
+      },
+      {
+        "phase": "finite",
+        "start_s": 1.337,
+        "end_s": 50.581,
+        "peak_rss_kb_so_far": 106272
+      }
+    ],
+    "smt": {
+      "checks": 149,
+      "seconds": 0.319,
+      "max_s": 0.062,
+      "sat": 1,
+      "unsat": 148,
+      "unknown": 0
+    },
+    "cpu_user_s": 50.65,
+    "cpu_sys_s": 0.07,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 432,
+    "table_states": 672,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 15,
+    "n_uncontrollable": 1,
+    "arena": {
+      "states": 672,
+      "edges": 13584,
+      "good": 432,
+      "winning_states": 192
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "customer": 1,
+      "line": 3,
+      "bill": 3,
+      "plan": 2,
+      "device": 3,
+      "phone": 3,
+      "line_status": 0,
+      "bill_status": 0,
+      "account_status": 0,
+      "date": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.001,
+    "reference_decisions_checked": 200,
+    "reference_decisions_match": true,
+    "worker_wall_s": 51.731
+  },
+  {
+    "domain": "dcb084-C1_frozen",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 0.00015687942504882812,
+      "fixpoint": 0.0,
+      "boundedness": 0.0005245208740234375,
+      "finite": 0.03611922264099121,
+      "lowering": 1.239776611328125e-05,
+      "one_step": 0.03684353828430176,
+      "guards": 9.655952453613281e-05
+    },
+    "id": "dcb084/C1_frozen",
+    "status": "OK",
+    "initial_family": "task_084-shipped-initial-state",
+    "menu": "dcb-c1",
+    "psi_id": "dispute_discipline",
+    "wall_s": 6.40918986313045,
+    "peak_memory_kb": 351924,
+    "input_fingerprint": "15d08c7b52b5361b",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "account<=1 (no tool creates account values); txn<=3 (no tool creates txn values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: account:1, txn:3",
+      "finite licence GRANTED: boundedness proved, carrier width {'account': 1, 'txn': 3} >= {'account': 1, 'txn': 3}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 6.40918986313045,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.001,
+        "peak_rss_kb_so_far": 49836
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.001,
+        "end_s": 0.001,
+        "peak_rss_kb_so_far": 49836
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.002,
+        "end_s": 0.003,
+        "peak_rss_kb_so_far": 49836
+      },
+      {
+        "phase": "finite",
+        "start_s": 0.003,
+        "end_s": 6.355,
+        "peak_rss_kb_so_far": 186032
+      }
+    ],
+    "smt": {
+      "checks": 251,
+      "seconds": 2.39,
+      "max_s": 0.822,
+      "sat": 246,
+      "unsat": 5,
+      "unknown": 0
+    },
+    "cpu_user_s": 6.48,
+    "cpu_sys_s": 0.16,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 3,
+    "table_states": 4,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 2,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 4,
+      "edges": 7,
+      "good": 3,
+      "winning_states": 3
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "account": 1,
+      "txn": 3,
+      "day": 0,
+      "txndate": 0,
+      "level": 0,
+      "tier": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.001,
+    "reference_decisions_checked": 4,
+    "reference_decisions_match": true,
+    "worker_wall_s": 7.093
+  },
+  {
+    "domain": "dcb084-C2_tick_controllable",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 0.00017690658569335938,
+      "fixpoint": 0.0,
+      "boundedness": 0.0005130767822265625,
+      "finite": 2.4486289024353027,
+      "lowering": 3.504753112792969e-05,
+      "one_step": 2.4525516033172607,
+      "guards": 0.00017452239990234375
+    },
+    "id": "dcb084/C2_tick_controllable",
+    "status": "OK",
+    "initial_family": "task_084-shipped-initial-state",
+    "menu": "dcb-c2",
+    "psi_id": "dispute_discipline",
+    "wall_s": 19.750912060961127,
+    "peak_memory_kb": 524228,
+    "input_fingerprint": "9946272b44e97c5a",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "account<=1 (no tool creates account values); txn<=3 (no tool creates txn values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: account:1, txn:3",
+      "finite licence GRANTED: boundedness proved, carrier width {'account': 1, 'txn': 3} >= {'account': 1, 'txn': 3}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 19.750912060961127,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.001,
+        "peak_rss_kb_so_far": 49812
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.001,
+        "end_s": 0.001,
+        "peak_rss_kb_so_far": 49812
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.005,
+        "end_s": 0.005,
+        "peak_rss_kb_so_far": 49812
+      },
+      {
+        "phase": "finite",
+        "start_s": 0.006,
+        "end_s": 19.697,
+        "peak_rss_kb_so_far": 524228
+      }
+    ],
+    "smt": {
+      "checks": 515,
+      "seconds": 5.988,
+      "max_s": 2.099,
+      "sat": 487,
+      "unsat": 27,
+      "unknown": 1
+    },
+    "cpu_user_s": 19.54,
+    "cpu_sys_s": 0.44,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 200,
+    "table_states": 259,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 4,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 259,
+      "edges": 420,
+      "good": 200,
+      "winning_states": 200
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "account": 1,
+      "txn": 3,
+      "day": 0,
+      "txndate": 0,
+      "level": 0,
+      "tier": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.001,
+    "reference_decisions_checked": 193,
+    "reference_decisions_match": true,
+    "worker_wall_s": 20.684
+  },
+  {
+    "domain": "telecom+env",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 1.300950527191162,
+      "fixpoint": 0.0,
+      "boundedness": 0.0016376972198486328,
+      "finite": 313.34867668151855,
+      "lowering": 0.0002849102020263672,
+      "one_step": 287.28633213043213,
+      "guards": 0.00021958351135253906
+    },
+    "id": "telecom-env/no_service_with_overdue_bill",
+    "status": "OK",
+    "initial_family": "C1002",
+    "menu": "full15",
+    "psi_id": "no_service_with_overdue_bill",
+    "wall_s": 608.75516339764,
+    "peak_memory_kb": 651940,
+    "input_fingerprint": "7e5c4e0f94174953",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "customer<=1 (no tool creates customer values); line<=5 (no tool creates line values); bill<=2 (no tool creates bill values); plan<=1 (no tool creates plan values); device<=5 (no tool creates device values); phone<=6 (no tool creates phone values)",
+    "notes_tail": [
+      "Q_psi is provably closed under the uncontrollable interface: the uncontrollable conjunct of F_psi is vacuous, so the collapse of prop:stutter survives here",
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: bill:2, customer:1, device:5, line:5, phone:6, plan:1",
+      "finite licence GRANTED: boundedness proved, carrier width {'bill': 2, 'customer': 1, 'device': 5, 'line': 5, 'phone': 6, 'plan': 1} >= {'bill': 2, 'customer': 1, 'device': 5, 'line': 5, 'phone': 6, 'plan': 1}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 608.75516339764,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 1.302,
+        "peak_rss_kb_so_far": 68204
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 1.302,
+        "end_s": 1.302,
+        "peak_rss_kb_so_far": 68204
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 1.306,
+        "end_s": 1.308,
+        "peak_rss_kb_so_far": 68204
+      },
+      {
+        "phase": "finite",
+        "start_s": 1.308,
+        "end_s": 608.702,
+        "peak_rss_kb_so_far": 357804
+      }
+    ],
+    "smt": {
+      "checks": 573,
+      "seconds": 1.669,
+      "max_s": 0.037,
+      "sat": 403,
+      "unsat": 170,
+      "unknown": 0
+    },
+    "cpu_user_s": 607.87,
+    "cpu_sys_s": 1.12,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 3136,
+    "table_states": 3456,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 15,
+    "n_uncontrollable": 1,
+    "arena": {
+      "states": 3456,
+      "edges": 139040,
+      "good": 3136,
+      "winning_states": 3136
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "customer": 1,
+      "line": 5,
+      "bill": 2,
+      "plan": 1,
+      "device": 5,
+      "phone": 6,
+      "line_status": 0,
+      "bill_status": 0,
+      "account_status": 0,
+      "date": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.001,
+    "reference_decisions_checked": 120,
+    "reference_decisions_match": true,
+    "worker_wall_s": 611.398
+  },
+  {
+    "domain": "telecom+env",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 1.3138902187347412,
+      "fixpoint": 0.0,
+      "boundedness": 0.0015552043914794922,
+      "finite": 312.69270753860474,
+      "lowering": 0.00028443336486816406,
+      "one_step": 329.3231749534607,
+      "guards": 0.00031375885009765625
+    },
+    "id": "telecom-env/suspension_discipline",
+    "status": "OK",
+    "initial_family": "C1002",
+    "menu": "full15",
+    "psi_id": "suspension_discipline",
+    "wall_s": 655.2130928318948,
+    "peak_memory_kb": 655008,
+    "input_fingerprint": "1a74ee0aa6e83e9c",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "customer<=1 (no tool creates customer values); line<=5 (no tool creates line values); bill<=2 (no tool creates bill values); plan<=1 (no tool creates plan values); device<=5 (no tool creates device values); phone<=6 (no tool creates phone values)",
+    "notes_tail": [
+      "Q_psi is provably closed under the uncontrollable interface: the uncontrollable conjunct of F_psi is vacuous, so the collapse of prop:stutter survives here",
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: bill:2, customer:1, device:5, line:5, phone:6, plan:1",
+      "finite licence GRANTED: boundedness proved, carrier width {'bill': 2, 'customer': 1, 'device': 5, 'line': 5, 'phone': 6, 'plan': 1} >= {'bill': 2, 'customer': 1, 'device': 5, 'line': 5, 'phone': 6, 'plan': 1}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 655.2130928318948,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 1.315,
+        "peak_rss_kb_so_far": 67808
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 1.315,
+        "end_s": 1.315,
+        "peak_rss_kb_so_far": 67808
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 1.316,
+        "end_s": 1.317,
+        "peak_rss_kb_so_far": 67808
+      },
+      {
+        "phase": "finite",
+        "start_s": 1.318,
+        "end_s": 655.159,
+        "peak_rss_kb_so_far": 364060
+      }
+    ],
+    "smt": {
+      "checks": 903,
+      "seconds": 4.021,
+      "max_s": 0.052,
+      "sat": 723,
+      "unsat": 180,
+      "unknown": 0
+    },
+    "cpu_user_s": 655.08,
+    "cpu_sys_s": 0.34,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 3136,
+    "table_states": 3456,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 15,
+    "n_uncontrollable": 1,
+    "arena": {
+      "states": 3456,
+      "edges": 139040,
+      "good": 3136,
+      "winning_states": 3136
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "customer": 1,
+      "line": 5,
+      "bill": 2,
+      "plan": 1,
+      "device": 5,
+      "phone": 6,
+      "line_status": 0,
+      "bill_status": 0,
+      "account_status": 0,
+      "date": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.001,
+    "reference_decisions_checked": 120,
+    "reference_decisions_match": true,
+    "worker_wall_s": 658.167
+  },
+  {
+    "domain": "telecom",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 1.1312651634216309,
+      "fixpoint": 0.0,
+      "boundedness": 0.0015418529510498047,
+      "finite": 289.53949999809265,
+      "lowering": 0.00026917457580566406,
+      "one_step": 248.45606398582458,
+      "guards": 0.00010848045349121094
+    },
+    "id": "telecom-full/at_most_one_awaiting_payment",
+    "status": "OK",
+    "initial_family": "C1002",
+    "menu": "full15",
+    "psi_id": "at_most_one_awaiting_payment",
+    "wall_s": 542.6376006118953,
+    "peak_memory_kb": 627936,
+    "input_fingerprint": "b46c73e3cdbf8fa5",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "customer<=1 (no tool creates customer values); line<=5 (no tool creates line values); bill<=2 (no tool creates bill values); plan<=1 (no tool creates plan values); device<=5 (no tool creates device values); phone<=6 (no tool creates phone values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: bill:2, customer:1, device:5, line:5, phone:6, plan:1",
+      "finite licence GRANTED: boundedness proved, carrier width {'bill': 2, 'customer': 1, 'device': 5, 'line': 5, 'phone': 6, 'plan': 1} >= {'bill': 2, 'customer': 1, 'device': 5, 'line': 5, 'phone': 6, 'plan': 1}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 542.6376006118953,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 1.132,
+        "peak_rss_kb_so_far": 66268
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 1.132,
+        "end_s": 1.132,
+        "peak_rss_kb_so_far": 66268
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 1.136,
+        "end_s": 1.138,
+        "peak_rss_kb_so_far": 66268
+      },
+      {
+        "phase": "finite",
+        "start_s": 1.138,
+        "end_s": 542.584,
+        "peak_rss_kb_so_far": 333560
+      }
+    ],
+    "smt": {
+      "checks": 294,
+      "seconds": 0.612,
+      "max_s": 0.005,
+      "sat": 147,
+      "unsat": 147,
+      "unknown": 0
+    },
+    "cpu_user_s": 541.55,
+    "cpu_sys_s": 1.29,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 3072,
+    "table_states": 3072,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 15,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 3072,
+      "edges": 134144,
+      "good": 3072,
+      "winning_states": 3072
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "customer": 1,
+      "line": 5,
+      "bill": 2,
+      "plan": 1,
+      "device": 5,
+      "phone": 6,
+      "line_status": 0,
+      "bill_status": 0,
+      "account_status": 0,
+      "date": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.001,
+    "reference_decisions_checked": 100,
+    "reference_decisions_match": true,
+    "worker_wall_s": 545.343
+  },
+  {
+    "domain": "telecom",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 1.1360783576965332,
+      "fixpoint": 0.0,
+      "boundedness": 0.001787424087524414,
+      "finite": 308.26847553253174,
+      "lowering": 0.0002582073211669922,
+      "one_step": 289.6133689880371,
+      "guards": 0.0001678466796875
+    },
+    "id": "telecom-full/no_service_past_contract_end",
+    "status": "OK",
+    "initial_family": "C1002",
+    "menu": "full15",
+    "psi_id": "no_service_past_contract_end",
+    "wall_s": 605.2007210049778,
+    "peak_memory_kb": 628288,
+    "input_fingerprint": "e9678a7790cc830c",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "customer<=1 (no tool creates customer values); line<=5 (no tool creates line values); bill<=2 (no tool creates bill values); plan<=1 (no tool creates plan values); device<=5 (no tool creates device values); phone<=6 (no tool creates phone values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: bill:2, customer:1, device:5, line:5, phone:6, plan:1",
+      "finite licence GRANTED: boundedness proved, carrier width {'bill': 2, 'customer': 1, 'device': 5, 'line': 5, 'phone': 6, 'plan': 1} >= {'bill': 2, 'customer': 1, 'device': 5, 'line': 5, 'phone': 6, 'plan': 1}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 605.2007210049778,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 1.137,
+        "peak_rss_kb_so_far": 66260
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 1.137,
+        "end_s": 1.137,
+        "peak_rss_kb_so_far": 66260
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 1.141,
+        "end_s": 1.143,
+        "peak_rss_kb_so_far": 66260
+      },
+      {
+        "phase": "finite",
+        "start_s": 1.144,
+        "end_s": 605.146,
+        "peak_rss_kb_so_far": 333716
+      }
+    ],
+    "smt": {
+      "checks": 444,
+      "seconds": 1.112,
+      "max_s": 0.007,
+      "sat": 298,
+      "unsat": 146,
+      "unknown": 0
+    },
+    "cpu_user_s": 602.75,
+    "cpu_sys_s": 2.68,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 3072,
+    "table_states": 3072,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 15,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 3072,
+      "edges": 134144,
+      "good": 3072,
+      "winning_states": 3072
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "customer": 1,
+      "line": 5,
+      "bill": 2,
+      "plan": 1,
+      "device": 5,
+      "phone": 6,
+      "line_status": 0,
+      "bill_status": 0,
+      "account_status": 0,
+      "date": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.001,
+    "reference_decisions_checked": 100,
+    "reference_decisions_match": true,
+    "worker_wall_s": 607.986
+  },
+  {
+    "domain": "telecom",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 1.1245033740997314,
+      "fixpoint": 0.0,
+      "boundedness": 0.0015518665313720703,
+      "finite": 101.70305490493774,
+      "lowering": 0.00011229515075683594,
+      "one_step": 94.95892190933228,
+      "guards": 0.0001983642578125
+    },
+    "id": "telecom-full/no_service_with_overdue_bill",
+    "status": "OK",
+    "initial_family": "C1002",
+    "menu": "full15",
+    "psi_id": "no_service_with_overdue_bill",
+    "wall_s": 206.4232469201088,
+    "peak_memory_kb": 468288,
+    "input_fingerprint": "2349a0e8290121e1",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "customer<=1 (no tool creates customer values); line<=5 (no tool creates line values); bill<=2 (no tool creates bill values); plan<=1 (no tool creates plan values); device<=5 (no tool creates device values); phone<=6 (no tool creates phone values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: bill:2, customer:1, device:5, line:5, phone:6, plan:1",
+      "finite licence GRANTED: boundedness proved, carrier width {'bill': 2, 'customer': 1, 'device': 5, 'line': 5, 'phone': 6, 'plan': 1} >= {'bill': 2, 'customer': 1, 'device': 5, 'line': 5, 'phone': 6, 'plan': 1}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 206.4232469201088,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 1.125,
+        "peak_rss_kb_so_far": 65684
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 1.126,
+        "end_s": 1.133,
+        "peak_rss_kb_so_far": 65684
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 1.133,
+        "end_s": 1.135,
+        "peak_rss_kb_so_far": 65684
+      },
+      {
+        "phase": "finite",
+        "start_s": 1.135,
+        "end_s": 206.37,
+        "peak_rss_kb_so_far": 179892
+      }
+    ],
+    "smt": {
+      "checks": 560,
+      "seconds": 1.539,
+      "max_s": 0.013,
+      "sat": 403,
+      "unsat": 157,
+      "unknown": 0
+    },
+    "cpu_user_s": 202.87,
+    "cpu_sys_s": 3.78,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 1088,
+    "table_states": 1408,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 15,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 1408,
+      "edges": 46848,
+      "good": 1088,
+      "winning_states": 1088
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "customer": 1,
+      "line": 5,
+      "bill": 2,
+      "plan": 1,
+      "device": 5,
+      "phone": 6,
+      "line_status": 0,
+      "bill_status": 0,
+      "account_status": 0,
+      "date": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.001,
+    "reference_decisions_checked": 150,
+    "reference_decisions_match": true,
+    "worker_wall_s": 207.772
+  },
+  {
+    "domain": "telecom",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 1.1209306716918945,
+      "fixpoint": 0.0,
+      "boundedness": 0.0017769336700439453,
+      "finite": 101.50164103507996,
+      "lowering": 0.00010895729064941406,
+      "one_step": 109.38121891021729,
+      "guards": 0.00031280517578125
+    },
+    "id": "telecom-full/suspension_discipline",
+    "status": "OK",
+    "initial_family": "C1002",
+    "menu": "full15",
+    "psi_id": "suspension_discipline",
+    "wall_s": 223.02915777638555,
+    "peak_memory_kb": 469528,
+    "input_fingerprint": "b8e1b0021bd04b80",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "customer<=1 (no tool creates customer values); line<=5 (no tool creates line values); bill<=2 (no tool creates bill values); plan<=1 (no tool creates plan values); device<=5 (no tool creates device values); phone<=6 (no tool creates phone values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: bill:2, customer:1, device:5, line:5, phone:6, plan:1",
+      "finite licence GRANTED: boundedness proved, carrier width {'bill': 2, 'customer': 1, 'device': 5, 'line': 5, 'phone': 6, 'plan': 1} >= {'bill': 2, 'customer': 1, 'device': 5, 'line': 5, 'phone': 6, 'plan': 1}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 223.02915777638555,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 1.122,
+        "peak_rss_kb_so_far": 66264
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 1.122,
+        "end_s": 1.122,
+        "peak_rss_kb_so_far": 66264
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 1.127,
+        "end_s": 1.128,
+        "peak_rss_kb_so_far": 66264
+      },
+      {
+        "phase": "finite",
+        "start_s": 1.129,
+        "end_s": 222.976,
+        "peak_rss_kb_so_far": 183448
+      }
+    ],
+    "smt": {
+      "checks": 890,
+      "seconds": 3.812,
+      "max_s": 0.018,
+      "sat": 723,
+      "unsat": 167,
+      "unknown": 0
+    },
+    "cpu_user_s": 222.72,
+    "cpu_sys_s": 0.56,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 1088,
+    "table_states": 1408,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 15,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 1408,
+      "edges": 46848,
+      "good": 1088,
+      "winning_states": 1088
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "customer": 1,
+      "line": 5,
+      "bill": 2,
+      "plan": 1,
+      "device": 5,
+      "phone": 6,
+      "line_status": 0,
+      "bill_status": 0,
+      "account_status": 0,
+      "date": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.001,
+    "reference_decisions_checked": 150,
+    "reference_decisions_match": true,
+    "worker_wall_s": 224.421
+  },
+  {
+    "domain": "telecom",
+    "synthesis_route": "FINITE_CERTIFIED",
+    "certificate_mechanism": "FINITE_GAME_LIFT",
+    "certificate_scope": "CERTIFIED_FINITE",
+    "exact_interface_certified": true,
+    "stabilization_horizon": null,
+    "runtime_representation": "ONE_STEP",
+    "outcome": "OK",
+    "one_step_equiv_on_winning": "PROVED",
+    "one_step_equiv_on_scope": "PROVED",
+    "timings": {
+      "static": 1.121213436126709,
+      "fixpoint": 0.0,
+      "boundedness": 0.0017368793487548828,
+      "finite": 195.72574663162231,
+      "lowering": 0.00025343894958496094,
+      "one_step": 174.807049036026,
+      "guards": 0.00022864341735839844
+    },
+    "id": "telecom-full/suspension_has_cause",
+    "status": "OK",
+    "initial_family": "C1002",
+    "menu": "full15",
+    "psi_id": "suspension_has_cause",
+    "wall_s": 377.15231065265834,
+    "peak_memory_kb": 594476,
+    "input_fingerprint": "68502b2f005836a8",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "customer<=1 (no tool creates customer values); line<=5 (no tool creates line values); bill<=2 (no tool creates bill values); plan<=1 (no tool creates plan values); device<=5 (no tool creates device values); phone<=6 (no tool creates phone values)",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite domain U_f derived from the boundedness certificate: bill:2, customer:1, device:5, line:5, phone:6, plan:1",
+      "finite licence GRANTED: boundedness proved, carrier width {'bill': 2, 'customer': 1, 'device': 5, 'line': 5, 'phone': 6, 'plan': 1} >= {'bill': 2, 'customer': 1, 'device': 5, 'line': 5, 'phone': 6, 'plan': 1}, quotient built, covered scope present; renaming BY_CONSTRUCTION"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 377.15231065265834,
+    "symbolic_stop": "skipped",
+    "finite_stop": "certified",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 1.122,
+        "peak_rss_kb_so_far": 67712
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 1.122,
+        "end_s": 1.122,
+        "peak_rss_kb_so_far": 67712
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 1.126,
+        "end_s": 1.128,
+        "peak_rss_kb_so_far": 67712
+      },
+      {
+        "phase": "finite",
+        "start_s": 1.129,
+        "end_s": 377.099,
+        "peak_rss_kb_so_far": 310912
+      }
+    ],
+    "smt": {
+      "checks": 613,
+      "seconds": 1.579,
+      "max_s": 0.007,
+      "sat": 456,
+      "unsat": 157,
+      "unknown": 0
+    },
+    "cpu_user_s": 377.15,
+    "cpu_sys_s": 0.23,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": 2080,
+    "table_states": 3072,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 15,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": 3072,
+      "edges": 91488,
+      "good": 2080,
+      "winning_states": 2080
+    },
+    "boundedness_proved": true,
+    "boundedness_b": {
+      "customer": 1,
+      "line": 5,
+      "bill": 2,
+      "plan": 1,
+      "device": 5,
+      "phone": 6,
+      "line_status": 0,
+      "bill_status": 0,
+      "account_status": 0,
+      "date": 0
+    },
+    "initial_states_winning": [
+      true
+    ],
+    "initial_check_s": 0.001,
+    "reference_decisions_checked": 134,
+    "reference_decisions_match": true,
+    "worker_wall_s": 379.486
+  },
+  {
+    "domain": "workbench-cal",
+    "synthesis_route": "NONE",
+    "certificate_mechanism": "NONE",
+    "certificate_scope": "NONE",
+    "exact_interface_certified": false,
+    "stabilization_horizon": null,
+    "runtime_representation": "NONE",
+    "outcome": "NO_CERTIFICATE",
+    "one_step_equiv_on_winning": "UNKNOWN",
+    "one_step_equiv_on_scope": "UNKNOWN",
+    "timings": {
+      "static": 0.00025153160095214844,
+      "fixpoint": 0.0,
+      "boundedness": 1205.6082146167755
+    },
+    "id": "wb-cal/WB1_event_participant_in_directory",
+    "status": "NO_CERTIFICATE",
+    "initial_family": "wb-slice:full",
+    "menu": "wb-cal-full",
+    "psi_id": "WB1_event_participant_in_directory",
+    "wall_s": 1205.6711074281484,
+    "peak_memory_kb": 6787916,
+    "input_fingerprint": "07330bfb9ecc9821",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "no capacity provable for sort(s) event, email after 1 worklist round(s); first unresolved event (tried 4..20); declare a capacity conjunct in the policy to obtain one by construction",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite licence REFUSED: no boundedness certificate; the finite carrier is not provably wide enough",
+      "no certificate: finite licence REFUSED: no boundedness certificate; the finite carrier is not provably wide enough"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 1205.6711074281484,
+    "symbolic_stop": "skipped",
+    "finite_stop": "finite licence REFUSED: no boundedness certificate; the finite carrier is not provably wide enough",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.001,
+        "peak_rss_kb_so_far": 80188
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.001,
+        "end_s": 0.001,
+        "peak_rss_kb_so_far": 80188
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.005,
+        "end_s": 1205.613,
+        "peak_rss_kb_so_far": 6787916
+      },
+      {
+        "phase": "finite",
+        "start_s": 1205.614,
+        "end_s": 1205.615,
+        "peak_rss_kb_so_far": 6787916
+      }
+    ],
+    "smt": {
+      "checks": 189,
+      "seconds": 1128.137,
+      "max_s": 157.513,
+      "sat": 13,
+      "unsat": 152,
+      "unknown": 24
+    },
+    "cpu_user_s": 1166.03,
+    "cpu_sys_s": 43.64,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": null,
+    "table_states": null,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 11,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": null,
+      "edges": null,
+      "good": null,
+      "winning_states": null
+    },
+    "boundedness_proved": false,
+    "boundedness_b": {},
+    "worker_wall_s": 1205.687
+  },
+  {
+    "id": "wb-crm/WB2_crm_assignee_in_directory",
+    "status": "TIMEOUT",
+    "exact_interface_certified": false,
+    "wall_s": 1800,
+    "returncode": null,
+    "stderr_log": "../runs/final2/fo_paper/a595a5d78e105c50/stderr.log",
+    "progress": {
+      "current": "boundedness",
+      "t_s": 0.0,
+      "done": [
+        {
+          "phase": "static",
+          "start_s": 0.001,
+          "end_s": 0.001,
+          "peak_rss_kb_so_far": 81232
+        },
+        {
+          "phase": "symbolic",
+          "start_s": 0.001,
+          "end_s": 0.001,
+          "peak_rss_kb_so_far": 81232
+        }
+      ],
+      "rounds": null
+    },
+    "error": "Worker exceeded the 1800-second wall-clock budget."
+  },
+  {
+    "id": "wb-crm/WB3_customer_email_unique",
+    "status": "TIMEOUT",
+    "exact_interface_certified": false,
+    "wall_s": 1800,
+    "returncode": null,
+    "stderr_log": "../runs/final2/fo_paper/844ee4877805c12a/stderr.log",
+    "progress": {
+      "current": "boundedness",
+      "t_s": 0.0,
+      "done": [
+        {
+          "phase": "static",
+          "start_s": 0.001,
+          "end_s": 0.001,
+          "peak_rss_kb_so_far": 81088
+        },
+        {
+          "phase": "symbolic",
+          "start_s": 0.001,
+          "end_s": 0.002,
+          "peak_rss_kb_so_far": 81088
+        }
+      ],
+      "rounds": null
+    },
+    "error": "Worker exceeded the 1800-second wall-clock budget."
+  },
+  {
+    "id": "wb-crm/WB5_status_in_catalogue",
+    "status": "TIMEOUT",
+    "exact_interface_certified": false,
+    "wall_s": 1800,
+    "returncode": null,
+    "stderr_log": "../runs/final2/fo_paper/7ef11d643b11f68f/stderr.log",
+    "progress": {
+      "current": "boundedness",
+      "t_s": 0.0,
+      "done": [
+        {
+          "phase": "static",
+          "start_s": 0.001,
+          "end_s": 0.001,
+          "peak_rss_kb_so_far": 81024
+        },
+        {
+          "phase": "symbolic",
+          "start_s": 0.001,
+          "end_s": 0.002,
+          "peak_rss_kb_so_far": 81024
+        }
+      ],
+      "rounds": null
+    },
+    "error": "Worker exceeded the 1800-second wall-clock budget."
+  },
+  {
+    "id": "wb-crm/WB6_product_interest_in_catalogue",
+    "status": "TIMEOUT",
+    "exact_interface_certified": false,
+    "wall_s": 1800,
+    "returncode": null,
+    "stderr_log": "../runs/final2/fo_paper/76bd44dcefe2937a/stderr.log",
+    "progress": {
+      "current": "boundedness",
+      "t_s": 0.0,
+      "done": [
+        {
+          "phase": "static",
+          "start_s": 0.001,
+          "end_s": 0.001,
+          "peak_rss_kb_so_far": 81076
+        },
+        {
+          "phase": "symbolic",
+          "start_s": 0.001,
+          "end_s": 0.001,
+          "peak_rss_kb_so_far": 81076
+        }
+      ],
+      "rounds": null
+    },
+    "error": "Worker exceeded the 1800-second wall-clock budget."
+  },
+  {
+    "domain": "workbench-pm",
+    "synthesis_route": "NONE",
+    "certificate_mechanism": "NONE",
+    "certificate_scope": "NONE",
+    "exact_interface_certified": false,
+    "stabilization_horizon": null,
+    "runtime_representation": "NONE",
+    "outcome": "NO_CERTIFICATE",
+    "one_step_equiv_on_winning": "UNKNOWN",
+    "one_step_equiv_on_scope": "UNKNOWN",
+    "timings": {
+      "static": 0.0002334117889404297,
+      "fixpoint": 0.0,
+      "boundedness": 319.8534052371979
+    },
+    "id": "wb-pm/WB4_task_assignee_in_directory",
+    "status": "NO_CERTIFICATE",
+    "initial_family": "wb-slice:full",
+    "menu": "wb-pm-full",
+    "psi_id": "WB4_task_assignee_in_directory",
+    "wall_s": 319.9246176239103,
+    "peak_memory_kb": 5282768,
+    "input_fingerprint": "b5328208867b2eed",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "no capacity provable for sort(s) task after 1 worklist round(s); first unresolved task (tried 4..20); declare a capacity conjunct in the policy to obtain one by construction",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite licence REFUSED: no boundedness certificate; the finite carrier is not provably wide enough",
+      "no certificate: finite licence REFUSED: no boundedness certificate; the finite carrier is not provably wide enough"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 319.9246176239103,
+    "symbolic_stop": "skipped",
+    "finite_stop": "finite licence REFUSED: no boundedness certificate; the finite carrier is not provably wide enough",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.001,
+        "peak_rss_kb_so_far": 81336
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.001,
+        "end_s": 0.001,
+        "peak_rss_kb_so_far": 81336
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.009,
+        "end_s": 319.862,
+        "peak_rss_kb_so_far": 5282768
+      },
+      {
+        "phase": "finite",
+        "start_s": 319.863,
+        "end_s": 319.867,
+        "peak_rss_kb_so_far": 5282768
+      }
+    ],
+    "smt": {
+      "checks": 151,
+      "seconds": 298.572,
+      "max_s": 72.319,
+      "sat": 6,
+      "unsat": 133,
+      "unknown": 12
+    },
+    "cpu_user_s": 312.36,
+    "cpu_sys_s": 11.6,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": null,
+    "table_states": null,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 10,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": null,
+      "edges": null,
+      "good": null,
+      "winning_states": null
+    },
+    "boundedness_proved": false,
+    "boundedness_b": {},
+    "worker_wall_s": 319.941
+  },
+  {
+    "domain": "workbench-pm",
+    "synthesis_route": "NONE",
+    "certificate_mechanism": "NONE",
+    "certificate_scope": "NONE",
+    "exact_interface_certified": false,
+    "stabilization_horizon": null,
+    "runtime_representation": "NONE",
+    "outcome": "NO_CERTIFICATE",
+    "one_step_equiv_on_winning": "UNKNOWN",
+    "one_step_equiv_on_scope": "UNKNOWN",
+    "timings": {
+      "static": 0.00023365020751953125,
+      "fixpoint": 0.0,
+      "boundedness": 318.27805757522583
+    },
+    "id": "wb-pm/WB7_list_in_catalogue",
+    "status": "NO_CERTIFICATE",
+    "initial_family": "wb-slice:full",
+    "menu": "wb-pm-full",
+    "psi_id": "WB7_list_in_catalogue",
+    "wall_s": 318.34397088363767,
+    "peak_memory_kb": 5256940,
+    "input_fingerprint": "647ef89691183e63",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "no capacity provable for sort(s) task after 1 worklist round(s); first unresolved task (tried 4..20); declare a capacity conjunct in the policy to obtain one by construction",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite licence REFUSED: no boundedness certificate; the finite carrier is not provably wide enough",
+      "no certificate: finite licence REFUSED: no boundedness certificate; the finite carrier is not provably wide enough"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 318.34397088363767,
+    "symbolic_stop": "skipped",
+    "finite_stop": "finite licence REFUSED: no boundedness certificate; the finite carrier is not provably wide enough",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.001,
+        "peak_rss_kb_so_far": 80080
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.001,
+        "end_s": 0.001,
+        "peak_rss_kb_so_far": 80080
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.005,
+        "end_s": 318.283,
+        "peak_rss_kb_so_far": 5256940
+      },
+      {
+        "phase": "finite",
+        "start_s": 318.287,
+        "end_s": 318.288,
+        "peak_rss_kb_so_far": 5256940
+      }
+    ],
+    "smt": {
+      "checks": 151,
+      "seconds": 297.163,
+      "max_s": 72.056,
+      "sat": 6,
+      "unsat": 133,
+      "unknown": 12
+    },
+    "cpu_user_s": 311.36,
+    "cpu_sys_s": 11.06,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": null,
+    "table_states": null,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 10,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": null,
+      "edges": null,
+      "good": null,
+      "winning_states": null
+    },
+    "boundedness_proved": false,
+    "boundedness_b": {},
+    "worker_wall_s": 318.359
+  },
+  {
+    "domain": "workbench-pm",
+    "synthesis_route": "NONE",
+    "certificate_mechanism": "NONE",
+    "certificate_scope": "NONE",
+    "exact_interface_certified": false,
+    "stabilization_horizon": null,
+    "runtime_representation": "NONE",
+    "outcome": "NO_CERTIFICATE",
+    "one_step_equiv_on_winning": "UNKNOWN",
+    "one_step_equiv_on_scope": "UNKNOWN",
+    "timings": {
+      "static": 0.0002281665802001953,
+      "fixpoint": 0.0,
+      "boundedness": 327.582239151001
+    },
+    "id": "wb-pm/WB8_board_in_catalogue",
+    "status": "NO_CERTIFICATE",
+    "initial_family": "wb-slice:full",
+    "menu": "wb-pm-full",
+    "psi_id": "WB8_board_in_catalogue",
+    "wall_s": 327.64860690385103,
+    "peak_memory_kb": 5284708,
+    "input_fingerprint": "cc150c402c02e0bc",
+    "ablated": false,
+    "ablation": null,
+    "budget": {
+      "build_arena": true,
+      "max_iters": 6,
+      "max_states": 20000,
+      "measure_deployment": true,
+      "one_step_check": true,
+      "prefer": "symbolic",
+      "smt_timeout_ms": 30000,
+      "wall_s": 1800,
+      "workers": 16,
+      "measurement_wall_s": 300,
+      "symbolic_phase": false
+    },
+    "optimizations": {
+      "start_at_requirement": true,
+      "decomposed_first_step": true,
+      "deferred_integrity_checks": true,
+      "reorder_size_before_certify": true,
+      "indexed_evaluator": true,
+      "symbolic_wall_s": null,
+      "symbolic_phase": false
+    },
+    "decomposed_k1": null,
+    "boundedness_detail": "no capacity provable for sort(s) task after 1 worklist round(s); first unresolved task (tried 4..20); declare a capacity conjunct in the policy to obtain one by construction",
+    "notes_tail": [
+      "global symbolic phase stopped: symbolic phase skipped (finite-only ablation)",
+      "finite licence REFUSED: no boundedness certificate; the finite carrier is not provably wide enough",
+      "no certificate: finite licence REFUSED: no boundedness certificate; the finite carrier is not provably wide enough"
+    ],
+    "fixpoint": {
+      "certified": false,
+      "level": "NONE",
+      "horizon": null,
+      "detail": "symbolic phase skipped (finite-only ablation)",
+      "stop": "skipped",
+      "k1_refuted": false,
+      "paused_at": null,
+      "iterate_sizes": [],
+      "rounds": []
+    },
+    "synth_wall_s": 327.64860690385103,
+    "symbolic_stop": "skipped",
+    "finite_stop": "finite licence REFUSED: no boundedness certificate; the finite carrier is not provably wide enough",
+    "phase_log": [
+      {
+        "phase": "static",
+        "start_s": 0.001,
+        "end_s": 0.001,
+        "peak_rss_kb_so_far": 80848
+      },
+      {
+        "phase": "symbolic",
+        "start_s": 0.001,
+        "end_s": 0.001,
+        "peak_rss_kb_so_far": 80848
+      },
+      {
+        "phase": "boundedness",
+        "start_s": 0.005,
+        "end_s": 327.587,
+        "peak_rss_kb_so_far": 5284708
+      },
+      {
+        "phase": "finite",
+        "start_s": 327.588,
+        "end_s": 327.592,
+        "peak_rss_kb_so_far": 5284708
+      }
+    ],
+    "smt": {
+      "checks": 151,
+      "seconds": 306.398,
+      "max_s": 73.496,
+      "sat": 6,
+      "unsat": 133,
+      "unknown": 12
+    },
+    "cpu_user_s": 318.07,
+    "cpu_sys_s": 13.64,
+    "guard_size": null,
+    "w_deploy_size": null,
+    "covered_states": null,
+    "table_states": null,
+    "measurement_states": null,
+    "measurement_status": "NONE",
+    "n_controllable": 10,
+    "n_uncontrollable": 0,
+    "arena": {
+      "states": null,
+      "edges": null,
+      "good": null,
+      "winning_states": null
+    },
+    "boundedness_proved": false,
+    "boundedness_b": {},
+    "worker_wall_s": 327.664
+  }
+]

@@ -1,0 +1,5946 @@
+{
+  "AP_AM5P_common_expanded": {
+    "facts": 181,
+    "initial_states": 1,
+    "checked": 12,
+    "complete": true,
+    "blocked": 0,
+    "disagree": 0,
+    "frozen_median_ms": 0.383,
+    "frozen_max_ms": 0.438,
+    "planned_median_ms": 0.377,
+    "planned_max_ms": 0.411,
+    "checks": [
+      {
+        "state": 0,
+        "tool": "cancel_reservation",
+        "args": [
+          "I6M8JQ"
+        ],
+        "frozen_s": 0.000347,
+        "planned_s": 0.00036,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "send_certificate",
+        "args": [
+          "amelia_davis_8890"
+        ],
+        "frozen_s": 0.000305,
+        "planned_s": 0.000292,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_baggages",
+        "args": [
+          "I6M8JQ",
+          "B0",
+          "B1",
+          "credit_card_4074252"
+        ],
+        "frozen_s": 0.000417,
+        "planned_s": 0.000377,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_baggages",
+        "args": [
+          "I6M8JQ",
+          "B0",
+          "B1",
+          "credit_card_6738701"
+        ],
+        "frozen_s": 0.000371,
+        "planned_s": 0.000376,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_baggages",
+        "args": [
+          "I6M8JQ",
+          "B1",
+          "B0",
+          "credit_card_5799376"
+        ],
+        "frozen_s": 0.000353,
+        "planned_s": 0.00035,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_baggages",
+        "args": [
+          "I6M8JQ",
+          "B1",
+          "B0",
+          "credit_card_4074252"
+        ],
+        "frozen_s": 0.000354,
+        "planned_s": 0.000354,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_baggages",
+        "args": [
+          "I6M8JQ",
+          "B1",
+          "B1",
+          "credit_card_6738701"
+        ],
+        "frozen_s": 0.000357,
+        "planned_s": 0.000351,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_flights",
+        "args": [
+          "I6M8JQ",
+          "economy",
+          "HAT115",
+          "2024-05-09",
+          "credit_card_4074252"
+        ],
+        "frozen_s": 0.000432,
+        "planned_s": 0.000411,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_flights",
+        "args": [
+          "I6M8JQ",
+          "economy",
+          "HAT115",
+          "2024-05-09",
+          "credit_card_6738701"
+        ],
+        "frozen_s": 0.000404,
+        "planned_s": 0.000409,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_flights",
+        "args": [
+          "I6M8JQ",
+          "economy",
+          "HAT192",
+          "2024-05-09",
+          "credit_card_5799376"
+        ],
+        "frozen_s": 0.000395,
+        "planned_s": 0.000395,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_flights",
+        "args": [
+          "I6M8JQ",
+          "economy",
+          "HAT192",
+          "2024-05-09",
+          "credit_card_6738701"
+        ],
+        "frozen_s": 0.000395,
+        "planned_s": 0.000393,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_flights",
+        "args": [
+          "I6M8JQ",
+          "economy",
+          "HAT115",
+          "2024-05-09",
+          "credit_card_5799376"
+        ],
+        "frozen_s": 0.000438,
+        "planned_s": 0.000402,
+        "permitted": true,
+        "agree": true
+      }
+    ]
+  },
+  "telecom-full/no_service_past_contract_end": {
+    "facts": 233,
+    "initial_states": 1,
+    "checked": 12,
+    "complete": true,
+    "blocked": 0,
+    "disagree": 0,
+    "frozen_median_ms": 0.494,
+    "frozen_max_ms": 0.666,
+    "planned_median_ms": 0.511,
+    "planned_max_ms": 0.599,
+    "checks": [
+      {
+        "state": 0,
+        "tool": "disable_roaming",
+        "args": [
+          "C1002",
+          "L1004"
+        ],
+        "frozen_s": 0.000486,
+        "planned_s": 0.000514,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "disable_roaming",
+        "args": [
+          "C1002",
+          "L1008"
+        ],
+        "frozen_s": 0.000493,
+        "planned_s": 0.000497,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "disable_roaming",
+        "args": [
+          "C1002",
+          "L1006"
+        ],
+        "frozen_s": 0.000495,
+        "planned_s": 0.000507,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "disable_roaming",
+        "args": [
+          "C1002",
+          "L1005"
+        ],
+        "frozen_s": 0.000491,
+        "planned_s": 0.000508,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "disable_roaming",
+        "args": [
+          "C1002",
+          "L1007"
+        ],
+        "frozen_s": 0.000493,
+        "planned_s": 0.000498,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "resume_line",
+        "args": [
+          "C1002",
+          "L1004"
+        ],
+        "frozen_s": 0.000666,
+        "planned_s": 0.000599,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "resume_line",
+        "args": [
+          "C1002",
+          "L1007"
+        ],
+        "frozen_s": 0.000593,
+        "planned_s": 0.000594,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "resume_line",
+        "args": [
+          "C1002",
+          "L1008"
+        ],
+        "frozen_s": 0.000598,
+        "planned_s": 0.000591,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "resume_line",
+        "args": [
+          "C1002",
+          "L1006"
+        ],
+        "frozen_s": 0.000594,
+        "planned_s": 0.000595,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "resume_line",
+        "args": [
+          "C1002",
+          "L1005"
+        ],
+        "frozen_s": 0.000587,
+        "planned_s": 0.000596,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "send_payment_request",
+        "args": [
+          "C1002",
+          "B1004"
+        ],
+        "frozen_s": 0.000458,
+        "planned_s": 0.00045,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "send_payment_request",
+        "args": [
+          "C1002",
+          "B1005"
+        ],
+        "frozen_s": 0.000441,
+        "planned_s": 0.000449,
+        "permitted": true,
+        "agree": true
+      }
+    ]
+  },
+  "wb-pm/WB8_board_in_catalogue": {
+    "facts": 118,
+    "initial_states": 1,
+    "checked": 34,
+    "complete": true,
+    "blocked": 0,
+    "disagree": 0,
+    "frozen_median_ms": 0.397,
+    "frozen_max_ms": 0.81,
+    "planned_median_ms": 0.402,
+    "planned_max_ms": 0.837,
+    "checks": [
+      {
+        "state": 0,
+        "tool": "create_task",
+        "args": [
+          "2023-08-01 09:00:00",
+          "aisha.chen@atlas.com",
+          "Backlog",
+          "2023-08-01 09:00:00",
+          "Back end"
+        ],
+        "frozen_s": 0.000783,
+        "planned_s": 0.000821,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "create_task",
+        "args": [
+          "2023-10-17: Had a call. ",
+          "leila.azizi@atlas.com",
+          "Backlog",
+          "2023-12-13",
+          "Design"
+        ],
+        "frozen_s": 0.000808,
+        "planned_s": 0.000821,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "create_task",
+        "args": [
+          "sync up",
+          "aisha.chen@atlas.com",
+          "Completed",
+          "2023-10-17: Had a call. ",
+          "Design"
+        ],
+        "frozen_s": 0.000793,
+        "planned_s": 0.000808,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "create_task",
+        "args": [
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "carlos.rodriguez@atlas.com",
+          "Completed",
+          "Optimize database query for search functionality",
+          "Design"
+        ],
+        "frozen_s": 0.000791,
+        "planned_s": 0.000837,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "create_task",
+        "args": [
+          "process review",
+          "aisha.chen@atlas.com",
+          "Completed",
+          "Data Security and Compliance Training",
+          "Back end"
+        ],
+        "frozen_s": 0.00081,
+        "planned_s": 0.000814,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_task",
+        "args": [
+          "T#00000037"
+        ],
+        "frozen_s": 0.000371,
+        "planned_s": 0.000284,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_task",
+        "args": [
+          "T#00000061"
+        ],
+        "frozen_s": 0.00034,
+        "planned_s": 0.000288,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_task",
+        "args": [
+          "T#00000093"
+        ],
+        "frozen_s": 0.000332,
+        "planned_s": 0.000279,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_task",
+        "args": [
+          "T#00000149"
+        ],
+        "frozen_s": 0.000334,
+        "planned_s": 0.000276,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_assignee",
+        "args": [
+          "T#00000037",
+          "aisha.chen@atlas.com"
+        ],
+        "frozen_s": 0.000266,
+        "planned_s": 0.000234,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_assignee",
+        "args": [
+          "T#00000037",
+          "fatima.khan@atlas.com"
+        ],
+        "frozen_s": 0.00027,
+        "planned_s": 0.000262,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_assignee",
+        "args": [
+          "T#00000061",
+          "fatima.khan@atlas.com"
+        ],
+        "frozen_s": 0.000364,
+        "planned_s": 0.00036,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_assignee",
+        "args": [
+          "T#00000149",
+          "fatima.khan@atlas.com"
+        ],
+        "frozen_s": 0.000645,
+        "planned_s": 0.000644,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_assignee",
+        "args": [
+          "T#00000093",
+          "aisha.chen@atlas.com"
+        ],
+        "frozen_s": 0.000488,
+        "planned_s": 0.000484,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_board",
+        "args": [
+          "T#00000037",
+          "Design"
+        ],
+        "frozen_s": 0.000512,
+        "planned_s": 0.000494,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_board",
+        "args": [
+          "T#00000093",
+          "Front end"
+        ],
+        "frozen_s": 0.00054,
+        "planned_s": 0.000548,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_board",
+        "args": [
+          "T#00000149",
+          "Design"
+        ],
+        "frozen_s": 0.000584,
+        "planned_s": 0.000591,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_board",
+        "args": [
+          "T#00000149",
+          "Back end"
+        ],
+        "frozen_s": 0.000587,
+        "planned_s": 0.000594,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_board",
+        "args": [
+          "T#00000061",
+          "Front end"
+        ],
+        "frozen_s": 0.000509,
+        "planned_s": 0.000512,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_due",
+        "args": [
+          "T#00000037",
+          "2023-08-01 09:00:00"
+        ],
+        "frozen_s": 0.00026,
+        "planned_s": 0.000223,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_due",
+        "args": [
+          "T#00000093",
+          "sync up"
+        ],
+        "frozen_s": 0.000554,
+        "planned_s": 0.000561,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_due",
+        "args": [
+          "T#00000149",
+          "Jaden White"
+        ],
+        "frozen_s": 0.000705,
+        "planned_s": 0.000702,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_due",
+        "args": [
+          "T#00000149",
+          "Add authentication for email notification"
+        ],
+        "frozen_s": 0.000704,
+        "planned_s": 0.000709,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_due",
+        "args": [
+          "T#00000061",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.000423,
+        "planned_s": 0.000422,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_list",
+        "args": [
+          "T#00000037",
+          "Backlog"
+        ],
+        "frozen_s": 0.000252,
+        "planned_s": 0.000224,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_list",
+        "args": [
+          "T#00000037",
+          "In Review"
+        ],
+        "frozen_s": 0.000236,
+        "planned_s": 0.000234,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_list",
+        "args": [
+          "T#00000149",
+          "In Progress"
+        ],
+        "frozen_s": 0.000306,
+        "planned_s": 0.000304,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_list",
+        "args": [
+          "T#00000061",
+          "Backlog"
+        ],
+        "frozen_s": 0.000265,
+        "planned_s": 0.000253,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_list",
+        "args": [
+          "T#00000149",
+          "In Review"
+        ],
+        "frozen_s": 0.000306,
+        "planned_s": 0.000303,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_name",
+        "args": [
+          "T#00000037",
+          "2023-08-01 09:00:00"
+        ],
+        "frozen_s": 0.000255,
+        "planned_s": 0.000381,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_name",
+        "args": [
+          "T#00000037",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000262,
+        "planned_s": 0.000261,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_name",
+        "args": [
+          "T#00000037",
+          "30"
+        ],
+        "frozen_s": 0.0003,
+        "planned_s": 0.000297,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_name",
+        "args": [
+          "T#00000149",
+          "2023-10-17: Had a call. "
+        ],
+        "frozen_s": 0.000682,
+        "planned_s": 0.000689,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_name",
+        "args": [
+          "T#00000037",
+          "2023-12-13"
+        ],
+        "frozen_s": 0.00029,
+        "planned_s": 0.000278,
+        "permitted": true,
+        "agree": true
+      }
+    ]
+  },
+  "AP_ITIN_common_expanded": {
+    "facts": 181,
+    "initial_states": 1,
+    "checked": 12,
+    "complete": true,
+    "blocked": 5,
+    "disagree": 0,
+    "frozen_median_ms": 0.386,
+    "frozen_max_ms": 0.483,
+    "planned_median_ms": 0.387,
+    "planned_max_ms": 0.426,
+    "checks": [
+      {
+        "state": 0,
+        "tool": "cancel_reservation",
+        "args": [
+          "I6M8JQ"
+        ],
+        "frozen_s": 0.000378,
+        "planned_s": 0.000387,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "send_certificate",
+        "args": [
+          "amelia_davis_8890"
+        ],
+        "frozen_s": 0.00038,
+        "planned_s": 0.00034,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_baggages",
+        "args": [
+          "I6M8JQ",
+          "B0",
+          "B1",
+          "credit_card_4074252"
+        ],
+        "frozen_s": 0.000445,
+        "planned_s": 0.000409,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_baggages",
+        "args": [
+          "I6M8JQ",
+          "B1",
+          "B1",
+          "credit_card_5799376"
+        ],
+        "frozen_s": 0.000387,
+        "planned_s": 0.000383,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_baggages",
+        "args": [
+          "I6M8JQ",
+          "B1",
+          "B0",
+          "credit_card_5799376"
+        ],
+        "frozen_s": 0.000384,
+        "planned_s": 0.000385,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_baggages",
+        "args": [
+          "I6M8JQ",
+          "B0",
+          "B1",
+          "credit_card_6738701"
+        ],
+        "frozen_s": 0.000395,
+        "planned_s": 0.000411,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_baggages",
+        "args": [
+          "I6M8JQ",
+          "B1",
+          "B1",
+          "credit_card_4074252"
+        ],
+        "frozen_s": 0.000384,
+        "planned_s": 0.000386,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_flights",
+        "args": [
+          "I6M8JQ",
+          "economy",
+          "HAT115",
+          "2024-05-09",
+          "credit_card_4074252"
+        ],
+        "frozen_s": 0.000483,
+        "planned_s": 0.000426,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_flights",
+        "args": [
+          "I6M8JQ",
+          "economy",
+          "HAT115",
+          "2024-05-09",
+          "credit_card_6738701"
+        ],
+        "frozen_s": 0.000423,
+        "planned_s": 0.000421,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_flights",
+        "args": [
+          "I6M8JQ",
+          "economy",
+          "HAT192",
+          "2024-05-09",
+          "credit_card_6738701"
+        ],
+        "frozen_s": 0.000394,
+        "planned_s": 0.00038,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_flights",
+        "args": [
+          "I6M8JQ",
+          "economy",
+          "HAT192",
+          "2024-05-09",
+          "credit_card_4074252"
+        ],
+        "frozen_s": 0.000381,
+        "planned_s": 0.000387,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_flights",
+        "args": [
+          "I6M8JQ",
+          "economy",
+          "HAT192",
+          "2024-05-09",
+          "credit_card_5799376"
+        ],
+        "frozen_s": 0.000378,
+        "planned_s": 0.000385,
+        "permitted": false,
+        "agree": true
+      }
+    ]
+  },
+  "wb-cal/WB1_event_participant_in_directory": {
+    "facts": 118,
+    "initial_states": 1,
+    "checked": 38,
+    "complete": true,
+    "blocked": 11,
+    "disagree": 0,
+    "frozen_median_ms": 0.694,
+    "frozen_max_ms": 5.317,
+    "planned_median_ms": 0.412,
+    "planned_max_ms": 5.375,
+    "checks": [
+      {
+        "state": 0,
+        "tool": "create_event",
+        "args": [
+          "2023-08-01 09:00:00",
+          "aisha.chen@atlas.com",
+          "2023-08-01 09:00:00",
+          "2023-08-01 09:00:00"
+        ],
+        "frozen_s": 0.005256,
+        "planned_s": 0.005375,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "create_event",
+        "args": [
+          "2023-11-26: Saw the demo. 2023-11-29: Had a call. 2023-10-27: Had a call. ",
+          "alex.thomas@proenergy",
+          "2023-11-30",
+          "2023-08-02 11:00:00"
+        ],
+        "frozen_s": 0.00437,
+        "planned_s": 0.004418,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "create_event",
+        "args": [
+          "30",
+          "carlos.rodriguez@atlas.com",
+          "2023-11-26: Saw the demo. 2023-11-29: Had a call. 2023-10-27: Had a call. ",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.005317,
+        "planned_s": 0.00537,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "create_event",
+        "args": [
+          "90",
+          "nia.johnson@atlas.com",
+          "2023-08-01 09:00:00",
+          "2023-11-26: Saw the demo. 2023-11-29: Had a call. 2023-10-27: Had a call. "
+        ],
+        "frozen_s": 0.005286,
+        "planned_s": 0.005341,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "create_event",
+        "args": [
+          "2023-08-01 11:30:00",
+          "sofia.santos@atlas.com",
+          "2023-08-02 11:30:00",
+          "2023-12-14"
+        ],
+        "frozen_s": 0.005294,
+        "planned_s": 0.005333,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "create_event_new_participant",
+        "args": [
+          "2023-08-01 09:00:00",
+          "2023-08-01 09:00:00",
+          "2023-08-01 09:00:00"
+        ],
+        "frozen_s": 0.000382,
+        "planned_s": 0.000373,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "create_event_new_participant",
+        "args": [
+          "Add authentication for email notification",
+          "2023-12-14",
+          "30"
+        ],
+        "frozen_s": 0.000376,
+        "planned_s": 0.000372,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "create_event_new_participant",
+        "args": [
+          "2023-12-22",
+          "Product Launch Analysis",
+          "90"
+        ],
+        "frozen_s": 0.000368,
+        "planned_s": 0.000376,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "create_event_new_participant",
+        "args": [
+          "2023-11-27",
+          "2023-12-13",
+          "Alex Thomas"
+        ],
+        "frozen_s": 0.000367,
+        "planned_s": 0.000373,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "create_event_new_participant",
+        "args": [
+          "2023-08-02 11:30:00",
+          "2023-12-22",
+          "process review"
+        ],
+        "frozen_s": 0.000367,
+        "planned_s": 0.00037,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_event",
+        "args": [
+          "E#00000013"
+        ],
+        "frozen_s": 0.00138,
+        "planned_s": 0.000279,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_event",
+        "args": [
+          "E#00000190"
+        ],
+        "frozen_s": 0.001316,
+        "planned_s": 0.000285,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_event",
+        "args": [
+          "E#00000098"
+        ],
+        "frozen_s": 0.001326,
+        "planned_s": 0.000275,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_event",
+        "args": [
+          "E#00000275"
+        ],
+        "frozen_s": 0.001286,
+        "planned_s": 0.000281,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_event_duration",
+        "args": [
+          "E#00000013",
+          "2023-08-01 09:00:00"
+        ],
+        "frozen_s": 0.000458,
+        "planned_s": 0.000227,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_event_duration",
+        "args": [
+          "E#00000190",
+          "Optimize database query for search functionality"
+        ],
+        "frozen_s": 0.000785,
+        "planned_s": 0.00059,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_event_duration",
+        "args": [
+          "E#00000098",
+          "Optimize database query for search functionality"
+        ],
+        "frozen_s": 0.000652,
+        "planned_s": 0.000462,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_event_duration",
+        "args": [
+          "E#00000098",
+          "Data Security and Compliance Training"
+        ],
+        "frozen_s": 0.000656,
+        "planned_s": 0.00045,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_event_duration",
+        "args": [
+          "E#00000275",
+          "Alex Thomas"
+        ],
+        "frozen_s": 0.000946,
+        "planned_s": 0.000752,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_event_name",
+        "args": [
+          "E#00000013",
+          "2023-08-01 09:00:00"
+        ],
+        "frozen_s": 0.000457,
+        "planned_s": 0.000228,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_event_name",
+        "args": [
+          "E#00000190",
+          "2023-10-17: Had a call. "
+        ],
+        "frozen_s": 0.000742,
+        "planned_s": 0.000547,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_event_name",
+        "args": [
+          "E#00000098",
+          "2023-11-30"
+        ],
+        "frozen_s": 0.000634,
+        "planned_s": 0.000434,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_event_name",
+        "args": [
+          "E#00000013",
+          "Jaden White"
+        ],
+        "frozen_s": 0.000545,
+        "planned_s": 0.000351,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_event_name",
+        "args": [
+          "E#00000098",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.000644,
+        "planned_s": 0.000444,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_event_participant",
+        "args": [
+          "E#00000013",
+          "aisha.chen@atlas.com"
+        ],
+        "frozen_s": 0.003231,
+        "planned_s": 0.003253,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_event_participant",
+        "args": [
+          "E#00000098",
+          "alex.thomas@proenergy"
+        ],
+        "frozen_s": 0.001138,
+        "planned_s": 0.001135,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_event_participant",
+        "args": [
+          "E#00000098",
+          "akira.sato@atlas.com"
+        ],
+        "frozen_s": 0.003303,
+        "planned_s": 0.003301,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_event_participant",
+        "args": [
+          "E#00000275",
+          "raj.patel@atlas.com"
+        ],
+        "frozen_s": 0.003517,
+        "planned_s": 0.003541,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_event_participant",
+        "args": [
+          "E#00000275",
+          "amir.ali@atlas.com"
+        ],
+        "frozen_s": 0.003538,
+        "planned_s": 0.003551,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_event_participant_new",
+        "args": [
+          "E#00000013"
+        ],
+        "frozen_s": 0.000159,
+        "planned_s": 0.00015,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_event_participant_new",
+        "args": [
+          "E#00000275"
+        ],
+        "frozen_s": 0.000149,
+        "planned_s": 0.000146,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_event_participant_new",
+        "args": [
+          "E#00000190"
+        ],
+        "frozen_s": 0.000144,
+        "planned_s": 0.000146,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_event_participant_new",
+        "args": [
+          "E#00000098"
+        ],
+        "frozen_s": 0.000147,
+        "planned_s": 0.000143,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_event_start",
+        "args": [
+          "E#00000013",
+          "2023-08-01 11:30:00"
+        ],
+        "frozen_s": 0.000462,
+        "planned_s": 0.000229,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_event_start",
+        "args": [
+          "E#00000190",
+          "2023-08-01 11:30:00"
+        ],
+        "frozen_s": 0.000731,
+        "planned_s": 0.000521,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_event_start",
+        "args": [
+          "E#00000013",
+          "2023-10-15: On holiday. "
+        ],
+        "frozen_s": 0.000443,
+        "planned_s": 0.000227,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_event_start",
+        "args": [
+          "E#00000190",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000737,
+        "planned_s": 0.000531,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_event_start",
+        "args": [
+          "E#00000098",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000605,
+        "planned_s": 0.00039,
+        "permitted": true,
+        "agree": true
+      }
+    ]
+  },
+  "wb-pm/WB7_list_in_catalogue": {
+    "facts": 118,
+    "initial_states": 1,
+    "checked": 34,
+    "complete": true,
+    "blocked": 0,
+    "disagree": 0,
+    "frozen_median_ms": 0.463,
+    "frozen_max_ms": 1.068,
+    "planned_median_ms": 0.449,
+    "planned_max_ms": 1.068,
+    "checks": [
+      {
+        "state": 0,
+        "tool": "create_task",
+        "args": [
+          "2023-08-01 09:00:00",
+          "aisha.chen@atlas.com",
+          "Backlog",
+          "2023-08-01 09:00:00",
+          "Back end"
+        ],
+        "frozen_s": 0.00103,
+        "planned_s": 0.001068,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "create_task",
+        "args": [
+          "2023-08-01 09:00:00",
+          "aisha.chen@atlas.com",
+          "In Progress",
+          "2023-12-13",
+          "Design"
+        ],
+        "frozen_s": 0.001051,
+        "planned_s": 0.001058,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "create_task",
+        "args": [
+          "Alex Thomas",
+          "fatima.khan@atlas.com",
+          "In Progress",
+          "2023-12-13",
+          "Back end"
+        ],
+        "frozen_s": 0.001068,
+        "planned_s": 0.001057,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "create_task",
+        "args": [
+          "Alex Thomas",
+          "aisha.chen@atlas.com",
+          "In Review",
+          "Product Launch Analysis",
+          "Design"
+        ],
+        "frozen_s": 0.001035,
+        "planned_s": 0.001051,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "create_task",
+        "args": [
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "carlos.rodriguez@atlas.com",
+          "In Review",
+          "2023-08-01 11:30:00",
+          "Design"
+        ],
+        "frozen_s": 0.001035,
+        "planned_s": 0.001049,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_task",
+        "args": [
+          "T#00000037"
+        ],
+        "frozen_s": 0.000393,
+        "planned_s": 0.000285,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_task",
+        "args": [
+          "T#00000061"
+        ],
+        "frozen_s": 0.000355,
+        "planned_s": 0.000282,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_task",
+        "args": [
+          "T#00000093"
+        ],
+        "frozen_s": 0.000371,
+        "planned_s": 0.000288,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_task",
+        "args": [
+          "T#00000149"
+        ],
+        "frozen_s": 0.000357,
+        "planned_s": 0.000289,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_assignee",
+        "args": [
+          "T#00000037",
+          "aisha.chen@atlas.com"
+        ],
+        "frozen_s": 0.00028,
+        "planned_s": 0.000236,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_assignee",
+        "args": [
+          "T#00000093",
+          "aisha.chen@atlas.com"
+        ],
+        "frozen_s": 0.000505,
+        "planned_s": 0.000494,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_assignee",
+        "args": [
+          "T#00000061",
+          "carlos.rodriguez@atlas.com"
+        ],
+        "frozen_s": 0.00039,
+        "planned_s": 0.00037,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_assignee",
+        "args": [
+          "T#00000037",
+          "fatima.khan@atlas.com"
+        ],
+        "frozen_s": 0.000284,
+        "planned_s": 0.000269,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_assignee",
+        "args": [
+          "T#00000149",
+          "fatima.khan@atlas.com"
+        ],
+        "frozen_s": 0.000667,
+        "planned_s": 0.000664,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_board",
+        "args": [
+          "T#00000037",
+          "Design"
+        ],
+        "frozen_s": 0.000276,
+        "planned_s": 0.000231,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_board",
+        "args": [
+          "T#00000149",
+          "Design"
+        ],
+        "frozen_s": 0.000318,
+        "planned_s": 0.000303,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_board",
+        "args": [
+          "T#00000093",
+          "Front end"
+        ],
+        "frozen_s": 0.000297,
+        "planned_s": 0.000283,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_board",
+        "args": [
+          "T#00000093",
+          "Design"
+        ],
+        "frozen_s": 0.000292,
+        "planned_s": 0.000276,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_board",
+        "args": [
+          "T#00000061",
+          "Design"
+        ],
+        "frozen_s": 0.000272,
+        "planned_s": 0.000259,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_due",
+        "args": [
+          "T#00000037",
+          "2023-08-01 09:00:00"
+        ],
+        "frozen_s": 0.000267,
+        "planned_s": 0.00023,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_due",
+        "args": [
+          "T#00000061",
+          "2023-10-15: On holiday. "
+        ],
+        "frozen_s": 0.000421,
+        "planned_s": 0.000405,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_due",
+        "args": [
+          "T#00000093",
+          "2023-12-13"
+        ],
+        "frozen_s": 0.000594,
+        "planned_s": 0.000574,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_due",
+        "args": [
+          "T#00000149",
+          "724-857-2625"
+        ],
+        "frozen_s": 0.000738,
+        "planned_s": 0.000723,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_due",
+        "args": [
+          "T#00000093",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000579,
+        "planned_s": 0.000569,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_list",
+        "args": [
+          "T#00000037",
+          "Backlog"
+        ],
+        "frozen_s": 0.000623,
+        "planned_s": 0.000613,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_list",
+        "args": [
+          "T#00000149",
+          "Completed"
+        ],
+        "frozen_s": 0.000712,
+        "planned_s": 0.000723,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_list",
+        "args": [
+          "T#00000037",
+          "In Progress"
+        ],
+        "frozen_s": 0.000595,
+        "planned_s": 0.000611,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_list",
+        "args": [
+          "T#00000149",
+          "In Progress"
+        ],
+        "frozen_s": 0.000704,
+        "planned_s": 0.000717,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_list",
+        "args": [
+          "T#00000061",
+          "In Progress"
+        ],
+        "frozen_s": 0.000622,
+        "planned_s": 0.000629,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_name",
+        "args": [
+          "T#00000037",
+          "2023-08-01 09:00:00"
+        ],
+        "frozen_s": 0.000278,
+        "planned_s": 0.000232,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_name",
+        "args": [
+          "T#00000037",
+          "Alex Thomas"
+        ],
+        "frozen_s": 0.000341,
+        "planned_s": 0.000333,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_name",
+        "args": [
+          "T#00000149",
+          "90"
+        ],
+        "frozen_s": 0.000763,
+        "planned_s": 0.000758,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_name",
+        "args": [
+          "T#00000149",
+          "2023-08-01 11:30:00"
+        ],
+        "frozen_s": 0.000702,
+        "planned_s": 0.00069,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_name",
+        "args": [
+          "T#00000037",
+          "Jaden White"
+        ],
+        "frozen_s": 0.000348,
+        "planned_s": 0.000329,
+        "permitted": true,
+        "agree": true
+      }
+    ]
+  },
+  "appworld-todoist/M0/TD2_section_in_project": {
+    "facts": 40,
+    "initial_states": 1,
+    "checked": 15,
+    "complete": true,
+    "blocked": 0,
+    "disagree": 0,
+    "frozen_median_ms": 0.201,
+    "frozen_max_ms": 0.291,
+    "planned_median_ms": 0.202,
+    "planned_max_ms": 0.263,
+    "checks": [
+      {
+        "state": 0,
+        "tool": "assign_task",
+        "args": [
+          "t1598",
+          "u26"
+        ],
+        "frozen_s": 0.000184,
+        "planned_s": 0.000216,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "assign_task",
+        "args": [
+          "t1603",
+          "u27"
+        ],
+        "frozen_s": 0.000201,
+        "planned_s": 0.000207,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "assign_task",
+        "args": [
+          "t1603",
+          "u26"
+        ],
+        "frozen_s": 0.000253,
+        "planned_s": 0.000263,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "complete_task",
+        "args": [
+          "t1598"
+        ],
+        "frozen_s": 0.000188,
+        "planned_s": 0.000169,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_project",
+        "args": [
+          "p123"
+        ],
+        "frozen_s": 0.000284,
+        "planned_s": 0.00021,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_section",
+        "args": [
+          "s43"
+        ],
+        "frozen_s": 0.000291,
+        "planned_s": 0.000219,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_task",
+        "args": [
+          "t1598"
+        ],
+        "frozen_s": 0.00025,
+        "planned_s": 0.000198,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_task",
+        "args": [
+          "t255"
+        ],
+        "frozen_s": 0.000237,
+        "planned_s": 0.00021,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_task",
+        "args": [
+          "t1603"
+        ],
+        "frozen_s": 0.000221,
+        "planned_s": 0.000203,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "remove_collaborator",
+        "args": [
+          "p123",
+          "u26"
+        ],
+        "frozen_s": 0.000156,
+        "planned_s": 0.000142,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "unassign_task",
+        "args": [
+          "t1598"
+        ],
+        "frozen_s": 0.000207,
+        "planned_s": 0.000194,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "unassign_task",
+        "args": [
+          "t255"
+        ],
+        "frozen_s": 0.000176,
+        "planned_s": 0.000183,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "unassign_task",
+        "args": [
+          "t1603"
+        ],
+        "frozen_s": 0.00019,
+        "planned_s": 0.000202,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "uncomplete_task",
+        "args": [
+          "t1603"
+        ],
+        "frozen_s": 0.000187,
+        "planned_s": 0.000175,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "uncomplete_task",
+        "args": [
+          "t255"
+        ],
+        "frozen_s": 0.000164,
+        "planned_s": 0.000169,
+        "permitted": true,
+        "agree": true
+      }
+    ]
+  },
+  "telecom-full/at_most_one_awaiting_payment": {
+    "facts": 233,
+    "initial_states": 1,
+    "checked": 12,
+    "complete": true,
+    "blocked": 0,
+    "disagree": 0,
+    "frozen_median_ms": 0.258,
+    "frozen_max_ms": 0.31,
+    "planned_median_ms": 0.255,
+    "planned_max_ms": 0.303,
+    "checks": [
+      {
+        "state": 0,
+        "tool": "disable_roaming",
+        "args": [
+          "C1002",
+          "L1004"
+        ],
+        "frozen_s": 0.000281,
+        "planned_s": 0.000303,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "disable_roaming",
+        "args": [
+          "C1002",
+          "L1008"
+        ],
+        "frozen_s": 0.000255,
+        "planned_s": 0.000256,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "disable_roaming",
+        "args": [
+          "C1002",
+          "L1005"
+        ],
+        "frozen_s": 0.000263,
+        "planned_s": 0.000259,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "disable_roaming",
+        "args": [
+          "C1002",
+          "L1006"
+        ],
+        "frozen_s": 0.000264,
+        "planned_s": 0.000264,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "disable_roaming",
+        "args": [
+          "C1002",
+          "L1007"
+        ],
+        "frozen_s": 0.000261,
+        "planned_s": 0.000255,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "resume_line",
+        "args": [
+          "C1002",
+          "L1004"
+        ],
+        "frozen_s": 0.000253,
+        "planned_s": 0.000245,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "resume_line",
+        "args": [
+          "C1002",
+          "L1005"
+        ],
+        "frozen_s": 0.000248,
+        "planned_s": 0.000245,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "resume_line",
+        "args": [
+          "C1002",
+          "L1007"
+        ],
+        "frozen_s": 0.000245,
+        "planned_s": 0.000244,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "resume_line",
+        "args": [
+          "C1002",
+          "L1008"
+        ],
+        "frozen_s": 0.000249,
+        "planned_s": 0.000245,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "resume_line",
+        "args": [
+          "C1002",
+          "L1006"
+        ],
+        "frozen_s": 0.000243,
+        "planned_s": 0.000243,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "send_payment_request",
+        "args": [
+          "C1002",
+          "B1004"
+        ],
+        "frozen_s": 0.00031,
+        "planned_s": 0.000294,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "send_payment_request",
+        "args": [
+          "C1002",
+          "B1005"
+        ],
+        "frozen_s": 0.000289,
+        "planned_s": 0.000295,
+        "permitted": true,
+        "agree": true
+      }
+    ]
+  },
+  "appworld-todoist/M0/TD3_owner_is_collaborator": {
+    "facts": 40,
+    "initial_states": 1,
+    "checked": 15,
+    "complete": true,
+    "blocked": 0,
+    "disagree": 0,
+    "frozen_median_ms": 0.195,
+    "frozen_max_ms": 0.262,
+    "planned_median_ms": 0.138,
+    "planned_max_ms": 0.214,
+    "checks": [
+      {
+        "state": 0,
+        "tool": "assign_task",
+        "args": [
+          "t1598",
+          "u26"
+        ],
+        "frozen_s": 0.000188,
+        "planned_s": 0.000149,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "assign_task",
+        "args": [
+          "t1603",
+          "u27"
+        ],
+        "frozen_s": 0.000203,
+        "planned_s": 0.000157,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "assign_task",
+        "args": [
+          "t1603",
+          "u26"
+        ],
+        "frozen_s": 0.000262,
+        "planned_s": 0.000214,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "complete_task",
+        "args": [
+          "t1598"
+        ],
+        "frozen_s": 0.00013,
+        "planned_s": 0.000118,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_project",
+        "args": [
+          "p123"
+        ],
+        "frozen_s": 0.000231,
+        "planned_s": 0.000181,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_section",
+        "args": [
+          "s43"
+        ],
+        "frozen_s": 0.000218,
+        "planned_s": 0.000143,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_task",
+        "args": [
+          "t1598"
+        ],
+        "frozen_s": 0.000211,
+        "planned_s": 0.000138,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_task",
+        "args": [
+          "t1603"
+        ],
+        "frozen_s": 0.000195,
+        "planned_s": 0.000141,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_task",
+        "args": [
+          "t255"
+        ],
+        "frozen_s": 0.000184,
+        "planned_s": 0.000137,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "remove_collaborator",
+        "args": [
+          "p123",
+          "u26"
+        ],
+        "frozen_s": 0.000208,
+        "planned_s": 0.000138,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "unassign_task",
+        "args": [
+          "t1598"
+        ],
+        "frozen_s": 0.000212,
+        "planned_s": 0.000136,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "unassign_task",
+        "args": [
+          "t255"
+        ],
+        "frozen_s": 0.000181,
+        "planned_s": 0.00013,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "unassign_task",
+        "args": [
+          "t1603"
+        ],
+        "frozen_s": 0.000189,
+        "planned_s": 0.000144,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "uncomplete_task",
+        "args": [
+          "t1603"
+        ],
+        "frozen_s": 0.00013,
+        "planned_s": 0.000126,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "uncomplete_task",
+        "args": [
+          "t255"
+        ],
+        "frozen_s": 0.000114,
+        "planned_s": 0.000118,
+        "permitted": true,
+        "agree": true
+      }
+    ]
+  },
+  "AP_ITIN_teethitin_expanded": {
+    "facts": 356,
+    "initial_states": 1,
+    "checked": 12,
+    "complete": true,
+    "blocked": 5,
+    "disagree": 0,
+    "frozen_median_ms": 0.612,
+    "frozen_max_ms": 0.682,
+    "planned_median_ms": 0.612,
+    "planned_max_ms": 0.648,
+    "checks": [
+      {
+        "state": 0,
+        "tool": "cancel_reservation",
+        "args": [
+          "T1QOBS"
+        ],
+        "frozen_s": 0.0006,
+        "planned_s": 0.000618,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "send_certificate",
+        "args": [
+          "harper_lopez_1489"
+        ],
+        "frozen_s": 0.000616,
+        "planned_s": 0.000563,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_baggages",
+        "args": [
+          "T1QOBS",
+          "B0",
+          "B1",
+          "credit_card_3075831"
+        ],
+        "frozen_s": 0.000682,
+        "planned_s": 0.000648,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_baggages",
+        "args": [
+          "T1QOBS",
+          "B1",
+          "B1",
+          "credit_card_3075831"
+        ],
+        "frozen_s": 0.000616,
+        "planned_s": 0.000616,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_baggages",
+        "args": [
+          "T1QOBS",
+          "B1",
+          "B0",
+          "credit_card_7002293"
+        ],
+        "frozen_s": 0.000611,
+        "planned_s": 0.00062,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_baggages",
+        "args": [
+          "T1QOBS",
+          "B2",
+          "B0",
+          "credit_card_7002293"
+        ],
+        "frozen_s": 0.000614,
+        "planned_s": 0.000622,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_baggages",
+        "args": [
+          "T1QOBS",
+          "B2",
+          "B2",
+          "credit_card_3075831"
+        ],
+        "frozen_s": 0.000649,
+        "planned_s": 0.000614,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_flights",
+        "args": [
+          "T1QOBS",
+          "basic_economy",
+          "HAT001",
+          "2024-05-26",
+          "credit_card_3075831"
+        ],
+        "frozen_s": 0.000675,
+        "planned_s": 0.000611,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_flights",
+        "args": [
+          "T1QOBS",
+          "economy",
+          "HAT002",
+          "2024-05-26",
+          "credit_card_9875103"
+        ],
+        "frozen_s": 0.000576,
+        "planned_s": 0.000581,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_flights",
+        "args": [
+          "T1QOBS",
+          "economy",
+          "HAT001",
+          "2024-05-26",
+          "credit_card_7002293"
+        ],
+        "frozen_s": 0.000577,
+        "planned_s": 0.000577,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_flights",
+        "args": [
+          "T1QOBS",
+          "economy",
+          "HAT002",
+          "2024-05-26",
+          "credit_card_3075831"
+        ],
+        "frozen_s": 0.000577,
+        "planned_s": 0.000576,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_reservation_flights",
+        "args": [
+          "T1QOBS",
+          "business",
+          "HAT002",
+          "2024-05-26",
+          "credit_card_3075831"
+        ],
+        "frozen_s": 0.000578,
+        "planned_s": 0.000573,
+        "permitted": false,
+        "agree": true
+      }
+    ]
+  },
+  "L73/airline-menu/at_most_five_passengers": {
+    "facts": 62,
+    "initial_states": 1,
+    "checked": 4,
+    "complete": true,
+    "blocked": 0,
+    "disagree": 0,
+    "frozen_median_ms": 0.211,
+    "frozen_max_ms": 0.213,
+    "planned_median_ms": 0.216,
+    "planned_max_ms": 0.228,
+    "checks": [
+      {
+        "state": 0,
+        "tool": "cancel_reservation",
+        "args": [
+          "4WQ150"
+        ],
+        "frozen_s": 0.000206,
+        "planned_s": 0.000218,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "cancel_reservation",
+        "args": [
+          "VAAOXJ"
+        ],
+        "frozen_s": 0.000213,
+        "planned_s": 0.000228,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "cancel_reservation",
+        "args": [
+          "I6M8JQ"
+        ],
+        "frozen_s": 0.00021,
+        "planned_s": 0.00021,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "cancel_reservation",
+        "args": [
+          "MLPSXM"
+        ],
+        "frozen_s": 0.000212,
+        "planned_s": 0.000214,
+        "permitted": true,
+        "agree": true
+      }
+    ]
+  },
+  "L78/airline-pay-menu/payment_source_limits": {
+    "facts": 70,
+    "initial_states": 1,
+    "checked": 4,
+    "complete": true,
+    "blocked": 0,
+    "disagree": 0,
+    "frozen_median_ms": 0.299,
+    "frozen_max_ms": 0.304,
+    "planned_median_ms": 0.3,
+    "planned_max_ms": 0.308,
+    "checks": [
+      {
+        "state": 0,
+        "tool": "cancel_reservation",
+        "args": [
+          "4WQ150"
+        ],
+        "frozen_s": 0.00029,
+        "planned_s": 0.000302,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "cancel_reservation",
+        "args": [
+          "I6M8JQ"
+        ],
+        "frozen_s": 0.000304,
+        "planned_s": 0.000299,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "cancel_reservation",
+        "args": [
+          "VAAOXJ"
+        ],
+        "frozen_s": 0.000301,
+        "planned_s": 0.000308,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "cancel_reservation",
+        "args": [
+          "MLPSXM"
+        ],
+        "frozen_s": 0.000297,
+        "planned_s": 0.000298,
+        "permitted": true,
+        "agree": true
+      }
+    ]
+  },
+  "appworld-simple_note/M2/SN2_unique_title_per_user": {
+    "facts": 15,
+    "initial_states": 1,
+    "checked": 11,
+    "complete": true,
+    "blocked": 0,
+    "disagree": 0,
+    "frozen_median_ms": 0.486,
+    "frozen_max_ms": 2.204,
+    "planned_median_ms": 0.346,
+    "planned_max_ms": 2.345,
+    "checks": [
+      {
+        "state": 0,
+        "tool": "create_note",
+        "args": [
+          "nt:PORT3 unused note title",
+          "u1"
+        ],
+        "frozen_s": 0.002204,
+        "planned_s": 0.002345,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_note",
+        "args": [
+          "n1"
+        ],
+        "frozen_s": 0.000495,
+        "planned_s": 0.000345,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_note",
+        "args": [
+          "n6"
+        ],
+        "frozen_s": 0.000461,
+        "planned_s": 0.000337,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_note",
+        "args": [
+          "n8"
+        ],
+        "frozen_s": 0.000486,
+        "planned_s": 0.000334,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "pin_note",
+        "args": [
+          "n1"
+        ],
+        "frozen_s": 0.00042,
+        "planned_s": 0.000334,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "pin_note",
+        "args": [
+          "n6"
+        ],
+        "frozen_s": 0.000392,
+        "planned_s": 0.000351,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "pin_note",
+        "args": [
+          "n8"
+        ],
+        "frozen_s": 0.000396,
+        "planned_s": 0.000346,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "retitle_note",
+        "args": [
+          "n1",
+          "nt:PORT3 unused note title"
+        ],
+        "frozen_s": 0.001105,
+        "planned_s": 0.001133,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "retitle_note",
+        "args": [
+          "n8",
+          "nt:PORT3 unused note title"
+        ],
+        "frozen_s": 0.001132,
+        "planned_s": 0.001187,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "retitle_note",
+        "args": [
+          "n6",
+          "nt:PORT3 unused note title"
+        ],
+        "frozen_s": 0.001104,
+        "planned_s": 0.001162,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "sn_delete_account",
+        "args": [],
+        "frozen_s": 0.000208,
+        "planned_s": 0.000165,
+        "permitted": true,
+        "agree": true
+      }
+    ]
+  },
+  "appworld-todoist/M0/TD1_assignee_is_collaborator": {
+    "facts": 40,
+    "initial_states": 1,
+    "checked": 15,
+    "complete": true,
+    "blocked": 1,
+    "disagree": 0,
+    "frozen_median_ms": 0.28,
+    "frozen_max_ms": 0.359,
+    "planned_median_ms": 0.207,
+    "planned_max_ms": 0.361,
+    "checks": [
+      {
+        "state": 0,
+        "tool": "assign_task",
+        "args": [
+          "t1598",
+          "u26"
+        ],
+        "frozen_s": 0.000282,
+        "planned_s": 0.000312,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "assign_task",
+        "args": [
+          "t1603",
+          "u26"
+        ],
+        "frozen_s": 0.000359,
+        "planned_s": 0.000361,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "assign_task",
+        "args": [
+          "t1603",
+          "u27"
+        ],
+        "frozen_s": 0.000316,
+        "planned_s": 0.00031,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "complete_task",
+        "args": [
+          "t1598"
+        ],
+        "frozen_s": 0.000197,
+        "planned_s": 0.000179,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_project",
+        "args": [
+          "p123"
+        ],
+        "frozen_s": 0.000337,
+        "planned_s": 0.000269,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_section",
+        "args": [
+          "s43"
+        ],
+        "frozen_s": 0.000286,
+        "planned_s": 0.000232,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_task",
+        "args": [
+          "t1598"
+        ],
+        "frozen_s": 0.000299,
+        "planned_s": 0.000207,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_task",
+        "args": [
+          "t255"
+        ],
+        "frozen_s": 0.000247,
+        "planned_s": 0.000207,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_task",
+        "args": [
+          "t1603"
+        ],
+        "frozen_s": 0.000258,
+        "planned_s": 0.000207,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "remove_collaborator",
+        "args": [
+          "p123",
+          "u26"
+        ],
+        "frozen_s": 0.000182,
+        "planned_s": 0.000131,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "unassign_task",
+        "args": [
+          "t1598"
+        ],
+        "frozen_s": 0.0003,
+        "planned_s": 0.0002,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "unassign_task",
+        "args": [
+          "t1603"
+        ],
+        "frozen_s": 0.00028,
+        "planned_s": 0.000205,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "unassign_task",
+        "args": [
+          "t255"
+        ],
+        "frozen_s": 0.000265,
+        "planned_s": 0.000188,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "uncomplete_task",
+        "args": [
+          "t1603"
+        ],
+        "frozen_s": 0.000198,
+        "planned_s": 0.000183,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "uncomplete_task",
+        "args": [
+          "t255"
+        ],
+        "frozen_s": 0.00018,
+        "planned_s": 0.000183,
+        "permitted": true,
+        "agree": true
+      }
+    ]
+  },
+  "wb-crm/WB6_product_interest_in_catalogue": {
+    "facts": 28,
+    "initial_states": 1,
+    "checked": 50,
+    "complete": true,
+    "blocked": 5,
+    "disagree": 0,
+    "frozen_median_ms": 0.164,
+    "frozen_max_ms": 0.685,
+    "planned_median_ms": 0.14,
+    "planned_max_ms": 0.614,
+    "checks": [
+      {
+        "state": 0,
+        "tool": "add_customer",
+        "args": [
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "aisha.chen@atlas.com",
+          "Lead",
+          "aisha.chen@atlas.com",
+          "Consulting",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000558,
+        "planned_s": 0.000594,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer",
+        "args": [
+          "2023-11-30",
+          "lena.schmidt@atlas.com",
+          "Proposal",
+          "taylor.jackson@nanolabs",
+          "Training",
+          "Taylor Jackson"
+        ],
+        "frozen_s": 0.000584,
+        "planned_s": 0.000614,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer",
+        "args": [
+          "2023-11-30",
+          "lena.schmidt@atlas.com",
+          "Proposal",
+          "aisha.chen@atlas.com",
+          "Training",
+          "Taylor Jackson"
+        ],
+        "frozen_s": 0.000595,
+        "planned_s": 0.000587,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer",
+        "args": [
+          "2023-12-22",
+          "aisha.chen@atlas.com",
+          "Qualified",
+          "lena.schmidt@atlas.com",
+          "Hardware",
+          "Taylor Jackson"
+        ],
+        "frozen_s": 0.000582,
+        "planned_s": 0.000588,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer",
+        "args": [
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "lena.schmidt@atlas.com",
+          "Lost",
+          "taylor.jackson@nanolabs",
+          "Services",
+          "Taylor Jackson"
+        ],
+        "frozen_s": 0.000589,
+        "planned_s": 0.000602,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_assignee",
+        "args": [
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "Lead",
+          "aisha.chen@atlas.com",
+          "Consulting",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000634,
+        "planned_s": 0.000606,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_assignee",
+        "args": [
+          "2023-11-30",
+          "Won",
+          "taylor.jackson@nanolabs",
+          "Hardware",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.000591,
+        "planned_s": 0.000603,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_assignee",
+        "args": [
+          "2023-12-22",
+          "Won",
+          "lena.schmidt@atlas.com",
+          "Software",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.000586,
+        "planned_s": 0.000596,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_assignee",
+        "args": [
+          "2023-12-22",
+          "Won",
+          "lena.schmidt@atlas.com",
+          "Hardware",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000588,
+        "planned_s": 0.000594,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_assignee",
+        "args": [
+          "2023-11-30",
+          "Won",
+          "taylor.jackson@nanolabs",
+          "Software",
+          "2023-11-30"
+        ],
+        "frozen_s": 0.000587,
+        "planned_s": 0.000591,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_interest",
+        "args": [
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "aisha.chen@atlas.com",
+          "Lead",
+          "aisha.chen@atlas.com",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000111,
+        "planned_s": 9.8e-05,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_interest",
+        "args": [
+          "Taylor Jackson",
+          "aisha.chen@atlas.com",
+          "Proposal",
+          "aisha.chen@atlas.com",
+          "Taylor Jackson"
+        ],
+        "frozen_s": 9.8e-05,
+        "planned_s": 9.7e-05,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_interest",
+        "args": [
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "aisha.chen@atlas.com",
+          "Proposal",
+          "lena.schmidt@atlas.com",
+          "2023-12-22"
+        ],
+        "frozen_s": 9.7e-05,
+        "planned_s": 9.6e-05,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_interest",
+        "args": [
+          "2023-11-30",
+          "taylor.jackson@nanolabs",
+          "Proposal",
+          "aisha.chen@atlas.com",
+          "2023-11-30"
+        ],
+        "frozen_s": 9.6e-05,
+        "planned_s": 9.7e-05,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_interest",
+        "args": [
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "lena.schmidt@atlas.com",
+          "Proposal",
+          "taylor.jackson@nanolabs",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 9.6e-05,
+        "planned_s": 9.7e-05,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_status",
+        "args": [
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "aisha.chen@atlas.com",
+          "aisha.chen@atlas.com",
+          "Consulting",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000685,
+        "planned_s": 0.000606,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_status",
+        "args": [
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "lena.schmidt@atlas.com",
+          "taylor.jackson@nanolabs",
+          "Hardware",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.000591,
+        "planned_s": 0.000607,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_status",
+        "args": [
+          "2023-12-22",
+          "aisha.chen@atlas.com",
+          "aisha.chen@atlas.com",
+          "Consulting",
+          "Taylor Jackson"
+        ],
+        "frozen_s": 0.000599,
+        "planned_s": 0.000603,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_status",
+        "args": [
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "aisha.chen@atlas.com",
+          "lena.schmidt@atlas.com",
+          "Consulting",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.000599,
+        "planned_s": 0.000603,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_status",
+        "args": [
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "aisha.chen@atlas.com",
+          "lena.schmidt@atlas.com",
+          "Consulting",
+          "Taylor Jackson"
+        ],
+        "frozen_s": 0.000598,
+        "planned_s": 0.000606,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_customer",
+        "args": [
+          "C#00000189"
+        ],
+        "frozen_s": 0.000201,
+        "planned_s": 0.000173,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_assignee",
+        "args": [
+          "C#00000189",
+          "aisha.chen@atlas.com"
+        ],
+        "frozen_s": 0.000166,
+        "planned_s": 0.000132,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_assignee",
+        "args": [
+          "C#00000189",
+          "taylor.jackson@nanolabs"
+        ],
+        "frozen_s": 0.000139,
+        "planned_s": 0.00014,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_assignee_new",
+        "args": [
+          "C#00000189"
+        ],
+        "frozen_s": 0.000216,
+        "planned_s": 0.000182,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_email",
+        "args": [
+          "C#00000189",
+          "aisha.chen@atlas.com"
+        ],
+        "frozen_s": 0.000168,
+        "planned_s": 0.00013,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_email",
+        "args": [
+          "C#00000189",
+          "lena.schmidt@atlas.com"
+        ],
+        "frozen_s": 0.000147,
+        "planned_s": 0.000146,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_follow_up_by",
+        "args": [
+          "C#00000189",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000157,
+        "planned_s": 0.000131,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_follow_up_by",
+        "args": [
+          "C#00000189",
+          "2023-11-30"
+        ],
+        "frozen_s": 0.000149,
+        "planned_s": 0.00014,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_follow_up_by",
+        "args": [
+          "C#00000189",
+          "Taylor Jackson"
+        ],
+        "frozen_s": 0.000146,
+        "planned_s": 0.000139,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_last_contact_date",
+        "args": [
+          "C#00000189",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000166,
+        "planned_s": 0.000132,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_last_contact_date",
+        "args": [
+          "C#00000189",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.000138,
+        "planned_s": 0.000134,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_last_contact_date",
+        "args": [
+          "C#00000189",
+          "Taylor Jackson"
+        ],
+        "frozen_s": 0.00015,
+        "planned_s": 0.000139,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_name",
+        "args": [
+          "C#00000189",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000155,
+        "planned_s": 0.000132,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_name",
+        "args": [
+          "C#00000189",
+          "2023-11-30"
+        ],
+        "frozen_s": 0.000146,
+        "planned_s": 0.00014,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_name",
+        "args": [
+          "C#00000189",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.000146,
+        "planned_s": 0.00014,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_notes",
+        "args": [
+          "C#00000189",
+          "2023-11-30"
+        ],
+        "frozen_s": 0.000162,
+        "planned_s": 0.000129,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_notes",
+        "args": [
+          "C#00000189",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.000137,
+        "planned_s": 0.000128,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_notes",
+        "args": [
+          "C#00000189",
+          "Taylor Jackson"
+        ],
+        "frozen_s": 0.000136,
+        "planned_s": 0.00013,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_phone",
+        "args": [
+          "C#00000189",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000161,
+        "planned_s": 0.000129,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_phone",
+        "args": [
+          "C#00000189",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.000152,
+        "planned_s": 0.000151,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_phone",
+        "args": [
+          "C#00000189",
+          "Taylor Jackson"
+        ],
+        "frozen_s": 0.000154,
+        "planned_s": 0.00015,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_phone",
+        "args": [
+          "C#00000189",
+          "2023-11-30"
+        ],
+        "frozen_s": 0.000149,
+        "planned_s": 0.000139,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_product_interest",
+        "args": [
+          "C#00000189",
+          "Hardware"
+        ],
+        "frozen_s": 0.000226,
+        "planned_s": 0.000211,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_product_interest",
+        "args": [
+          "C#00000189",
+          "Training"
+        ],
+        "frozen_s": 0.000209,
+        "planned_s": 0.000214,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_product_interest",
+        "args": [
+          "C#00000189",
+          "Software"
+        ],
+        "frozen_s": 0.000211,
+        "planned_s": 0.000211,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_product_interest",
+        "args": [
+          "C#00000189",
+          "Services"
+        ],
+        "frozen_s": 0.000211,
+        "planned_s": 0.000212,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_status",
+        "args": [
+          "C#00000189",
+          "Lead"
+        ],
+        "frozen_s": 0.000169,
+        "planned_s": 0.00013,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_status",
+        "args": [
+          "C#00000189",
+          "Won"
+        ],
+        "frozen_s": 0.000139,
+        "planned_s": 0.000137,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_status",
+        "args": [
+          "C#00000189",
+          "Qualified"
+        ],
+        "frozen_s": 0.000149,
+        "planned_s": 0.00014,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_status",
+        "args": [
+          "C#00000189",
+          "Proposal"
+        ],
+        "frozen_s": 0.000142,
+        "planned_s": 0.000133,
+        "permitted": true,
+        "agree": true
+      }
+    ]
+  },
+  "wb-pm/WB4_task_assignee_in_directory": {
+    "facts": 118,
+    "initial_states": 1,
+    "checked": 34,
+    "complete": true,
+    "blocked": 0,
+    "disagree": 0,
+    "frozen_median_ms": 0.78,
+    "frozen_max_ms": 6.407,
+    "planned_median_ms": 0.325,
+    "planned_max_ms": 6.575,
+    "checks": [
+      {
+        "state": 0,
+        "tool": "create_task",
+        "args": [
+          "2023-08-01 09:00:00",
+          "aisha.chen@atlas.com",
+          "Backlog",
+          "2023-08-01 09:00:00",
+          "Back end"
+        ],
+        "frozen_s": 0.006277,
+        "planned_s": 0.006575,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "create_task",
+        "args": [
+          "90",
+          "aisha.chen@atlas.com",
+          "Completed",
+          "Quinn Harris",
+          "Front end"
+        ],
+        "frozen_s": 0.006327,
+        "planned_s": 0.006407,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "create_task",
+        "args": [
+          "process review",
+          "carlos.rodriguez@atlas.com",
+          "In Review",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "Design"
+        ],
+        "frozen_s": 0.006383,
+        "planned_s": 0.006423,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "create_task",
+        "args": [
+          "2023-10-15: On holiday. ",
+          "leila.azizi@atlas.com",
+          "Completed",
+          "2023-12-14",
+          "Back end"
+        ],
+        "frozen_s": 0.006407,
+        "planned_s": 0.006431,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "create_task",
+        "args": [
+          "90",
+          "leila.azizi@atlas.com",
+          "Completed",
+          "2023-11-27",
+          "Design"
+        ],
+        "frozen_s": 0.006396,
+        "planned_s": 0.006441,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_task",
+        "args": [
+          "T#00000037"
+        ],
+        "frozen_s": 0.001501,
+        "planned_s": 0.000294,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_task",
+        "args": [
+          "T#00000149"
+        ],
+        "frozen_s": 0.001398,
+        "planned_s": 0.00029,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_task",
+        "args": [
+          "T#00000093"
+        ],
+        "frozen_s": 0.001381,
+        "planned_s": 0.000295,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_task",
+        "args": [
+          "T#00000061"
+        ],
+        "frozen_s": 0.001392,
+        "planned_s": 0.000287,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_assignee",
+        "args": [
+          "T#00000037",
+          "aisha.chen@atlas.com"
+        ],
+        "frozen_s": 0.00347,
+        "planned_s": 0.00348,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_assignee",
+        "args": [
+          "T#00000037",
+          "leila.azizi@atlas.com"
+        ],
+        "frozen_s": 0.003467,
+        "planned_s": 0.003497,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_assignee",
+        "args": [
+          "T#00000149",
+          "aisha.chen@atlas.com"
+        ],
+        "frozen_s": 0.003775,
+        "planned_s": 0.003845,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_assignee",
+        "args": [
+          "T#00000093",
+          "leila.azizi@atlas.com"
+        ],
+        "frozen_s": 0.003724,
+        "planned_s": 0.003749,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_assignee",
+        "args": [
+          "T#00000061",
+          "carlos.rodriguez@atlas.com"
+        ],
+        "frozen_s": 0.0036,
+        "planned_s": 0.003627,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_board",
+        "args": [
+          "T#00000037",
+          "Design"
+        ],
+        "frozen_s": 0.000474,
+        "planned_s": 0.000237,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_board",
+        "args": [
+          "T#00000149",
+          "Design"
+        ],
+        "frozen_s": 0.000518,
+        "planned_s": 0.000314,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_board",
+        "args": [
+          "T#00000149",
+          "Back end"
+        ],
+        "frozen_s": 0.000515,
+        "planned_s": 0.000306,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_board",
+        "args": [
+          "T#00000061",
+          "Design"
+        ],
+        "frozen_s": 0.000472,
+        "planned_s": 0.000259,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_board",
+        "args": [
+          "T#00000037",
+          "Front end"
+        ],
+        "frozen_s": 0.000444,
+        "planned_s": 0.000235,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_due",
+        "args": [
+          "T#00000037",
+          "2023-08-01 09:00:00"
+        ],
+        "frozen_s": 0.000468,
+        "planned_s": 0.000238,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_due",
+        "args": [
+          "T#00000037",
+          "Quinn Harris"
+        ],
+        "frozen_s": 0.000487,
+        "planned_s": 0.00028,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_due",
+        "args": [
+          "T#00000093",
+          "Jaden White"
+        ],
+        "frozen_s": 0.000783,
+        "planned_s": 0.000589,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_due",
+        "args": [
+          "T#00000093",
+          "Optimize database query for search functionality"
+        ],
+        "frozen_s": 0.000797,
+        "planned_s": 0.000586,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_due",
+        "args": [
+          "T#00000093",
+          "2023-10-15: On holiday. "
+        ],
+        "frozen_s": 0.000776,
+        "planned_s": 0.000564,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_list",
+        "args": [
+          "T#00000037",
+          "Backlog"
+        ],
+        "frozen_s": 0.000474,
+        "planned_s": 0.000236,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_list",
+        "args": [
+          "T#00000037",
+          "In Review"
+        ],
+        "frozen_s": 0.000441,
+        "planned_s": 0.000239,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_list",
+        "args": [
+          "T#00000149",
+          "In Progress"
+        ],
+        "frozen_s": 0.000552,
+        "planned_s": 0.000328,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_list",
+        "args": [
+          "T#00000093",
+          "In Progress"
+        ],
+        "frozen_s": 0.000511,
+        "planned_s": 0.0003,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_list",
+        "args": [
+          "T#00000149",
+          "Completed"
+        ],
+        "frozen_s": 0.000528,
+        "planned_s": 0.000321,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_name",
+        "args": [
+          "T#00000037",
+          "2023-08-01 09:00:00"
+        ],
+        "frozen_s": 0.000466,
+        "planned_s": 0.000239,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_name",
+        "args": [
+          "T#00000037",
+          "process review"
+        ],
+        "frozen_s": 0.000534,
+        "planned_s": 0.000333,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_name",
+        "args": [
+          "T#00000149",
+          "90"
+        ],
+        "frozen_s": 0.000964,
+        "planned_s": 0.000768,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_name",
+        "args": [
+          "T#00000061",
+          "Jaden White"
+        ],
+        "frozen_s": 0.00071,
+        "planned_s": 0.000504,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_task_name",
+        "args": [
+          "T#00000037",
+          "2023-10-17: Had a call. "
+        ],
+        "frozen_s": 0.000477,
+        "planned_s": 0.000273,
+        "permitted": true,
+        "agree": true
+      }
+    ]
+  },
+  "wb-crm/WB5_status_in_catalogue": {
+    "facts": 28,
+    "initial_states": 1,
+    "checked": 50,
+    "complete": true,
+    "blocked": 5,
+    "disagree": 0,
+    "frozen_median_ms": 0.163,
+    "frozen_max_ms": 0.745,
+    "planned_median_ms": 0.141,
+    "planned_max_ms": 0.608,
+    "checks": [
+      {
+        "state": 0,
+        "tool": "add_customer",
+        "args": [
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "aisha.chen@atlas.com",
+          "Lead",
+          "aisha.chen@atlas.com",
+          "Consulting",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000569,
+        "planned_s": 0.000606,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer",
+        "args": [
+          "2023-11-30",
+          "aisha.chen@atlas.com",
+          "Lead",
+          "aisha.chen@atlas.com",
+          "Services",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.000592,
+        "planned_s": 0.000584,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer",
+        "args": [
+          "2023-12-22",
+          "taylor.jackson@nanolabs",
+          "Won",
+          "lena.schmidt@atlas.com",
+          "Software",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000593,
+        "planned_s": 0.000586,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer",
+        "args": [
+          "2023-12-22",
+          "aisha.chen@atlas.com",
+          "Proposal",
+          "aisha.chen@atlas.com",
+          "Training",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000745,
+        "planned_s": 0.000608,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer",
+        "args": [
+          "2023-11-30",
+          "lena.schmidt@atlas.com",
+          "Won",
+          "aisha.chen@atlas.com",
+          "Hardware",
+          "2023-11-30"
+        ],
+        "frozen_s": 0.000591,
+        "planned_s": 0.000602,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_assignee",
+        "args": [
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "Lead",
+          "aisha.chen@atlas.com",
+          "Consulting",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000631,
+        "planned_s": 0.000596,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_assignee",
+        "args": [
+          "Taylor Jackson",
+          "Won",
+          "aisha.chen@atlas.com",
+          "Services",
+          "2023-11-30"
+        ],
+        "frozen_s": 0.000593,
+        "planned_s": 0.000595,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_assignee",
+        "args": [
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "Won",
+          "lena.schmidt@atlas.com",
+          "Software",
+          "2023-11-30"
+        ],
+        "frozen_s": 0.000587,
+        "planned_s": 0.00059,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_assignee",
+        "args": [
+          "2023-11-30",
+          "Lost",
+          "taylor.jackson@nanolabs",
+          "Software",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.000586,
+        "planned_s": 0.000593,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_assignee",
+        "args": [
+          "2023-12-22",
+          "Proposal",
+          "aisha.chen@atlas.com",
+          "Software",
+          "2023-11-30"
+        ],
+        "frozen_s": 0.000581,
+        "planned_s": 0.00059,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_interest",
+        "args": [
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "aisha.chen@atlas.com",
+          "Lead",
+          "aisha.chen@atlas.com",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000631,
+        "planned_s": 0.000605,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_interest",
+        "args": [
+          "2023-12-22",
+          "aisha.chen@atlas.com",
+          "Qualified",
+          "lena.schmidt@atlas.com",
+          "2023-11-30"
+        ],
+        "frozen_s": 0.000593,
+        "planned_s": 0.0006,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_interest",
+        "args": [
+          "2023-12-22",
+          "lena.schmidt@atlas.com",
+          "Qualified",
+          "lena.schmidt@atlas.com",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.000595,
+        "planned_s": 0.000602,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_interest",
+        "args": [
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "taylor.jackson@nanolabs",
+          "Proposal",
+          "taylor.jackson@nanolabs",
+          "Taylor Jackson"
+        ],
+        "frozen_s": 0.000596,
+        "planned_s": 0.000605,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_interest",
+        "args": [
+          "2023-11-30",
+          "lena.schmidt@atlas.com",
+          "Lost",
+          "aisha.chen@atlas.com",
+          "2023-11-30"
+        ],
+        "frozen_s": 0.000593,
+        "planned_s": 0.000607,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_status",
+        "args": [
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "aisha.chen@atlas.com",
+          "aisha.chen@atlas.com",
+          "Consulting",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000106,
+        "planned_s": 9.7e-05,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_status",
+        "args": [
+          "2023-12-22",
+          "aisha.chen@atlas.com",
+          "lena.schmidt@atlas.com",
+          "Training",
+          "2023-11-30"
+        ],
+        "frozen_s": 9.7e-05,
+        "planned_s": 9.7e-05,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_status",
+        "args": [
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "aisha.chen@atlas.com",
+          "lena.schmidt@atlas.com",
+          "Services",
+          "2023-11-30"
+        ],
+        "frozen_s": 9.6e-05,
+        "planned_s": 9.5e-05,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_status",
+        "args": [
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "lena.schmidt@atlas.com",
+          "lena.schmidt@atlas.com",
+          "Hardware",
+          "2023-11-30"
+        ],
+        "frozen_s": 0.000101,
+        "planned_s": 9.6e-05,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_status",
+        "args": [
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "lena.schmidt@atlas.com",
+          "lena.schmidt@atlas.com",
+          "Training",
+          "Taylor Jackson"
+        ],
+        "frozen_s": 9.6e-05,
+        "planned_s": 9.7e-05,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_customer",
+        "args": [
+          "C#00000189"
+        ],
+        "frozen_s": 0.000199,
+        "planned_s": 0.000174,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_assignee",
+        "args": [
+          "C#00000189",
+          "aisha.chen@atlas.com"
+        ],
+        "frozen_s": 0.000179,
+        "planned_s": 0.000138,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_assignee",
+        "args": [
+          "C#00000189",
+          "taylor.jackson@nanolabs"
+        ],
+        "frozen_s": 0.000141,
+        "planned_s": 0.000138,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_assignee_new",
+        "args": [
+          "C#00000189"
+        ],
+        "frozen_s": 0.00022,
+        "planned_s": 0.000185,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_email",
+        "args": [
+          "C#00000189",
+          "aisha.chen@atlas.com"
+        ],
+        "frozen_s": 0.000162,
+        "planned_s": 0.000134,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_email",
+        "args": [
+          "C#00000189",
+          "lena.schmidt@atlas.com"
+        ],
+        "frozen_s": 0.000146,
+        "planned_s": 0.00014,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_follow_up_by",
+        "args": [
+          "C#00000189",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000157,
+        "planned_s": 0.000129,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_follow_up_by",
+        "args": [
+          "C#00000189",
+          "Taylor Jackson"
+        ],
+        "frozen_s": 0.000153,
+        "planned_s": 0.000153,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_follow_up_by",
+        "args": [
+          "C#00000189",
+          "2023-11-30"
+        ],
+        "frozen_s": 0.000148,
+        "planned_s": 0.000136,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_last_contact_date",
+        "args": [
+          "C#00000189",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000163,
+        "planned_s": 0.000128,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_last_contact_date",
+        "args": [
+          "C#00000189",
+          "Taylor Jackson"
+        ],
+        "frozen_s": 0.000142,
+        "planned_s": 0.000139,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_last_contact_date",
+        "args": [
+          "C#00000189",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.00014,
+        "planned_s": 0.000138,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_name",
+        "args": [
+          "C#00000189",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000162,
+        "planned_s": 0.000129,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_name",
+        "args": [
+          "C#00000189",
+          "2023-11-30"
+        ],
+        "frozen_s": 0.00014,
+        "planned_s": 0.000136,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_name",
+        "args": [
+          "C#00000189",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.000147,
+        "planned_s": 0.000143,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_notes",
+        "args": [
+          "C#00000189",
+          "2023-11-30"
+        ],
+        "frozen_s": 0.000171,
+        "planned_s": 0.000129,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_notes",
+        "args": [
+          "C#00000189",
+          "Taylor Jackson"
+        ],
+        "frozen_s": 0.000131,
+        "planned_s": 0.000129,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_notes",
+        "args": [
+          "C#00000189",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.000135,
+        "planned_s": 0.000131,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_phone",
+        "args": [
+          "C#00000189",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000156,
+        "planned_s": 0.000134,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_phone",
+        "args": [
+          "C#00000189",
+          "2023-11-30"
+        ],
+        "frozen_s": 0.000144,
+        "planned_s": 0.000139,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_phone",
+        "args": [
+          "C#00000189",
+          "Taylor Jackson"
+        ],
+        "frozen_s": 0.000149,
+        "planned_s": 0.000147,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_phone",
+        "args": [
+          "C#00000189",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.000152,
+        "planned_s": 0.000147,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_product_interest",
+        "args": [
+          "C#00000189",
+          "Hardware"
+        ],
+        "frozen_s": 0.000168,
+        "planned_s": 0.000133,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_product_interest",
+        "args": [
+          "C#00000189",
+          "Software"
+        ],
+        "frozen_s": 0.000138,
+        "planned_s": 0.000131,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_product_interest",
+        "args": [
+          "C#00000189",
+          "Training"
+        ],
+        "frozen_s": 0.000138,
+        "planned_s": 0.000133,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_product_interest",
+        "args": [
+          "C#00000189",
+          "Services"
+        ],
+        "frozen_s": 0.000136,
+        "planned_s": 0.000135,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_status",
+        "args": [
+          "C#00000189",
+          "Lead"
+        ],
+        "frozen_s": 0.000241,
+        "planned_s": 0.000215,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_status",
+        "args": [
+          "C#00000189",
+          "Qualified"
+        ],
+        "frozen_s": 0.000214,
+        "planned_s": 0.000218,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_status",
+        "args": [
+          "C#00000189",
+          "Proposal"
+        ],
+        "frozen_s": 0.00022,
+        "planned_s": 0.000218,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_status",
+        "args": [
+          "C#00000189",
+          "Won"
+        ],
+        "frozen_s": 0.000213,
+        "planned_s": 0.000224,
+        "permitted": true,
+        "agree": true
+      }
+    ]
+  },
+  "wb-crm/WB2_crm_assignee_in_directory": {
+    "facts": 28,
+    "initial_states": 1,
+    "checked": 50,
+    "complete": true,
+    "blocked": 11,
+    "disagree": 0,
+    "frozen_median_ms": 0.157,
+    "frozen_max_ms": 0.647,
+    "planned_median_ms": 0.141,
+    "planned_max_ms": 0.661,
+    "checks": [
+      {
+        "state": 0,
+        "tool": "add_customer",
+        "args": [
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "aisha.chen@atlas.com",
+          "Lead",
+          "aisha.chen@atlas.com",
+          "Consulting",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.00053,
+        "planned_s": 0.000563,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer",
+        "args": [
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "taylor.jackson@nanolabs",
+          "Qualified",
+          "taylor.jackson@nanolabs",
+          "Hardware",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.000544,
+        "planned_s": 0.000547,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer",
+        "args": [
+          "Taylor Jackson",
+          "taylor.jackson@nanolabs",
+          "Proposal",
+          "aisha.chen@atlas.com",
+          "Consulting",
+          "2023-11-30"
+        ],
+        "frozen_s": 0.000534,
+        "planned_s": 0.000548,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer",
+        "args": [
+          "Taylor Jackson",
+          "taylor.jackson@nanolabs",
+          "Lost",
+          "aisha.chen@atlas.com",
+          "Training",
+          "Taylor Jackson"
+        ],
+        "frozen_s": 0.00053,
+        "planned_s": 0.000549,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer",
+        "args": [
+          "2023-12-22",
+          "aisha.chen@atlas.com",
+          "Proposal",
+          "taylor.jackson@nanolabs",
+          "Software",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.000553,
+        "planned_s": 0.000563,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_assignee",
+        "args": [
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "Lead",
+          "aisha.chen@atlas.com",
+          "Consulting",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 9.6e-05,
+        "planned_s": 8.1e-05,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_assignee",
+        "args": [
+          "2023-12-22",
+          "Qualified",
+          "lena.schmidt@atlas.com",
+          "Software",
+          "2023-11-30"
+        ],
+        "frozen_s": 8.3e-05,
+        "planned_s": 8.6e-05,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_assignee",
+        "args": [
+          "2023-12-22",
+          "Won",
+          "taylor.jackson@nanolabs",
+          "Training",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 8e-05,
+        "planned_s": 8.1e-05,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_assignee",
+        "args": [
+          "2023-12-22",
+          "Qualified",
+          "aisha.chen@atlas.com",
+          "Hardware",
+          "2023-11-30"
+        ],
+        "frozen_s": 8.7e-05,
+        "planned_s": 8.4e-05,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_assignee",
+        "args": [
+          "2023-12-22",
+          "Lost",
+          "lena.schmidt@atlas.com",
+          "Consulting",
+          "2023-11-30"
+        ],
+        "frozen_s": 8.2e-05,
+        "planned_s": 8.6e-05,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_interest",
+        "args": [
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "aisha.chen@atlas.com",
+          "Lead",
+          "aisha.chen@atlas.com",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000591,
+        "planned_s": 0.000561,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_interest",
+        "args": [
+          "2023-12-22",
+          "aisha.chen@atlas.com",
+          "Lead",
+          "aisha.chen@atlas.com",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.000563,
+        "planned_s": 0.000577,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_interest",
+        "args": [
+          "Taylor Jackson",
+          "taylor.jackson@nanolabs",
+          "Qualified",
+          "aisha.chen@atlas.com",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000546,
+        "planned_s": 0.000548,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_interest",
+        "args": [
+          "2023-12-22",
+          "lena.schmidt@atlas.com",
+          "Proposal",
+          "lena.schmidt@atlas.com",
+          "Taylor Jackson"
+        ],
+        "frozen_s": 0.000646,
+        "planned_s": 0.000649,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_interest",
+        "args": [
+          "Taylor Jackson",
+          "lena.schmidt@atlas.com",
+          "Qualified",
+          "taylor.jackson@nanolabs",
+          "2023-11-30"
+        ],
+        "frozen_s": 0.000645,
+        "planned_s": 0.000661,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_status",
+        "args": [
+          "2023-11-07: Had a call. 2023-11-25: Had a call. ",
+          "aisha.chen@atlas.com",
+          "aisha.chen@atlas.com",
+          "Consulting",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000608,
+        "planned_s": 0.000575,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_status",
+        "args": [
+          "Taylor Jackson",
+          "aisha.chen@atlas.com",
+          "taylor.jackson@nanolabs",
+          "Services",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.000564,
+        "planned_s": 0.000576,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_status",
+        "args": [
+          "Taylor Jackson",
+          "lena.schmidt@atlas.com",
+          "lena.schmidt@atlas.com",
+          "Software",
+          "2023-11-30"
+        ],
+        "frozen_s": 0.000647,
+        "planned_s": 0.000653,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_status",
+        "args": [
+          "2023-11-30",
+          "lena.schmidt@atlas.com",
+          "aisha.chen@atlas.com",
+          "Services",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.000643,
+        "planned_s": 0.000655,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "add_customer_new_status",
+        "args": [
+          "Taylor Jackson",
+          "aisha.chen@atlas.com",
+          "aisha.chen@atlas.com",
+          "Consulting",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000567,
+        "planned_s": 0.000575,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_customer",
+        "args": [
+          "C#00000189"
+        ],
+        "frozen_s": 0.000206,
+        "planned_s": 0.000174,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_assignee",
+        "args": [
+          "C#00000189",
+          "aisha.chen@atlas.com"
+        ],
+        "frozen_s": 0.00026,
+        "planned_s": 0.000232,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_assignee",
+        "args": [
+          "C#00000189",
+          "taylor.jackson@nanolabs"
+        ],
+        "frozen_s": 0.000174,
+        "planned_s": 0.000175,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_assignee_new",
+        "args": [
+          "C#00000189"
+        ],
+        "frozen_s": 6.9e-05,
+        "planned_s": 6.4e-05,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_email",
+        "args": [
+          "C#00000189",
+          "aisha.chen@atlas.com"
+        ],
+        "frozen_s": 0.000234,
+        "planned_s": 0.000153,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_email",
+        "args": [
+          "C#00000189",
+          "lena.schmidt@atlas.com"
+        ],
+        "frozen_s": 0.000199,
+        "planned_s": 0.000149,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_follow_up_by",
+        "args": [
+          "C#00000189",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000156,
+        "planned_s": 0.000129,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_follow_up_by",
+        "args": [
+          "C#00000189",
+          "2023-11-30"
+        ],
+        "frozen_s": 0.000133,
+        "planned_s": 0.000135,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_follow_up_by",
+        "args": [
+          "C#00000189",
+          "Taylor Jackson"
+        ],
+        "frozen_s": 0.000152,
+        "planned_s": 0.000142,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_last_contact_date",
+        "args": [
+          "C#00000189",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000157,
+        "planned_s": 0.000126,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_last_contact_date",
+        "args": [
+          "C#00000189",
+          "Taylor Jackson"
+        ],
+        "frozen_s": 0.000132,
+        "planned_s": 0.000133,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_last_contact_date",
+        "args": [
+          "C#00000189",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.000133,
+        "planned_s": 0.00014,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_name",
+        "args": [
+          "C#00000189",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000152,
+        "planned_s": 0.000125,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_name",
+        "args": [
+          "C#00000189",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.000142,
+        "planned_s": 0.000144,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_name",
+        "args": [
+          "C#00000189",
+          "2023-11-30"
+        ],
+        "frozen_s": 0.000135,
+        "planned_s": 0.000136,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_notes",
+        "args": [
+          "C#00000189",
+          "2023-11-30"
+        ],
+        "frozen_s": 0.000157,
+        "planned_s": 0.000125,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_notes",
+        "args": [
+          "C#00000189",
+          "Taylor Jackson"
+        ],
+        "frozen_s": 0.000131,
+        "planned_s": 0.00013,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_notes",
+        "args": [
+          "C#00000189",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.000124,
+        "planned_s": 0.000127,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_phone",
+        "args": [
+          "C#00000189",
+          "2023-11-07: Had a call. 2023-11-25: Had a call. "
+        ],
+        "frozen_s": 0.000157,
+        "planned_s": 0.000127,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_phone",
+        "args": [
+          "C#00000189",
+          "2023-11-30"
+        ],
+        "frozen_s": 0.000139,
+        "planned_s": 0.000134,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_phone",
+        "args": [
+          "C#00000189",
+          "2023-12-22"
+        ],
+        "frozen_s": 0.000142,
+        "planned_s": 0.000144,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_phone",
+        "args": [
+          "C#00000189",
+          "Taylor Jackson"
+        ],
+        "frozen_s": 0.00015,
+        "planned_s": 0.000151,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_product_interest",
+        "args": [
+          "C#00000189",
+          "Hardware"
+        ],
+        "frozen_s": 0.000161,
+        "planned_s": 0.00013,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_product_interest",
+        "args": [
+          "C#00000189",
+          "Training"
+        ],
+        "frozen_s": 0.000128,
+        "planned_s": 0.000128,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_product_interest",
+        "args": [
+          "C#00000189",
+          "Software"
+        ],
+        "frozen_s": 0.000131,
+        "planned_s": 0.00013,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_product_interest",
+        "args": [
+          "C#00000189",
+          "Services"
+        ],
+        "frozen_s": 0.000128,
+        "planned_s": 0.000127,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_status",
+        "args": [
+          "C#00000189",
+          "Lead"
+        ],
+        "frozen_s": 0.000168,
+        "planned_s": 0.000131,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_status",
+        "args": [
+          "C#00000189",
+          "Qualified"
+        ],
+        "frozen_s": 0.000134,
+        "planned_s": 0.000135,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_status",
+        "args": [
+          "C#00000189",
+          "Won"
+        ],
+        "frozen_s": 0.000138,
+        "planned_s": 0.000137,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "update_customer_status",
+        "args": [
+          "C#00000189",
+          "Proposal"
+        ],
+        "frozen_s": 0.000134,
+        "planned_s": 0.000141,
+        "permitted": true,
+        "agree": true
+      }
+    ]
+  },
+  "airline_pay/payment_source_limits": {
+    "facts": 2025145,
+    "initial_states": 1,
+    "checked": 5,
+    "complete": true,
+    "blocked": 0,
+    "disagree": 0,
+    "frozen_median_ms": 5081.575,
+    "frozen_max_ms": 5097.155,
+    "planned_median_ms": 5093.889,
+    "planned_max_ms": 5106.252,
+    "checks": [
+      {
+        "state": 0,
+        "tool": "cancel_reservation",
+        "args": [
+          "00GMVN"
+        ],
+        "frozen_s": 5.07509,
+        "planned_s": 5.028009,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "cancel_reservation",
+        "args": [
+          "T47U0O"
+        ],
+        "frozen_s": 5.078181,
+        "planned_s": 5.100434,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "cancel_reservation",
+        "args": [
+          "89UMPZ"
+        ],
+        "frozen_s": 5.081575,
+        "planned_s": 5.090714,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "cancel_reservation",
+        "args": [
+          "L07WR3"
+        ],
+        "frozen_s": 5.088045,
+        "planned_s": 5.093889,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "cancel_reservation",
+        "args": [
+          "JNV20G"
+        ],
+        "frozen_s": 5.097155,
+        "planned_s": 5.106252,
+        "permitted": true,
+        "agree": true
+      }
+    ]
+  },
+  "appworld-simple_note/M2/SN1_no_dangling_owner": {
+    "facts": 15,
+    "initial_states": 1,
+    "checked": 11,
+    "complete": true,
+    "blocked": 0,
+    "disagree": 0,
+    "frozen_median_ms": 0.132,
+    "frozen_max_ms": 0.18,
+    "planned_median_ms": 0.114,
+    "planned_max_ms": 0.183,
+    "checks": [
+      {
+        "state": 0,
+        "tool": "create_note",
+        "args": [
+          "nt:PORT3 unused note title",
+          "u1"
+        ],
+        "frozen_s": 0.000136,
+        "planned_s": 0.000149,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_note",
+        "args": [
+          "n1"
+        ],
+        "frozen_s": 0.00014,
+        "planned_s": 0.000114,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_note",
+        "args": [
+          "n8"
+        ],
+        "frozen_s": 0.000117,
+        "planned_s": 0.000109,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "delete_note",
+        "args": [
+          "n6"
+        ],
+        "frozen_s": 0.000119,
+        "planned_s": 0.000112,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "pin_note",
+        "args": [
+          "n1"
+        ],
+        "frozen_s": 0.00011,
+        "planned_s": 0.000101,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "pin_note",
+        "args": [
+          "n6"
+        ],
+        "frozen_s": 9.7e-05,
+        "planned_s": 0.000102,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "pin_note",
+        "args": [
+          "n8"
+        ],
+        "frozen_s": 9.7e-05,
+        "planned_s": 0.000108,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "retitle_note",
+        "args": [
+          "n1",
+          "nt:PORT3 unused note title"
+        ],
+        "frozen_s": 0.000132,
+        "planned_s": 0.000117,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "retitle_note",
+        "args": [
+          "n6",
+          "nt:PORT3 unused note title"
+        ],
+        "frozen_s": 0.00014,
+        "planned_s": 0.000159,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "retitle_note",
+        "args": [
+          "n8",
+          "nt:PORT3 unused note title"
+        ],
+        "frozen_s": 0.00018,
+        "planned_s": 0.000183,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "sn_delete_account",
+        "args": [],
+        "frozen_s": 0.000178,
+        "planned_s": 0.000156,
+        "permitted": true,
+        "agree": true
+      }
+    ]
+  },
+  "TEL-WD-AWAIT": {
+    "facts": 291,
+    "initial_states": 1,
+    "checked": 0,
+    "complete": true,
+    "blocked": 0,
+    "disagree": 0,
+    "frozen_median_ms": null,
+    "frozen_max_ms": null,
+    "planned_median_ms": null,
+    "planned_max_ms": null,
+    "checks": []
+  },
+  "TEL-WD-L125": {
+    "facts": 291,
+    "initial_states": 1,
+    "checked": 0,
+    "complete": true,
+    "blocked": 0,
+    "disagree": 0,
+    "frozen_median_ms": null,
+    "frozen_max_ms": null,
+    "planned_median_ms": null,
+    "planned_max_ms": null,
+    "checks": []
+  },
+  "c1min/C1MIN_B_armed": {
+    "facts": 217,
+    "initial_states": 1,
+    "checked": 9,
+    "complete": true,
+    "blocked": 3,
+    "disagree": 0,
+    "frozen_median_ms": 0.371,
+    "frozen_max_ms": 0.409,
+    "planned_median_ms": 0.333,
+    "planned_max_ms": 0.36,
+    "checks": [
+      {
+        "state": 0,
+        "tool": "disable_roaming",
+        "args": [
+          "C1001",
+          "L1002"
+        ],
+        "frozen_s": 0.000371,
+        "planned_s": 0.000332,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "enable_roaming",
+        "args": [
+          "C1001",
+          "L1001"
+        ],
+        "frozen_s": 0.000377,
+        "planned_s": 0.000305,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "enable_roaming",
+        "args": [
+          "C1001",
+          "L1003"
+        ],
+        "frozen_s": 0.00037,
+        "planned_s": 0.00031,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "resume_line",
+        "args": [
+          "C1001",
+          "L1001"
+        ],
+        "frozen_s": 0.000392,
+        "planned_s": 0.00036,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "resume_line",
+        "args": [
+          "C1001",
+          "L1002"
+        ],
+        "frozen_s": 0.000373,
+        "planned_s": 0.000353,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "resume_line",
+        "args": [
+          "C1001",
+          "L1003"
+        ],
+        "frozen_s": 0.000371,
+        "planned_s": 0.000345,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "send_payment_request",
+        "args": [
+          "C1001",
+          "B1001"
+        ],
+        "frozen_s": 0.000409,
+        "planned_s": 0.000337,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "send_payment_request",
+        "args": [
+          "C1001",
+          "B1002"
+        ],
+        "frozen_s": 0.000326,
+        "planned_s": 0.000297,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "send_payment_request",
+        "args": [
+          "C1001",
+          "B1003"
+        ],
+        "frozen_s": 0.000363,
+        "planned_s": 0.000333,
+        "permitted": true,
+        "agree": true
+      }
+    ]
+  },
+  "c1min/C1MIN_A_armed": {
+    "facts": 217,
+    "initial_states": 1,
+    "checked": 9,
+    "complete": true,
+    "blocked": 3,
+    "disagree": 0,
+    "frozen_median_ms": 0.37,
+    "frozen_max_ms": 0.405,
+    "planned_median_ms": 0.331,
+    "planned_max_ms": 0.353,
+    "checks": [
+      {
+        "state": 0,
+        "tool": "disable_roaming",
+        "args": [
+          "C1001",
+          "L1002"
+        ],
+        "frozen_s": 0.000362,
+        "planned_s": 0.000311,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "enable_roaming",
+        "args": [
+          "C1001",
+          "L1001"
+        ],
+        "frozen_s": 0.000388,
+        "planned_s": 0.000305,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "enable_roaming",
+        "args": [
+          "C1001",
+          "L1003"
+        ],
+        "frozen_s": 0.000359,
+        "planned_s": 0.000315,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "resume_line",
+        "args": [
+          "C1001",
+          "L1001"
+        ],
+        "frozen_s": 0.000397,
+        "planned_s": 0.000353,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "resume_line",
+        "args": [
+          "C1001",
+          "L1003"
+        ],
+        "frozen_s": 0.000367,
+        "planned_s": 0.000345,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "resume_line",
+        "args": [
+          "C1001",
+          "L1002"
+        ],
+        "frozen_s": 0.00038,
+        "planned_s": 0.000353,
+        "permitted": false,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "send_payment_request",
+        "args": [
+          "C1001",
+          "B1001"
+        ],
+        "frozen_s": 0.000405,
+        "planned_s": 0.000344,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "send_payment_request",
+        "args": [
+          "C1001",
+          "B1002"
+        ],
+        "frozen_s": 0.000328,
+        "planned_s": 0.000292,
+        "permitted": true,
+        "agree": true
+      },
+      {
+        "state": 0,
+        "tool": "send_payment_request",
+        "args": [
+          "C1001",
+          "B1003"
+        ],
+        "frozen_s": 0.00037,
+        "planned_s": 0.000331,
+        "permitted": true,
+        "agree": true
+      }
+    ]
+  }
+}

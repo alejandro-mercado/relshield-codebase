@@ -1,0 +1,25 @@
+\begin{table}[t]
+\caption{\texttt{RelShield} synthesis results. The main census and controlled extensions are reported separately. One extension has no shield ($I\not\subseteq W$).}
+\centering\small
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}l rr @{\hspace{8pt}} rrr @{\hspace{8pt}} rrr@{}}
+\toprule
+ & & & \multicolumn{3}{c}{\texttt{RelShield}} & \multicolumn{3}{c}{Shield class} \\
+\cmidrule(lr){4-6}\cmidrule(l){7-9}
+Benchmark & Env. & Inst. & Symbolic & Finite & NC &
+$\Sstar{=}\Gc$ & $\Sstar{=}\Sone$ & $\Sstar{\subsetneq}\Sone$ \\
+\midrule
+$\tau^2$-bench Telecom & 2 & 7  & 7  & 0 & 0 & 2  & 5 & 0 \\
+$\tau^2$-bench Airline & 8 & 14 & 14 & 0 & 0 & 5  & 9 & 0 \\
+$\tau^2$-bench Banking & 4 & 5  & 2  & 2 & 1 & 0  & 4 & 0 \\
+AppWorld               & 2 & 7  & 7  & 0 & 0 & 6  & 1 & 0 \\
+WorkBench              & 3 & 8  & 8  & 0 & 0 & 3  & 5 & 0 \\
+\midrule
+Total & 19 & 41 & 38 & 2 & 1 & 16 & 24 & 0 \\
+Share & & & 92.7\% & 4.9\% & 2.4\% & 40.0\% & 60.0\% & 0.0\% \\
+\midrule
+Controlled extensions & 8 & 9 & 6 & 3 & 0 & 1 & 2 & 5 \\
+\bottomrule
+\end{tabular}
+\label{tab:suite}
+\end{table}

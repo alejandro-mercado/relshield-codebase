@@ -1,0 +1,192 @@
+{
+  "id": "banking/turn_taking",
+  "sizes": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "synth_wall_s": 900.0,
+  "explore": [
+    5000,
+    300.0
+  ],
+  "rows": [
+    {
+      "id": "banking/turn_taking",
+      "k": 1,
+      "facts": 118,
+      "accounts": 1,
+      "obligations": 2,
+      "open_disputes": 1,
+      "status": "OK",
+      "route": "FINITE_CERTIFIED",
+      "certified": true,
+      "arena_states": 279,
+      "finite_stop": "certified",
+      "initial_states_winning": null,
+      "shield_kind": "FiniteTableShield",
+      "synth_s": 3.05,
+      "synth_peak_mb": 71.3,
+      "explore": {
+        "n_states": 196,
+        "closed": true,
+        "stopped": null,
+        "n_offers": 295,
+        "n_blocked": 60,
+        "n_beyond": 23,
+        "off_scope": 0,
+        "decision_latency": {
+          "n": 295,
+          "median_us": 195.8,
+          "p90_us": 203.1,
+          "p99_us": 209.4,
+          "max_us": 326.3
+        },
+        "seconds": 2.41,
+        "peak_mb": 75.8
+      }
+    },
+    {
+      "id": "banking/turn_taking",
+      "k": 2,
+      "facts": 129,
+      "accounts": 2,
+      "obligations": 4,
+      "open_disputes": 2,
+      "status": "OK",
+      "route": "FINITE_CERTIFIED",
+      "certified": true,
+      "arena_states": 714,
+      "finite_stop": "certified",
+      "initial_states_winning": null,
+      "shield_kind": "FiniteTableShield",
+      "synth_s": 8.71,
+      "synth_peak_mb": 87.3,
+      "explore": {
+        "n_states": 344,
+        "closed": true,
+        "stopped": null,
+        "n_offers": 692,
+        "n_blocked": 198,
+        "n_beyond": 86,
+        "off_scope": 0,
+        "decision_latency": {
+          "n": 692,
+          "median_us": 210.9,
+          "p90_us": 220.0,
+          "p99_us": 235.6,
+          "max_us": 919.5
+        },
+        "seconds": 5.48,
+        "peak_mb": 96.3
+      }
+    },
+    {
+      "id": "banking/turn_taking",
+      "k": 3,
+      "facts": 140,
+      "accounts": 3,
+      "obligations": 6,
+      "open_disputes": 3,
+      "status": "OK",
+      "route": "FINITE_CERTIFIED",
+      "certified": true,
+      "arena_states": 1979,
+      "finite_stop": "certified",
+      "initial_states_winning": null,
+      "shield_kind": "FiniteTableShield",
+      "synth_s": 27.07,
+      "synth_peak_mb": 139.3,
+      "explore": {
+        "n_states": 624,
+        "closed": true,
+        "stopped": null,
+        "n_offers": 1572,
+        "n_blocked": 518,
+        "n_beyond": 242,
+        "off_scope": 0,
+        "decision_latency": {
+          "n": 1572,
+          "median_us": 232.9,
+          "p90_us": 241.8,
+          "p99_us": 313.0,
+          "max_us": 357.5
+        },
+        "seconds": 13.14,
+        "peak_mb": 156.8
+      }
+    },
+    {
+      "id": "banking/turn_taking",
+      "k": 4,
+      "facts": 151,
+      "accounts": 4,
+      "obligations": 8,
+      "open_disputes": 4,
+      "status": "OK",
+      "route": "FINITE_CERTIFIED",
+      "certified": true,
+      "arena_states": 5784,
+      "finite_stop": "certified",
+      "initial_states_winning": null,
+      "shield_kind": "FiniteTableShield",
+      "synth_s": 90.36,
+      "synth_peak_mb": 300.8,
+      "explore": {
+        "n_states": 1152,
+        "closed": true,
+        "stopped": null,
+        "n_offers": 3488,
+        "n_blocked": 1246,
+        "n_beyond": 606,
+        "off_scope": 0,
+        "decision_latency": {
+          "n": 2000,
+          "median_us": 249.4,
+          "p90_us": 258.4,
+          "p99_us": 265.3,
+          "max_us": 272.3
+        },
+        "seconds": 30.42,
+        "peak_mb": 340.3
+      }
+    },
+    {
+      "id": "banking/turn_taking",
+      "k": 5,
+      "facts": 162,
+      "accounts": 5,
+      "obligations": 10,
+      "open_disputes": 5,
+      "status": "OK",
+      "route": "FINITE_CERTIFIED",
+      "certified": true,
+      "arena_states": 17393,
+      "finite_stop": "certified",
+      "initial_states_winning": null,
+      "shield_kind": "FiniteTableShield",
+      "synth_s": 298.13,
+      "synth_peak_mb": 870.3,
+      "explore": {
+        "n_states": 2144,
+        "closed": true,
+        "stopped": null,
+        "n_offers": 7584,
+        "n_blocked": 2862,
+        "n_beyond": 1422,
+        "off_scope": 0,
+        "decision_latency": {
+          "n": 2000,
+          "median_us": 259.0,
+          "p90_us": 268.7,
+          "p99_us": 285.8,
+          "max_us": 645.6
+        },
+        "seconds": 67.87,
+        "peak_mb": 950.3
+      }
+    }
+  ]
+}
